@@ -1,7 +1,7 @@
 {
   "shop": "ささやき",
   "region": "千葉",
-  "updated_at": "2026-12-02T02:29:21+09:00",
+  "updated_at": "2026-12-02T06:23:08+09:00",
   "dates": [
     "2026-12-02",
     "2026-12-03",
@@ -208,6 +208,11 @@
       "url": "https://sasayaki-esthe.com/item_10029194.html"
     },
     {
+      "name": "東雲なの",
+      "area": "",
+      "url": "https://sasayaki-esthe.com/item_10034053.html"
+    },
+    {
       "name": "柚木りお",
       "area": "",
       "url": "https://sasayaki-esthe.com/item_10043405.html"
@@ -407,6 +412,7 @@
       "小宮もな",
       "泉ここあ",
       "花城りぜ",
+      "東雲なの",
       "高島ちな",
       "龍宮もか",
       "樋口もも",
