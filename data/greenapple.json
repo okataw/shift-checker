@@ -1,7 +1,7 @@
 {
   "shop": "グリーンアップル",
   "region": "神奈川",
-  "updated_at": "2026-12-05T18:06:35+09:00",
+  "updated_at": "2026-12-05T21:07:08+09:00",
   "dates": [
     "2026-12-05",
     "2026-12-06",
@@ -78,6 +78,11 @@
       "url": "https://greenapple-esthe.com/therapist/54780"
     },
     {
+      "name": "ひなこ",
+      "area": "登戸",
+      "url": "https://greenapple-esthe.com/therapist/42470"
+    },
+    {
       "name": "ひびき",
       "area": "登戸",
       "url": "https://greenapple-esthe.com/therapist/19363"
@@ -94,7 +99,7 @@
     },
     {
       "name": "まお",
-      "area": "稲田堤",
+      "area": "登戸",
       "url": "https://greenapple-esthe.com/therapist/49440"
     },
     {
@@ -178,11 +183,10 @@
       "れの",
       "あゆ",
       "じゅな",
-      "ゆうみ",
       "のどか",
       "ひより",
+      "ゆうみ",
       "きょうな",
-      "まお",
       "きい",
       "ひびき",
       "まい",
@@ -207,6 +211,7 @@
       "ゆま",
       "あいら",
       "りり",
+      "ひなこ",
       "ゆいか",
       "まお",
       "りあら",
