@@ -1,15 +1,15 @@
 {
   "shop": "ささやき",
   "region": "千葉",
-  "updated_at": "2026-12-09T16:47:31+09:00",
+  "updated_at": "2026-12-10T01:58:46+09:00",
   "dates": [
-    "2026-12-09",
     "2026-12-10",
     "2026-12-11",
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
   ],
   "therapists": [
     {
@@ -93,11 +93,6 @@
       "url": "https://sasayaki-esthe.com/item_10039623.html"
     },
     {
-      "name": "夢咲ふう",
-      "area": "",
-      "url": "https://sasayaki-esthe.com/item_10039520.html"
-    },
-    {
       "name": "如月あん",
       "area": "",
       "url": "https://sasayaki-esthe.com/item_10037653.html"
@@ -143,19 +138,9 @@
       "url": "https://sasayaki-esthe.com/item_10032421.html"
     },
     {
-      "name": "彩音さら",
-      "area": "",
-      "url": "https://sasayaki-esthe.com/item_10043404.html"
-    },
-    {
       "name": "御堂ゆり",
       "area": "",
       "url": "https://sasayaki-esthe.com/item_10043447.html"
-    },
-    {
-      "name": "御子柴むぎ",
-      "area": "",
-      "url": "https://sasayaki-esthe.com/item_10029243.html"
     },
     {
       "name": "志乃りさ",
@@ -166,11 +151,6 @@
       "name": "恋宵るな",
       "area": "",
       "url": "https://sasayaki-esthe.com/item_10041251.html"
-    },
-    {
-      "name": "愛葉はな",
-      "area": "",
-      "url": "https://sasayaki-esthe.com/item_10034910.html"
     },
     {
       "name": "愛野みるく",
@@ -263,11 +243,6 @@
       "url": "https://sasayaki-esthe.com/item_10029199.html"
     },
     {
-      "name": "波多野うい",
-      "area": "",
-      "url": "https://sasayaki-esthe.com/item_10030686.html"
-    },
-    {
       "name": "津田みすず",
       "area": "",
       "url": "https://sasayaki-esthe.com/item_10040324.html"
@@ -286,11 +261,6 @@
       "name": "湊川やちる",
       "area": "",
       "url": "https://sasayaki-esthe.com/item_10043789.html"
-    },
-    {
-      "name": "瀬川こと",
-      "area": "",
-      "url": "https://sasayaki-esthe.com/item_10043579.html"
     },
     {
       "name": "甘密みさき",
@@ -363,11 +333,6 @@
       "url": "https://sasayaki-esthe.com/item_10043298.html"
     },
     {
-      "name": "鏡のえる",
-      "area": "",
-      "url": "https://sasayaki-esthe.com/item_10039112.html"
-    },
-    {
       "name": "鏡花あやめ",
       "area": "",
       "url": "https://sasayaki-esthe.com/item_10037781.html"
@@ -414,45 +379,12 @@
     }
   ],
   "schedule": {
-    "2026-12-09": [
-      "新山れな",
-      "鏡のえる",
-      "春ことは",
-      "二宮しんり",
-      "恋宵るな",
-      "松島みや",
-      "桜井えりか",
-      "小倉ゆうな",
-      "瀬川こと",
-      "御子柴むぎ",
-      "間宮かりん",
-      "氷室きょうか",
-      "月青ひすい",
-      "九条かよ",
-      "一色ももか",
-      "三浦わかな",
-      "羽衣すず",
-      "朱沢えみ",
-      "波多野うい",
-      "白金れいな",
-      "志乃りさ",
-      "樋口もも",
-      "一ノ瀬のあ",
-      "小春うさぎ",
-      "桜てん",
-      "霞ゆうき",
-      "彩音さら",
-      "夢咲ふう",
-      "愛野みるく",
-      "乙ノ井より"
-    ],
     "2026-12-10": [
       "朱沢えみ",
       "北園らん",
       "江黒あんな",
       "花宮める",
       "小春うさぎ",
-      "愛葉はな",
       "茅野きく",
       "田中あいこ",
       "春ことは",
@@ -463,6 +395,7 @@
       "桜井えりか",
       "三上あいね",
       "湊みらい",
+      "吉田えな",
       "樋口もも",
       "夏目りく",
       "岡咲まき",
@@ -475,8 +408,7 @@
       "志乃りさ",
       "乙ノ井より",
       "高島ちな",
-      "月青ひすい",
-      "吉田えな"
+      "月青ひすい"
     ],
     "2026-12-11": [
       "浜崎せいら",
@@ -576,6 +508,7 @@
       "霞ゆうき"
     ],
     "2026-12-14": [],
-    "2026-12-15": []
+    "2026-12-15": [],
+    "2026-12-16": []
   }
 }
