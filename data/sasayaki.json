@@ -1,15 +1,15 @@
 {
   "shop": "ささやき",
   "region": "千葉",
-  "updated_at": "2026-12-10T20:23:31+09:00",
+  "updated_at": "2026-12-11T00:29:09+09:00",
   "dates": [
-    "2026-12-10",
     "2026-12-11",
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
     "2026-12-15",
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-17"
   ],
   "therapists": [
     {
@@ -73,11 +73,6 @@
       "url": "https://sasayaki-esthe.com/item_10042318.html"
     },
     {
-      "name": "吉田えな",
-      "area": "",
-      "url": "https://sasayaki-esthe.com/item_10030271.html"
-    },
-    {
       "name": "四季いちか",
       "area": "",
       "url": "https://sasayaki-esthe.com/item_10029216.html"
@@ -123,16 +118,6 @@
       "url": "https://sasayaki-esthe.com/item_10029202.html"
     },
     {
-      "name": "岡咲まき",
-      "area": "",
-      "url": "https://sasayaki-esthe.com/item_10042040.html"
-    },
-    {
-      "name": "岸本ゆうり",
-      "area": "",
-      "url": "https://sasayaki-esthe.com/item_10029206.html"
-    },
-    {
       "name": "平松りんか",
       "area": "",
       "url": "https://sasayaki-esthe.com/item_10032421.html"
@@ -141,11 +126,6 @@
       "name": "御堂ゆり",
       "area": "",
       "url": "https://sasayaki-esthe.com/item_10043447.html"
-    },
-    {
-      "name": "志乃りさ",
-      "area": "",
-      "url": "https://sasayaki-esthe.com/item_10043234.html"
     },
     {
       "name": "恋宵るな",
@@ -173,11 +153,6 @@
       "url": "https://sasayaki-esthe.com/item_10030089.html"
     },
     {
-      "name": "春ことは",
-      "area": "",
-      "url": "https://sasayaki-esthe.com/item_10038677.html"
-    },
-    {
       "name": "月城みかぜ",
       "area": "",
       "url": "https://sasayaki-esthe.com/item_10042592.html"
@@ -191,11 +166,6 @@
       "name": "朝霧ゆきは",
       "area": "",
       "url": "https://sasayaki-esthe.com/item_10043785.html"
-    },
-    {
-      "name": "朱沢えみ",
-      "area": "",
-      "url": "https://sasayaki-esthe.com/item_10029194.html"
     },
     {
       "name": "松島みや",
@@ -223,11 +193,6 @@
       "url": "https://sasayaki-esthe.com/item_10034404.html"
     },
     {
-      "name": "桜井えりか",
-      "area": "",
-      "url": "https://sasayaki-esthe.com/item_10043636.html"
-    },
-    {
       "name": "樋口もも",
       "area": "",
       "url": "https://sasayaki-esthe.com/item_10029234.html"
@@ -236,11 +201,6 @@
       "name": "氷室きょうか",
       "area": "",
       "url": "https://sasayaki-esthe.com/item_10037400.html"
-    },
-    {
-      "name": "江黒あんな",
-      "area": "",
-      "url": "https://sasayaki-esthe.com/item_10029199.html"
     },
     {
       "name": "津田みすず",
@@ -268,11 +228,6 @@
       "url": "https://sasayaki-esthe.com/item_10037649.html"
     },
     {
-      "name": "田中あいこ",
-      "area": "",
-      "url": "https://sasayaki-esthe.com/item_10029223.html"
-    },
-    {
       "name": "白石あゆ",
       "area": "",
       "url": "https://sasayaki-esthe.com/item_10029218.html"
@@ -281,11 +236,6 @@
       "name": "白金れいな",
       "area": "",
       "url": "https://sasayaki-esthe.com/item_10041160.html"
-    },
-    {
-      "name": "白雪つむぎ",
-      "area": "",
-      "url": "https://sasayaki-esthe.com/item_10043105.html"
     },
     {
       "name": "白鳥れいか",
@@ -384,49 +334,18 @@
     }
   ],
   "schedule": {
-    "2026-12-10": [
-      "花宮める",
-      "松島みや",
-      "桜井えりか",
-      "三上あいね",
-      "夏目りく",
-      "岡咲まき",
-      "甘密みさき",
-      "九条かよ",
-      "岸本ゆうり",
-      "湊川やちる",
-      "三浦わかな",
-      "羽衣すず",
-      "志乃りさ",
-      "乙ノ井より",
-      "高島ちな",
-      "月青ひすい",
-      "樋口もも",
-      "吉田えな",
-      "北園らん",
-      "小春うさぎ",
-      "二宮しんり",
-      "茅野きく",
-      "田中あいこ",
-      "江黒あんな",
-      "春ことは",
-      "湊みらい",
-      "倉田みほ",
-      "福原みこと",
-      "朱沢えみ"
-    ],
     "2026-12-11": [
       "浜崎せいら",
       "新山れな",
       "愛野みるく",
       "一ノ瀬のあ",
+      "乙ノ井より",
       "桃井ゆめ",
       "小春うさぎ",
       "羽衣すず",
       "鏡花あやめ",
       "如月あん",
       "夏目りく",
-      "白雪つむぎ",
       "恋宵るな",
       "御堂ゆり",
       "松島みや",
@@ -518,6 +437,7 @@
     "2026-12-15": [
       "藍川まい"
     ],
-    "2026-12-16": []
+    "2026-12-16": [],
+    "2026-12-17": []
   }
 }
