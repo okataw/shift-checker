@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T01:30:26+09:00",
+  "generated_at": "2026-12-12T04:48:26+09:00",
   "regions": {
     "神奈川": {
       "therapists": [
@@ -814,7 +814,6 @@
       "schedule": {
         "2026-12-12": {
           "アマテラス横浜::あやな": true,
-          "アマテラス横浜::のん": true,
           "アマテラス横浜::つむぎ": true,
           "アマテラス横浜::ねむ": true,
           "アマテラス横浜::けい": true,
@@ -850,18 +849,18 @@
           "アマテラス横浜::ゆめ": true,
           "グリーンアップル::ひびき": true,
           "グリーンアップル::みはね": true,
-          "グリーンアップル::おとは": true,
           "グリーンアップル::るな": true,
           "グリーンアップル::なつき": true,
           "グリーンアップル::かりな": true,
+          "グリーンアップル::おとは": true,
           "グリーンアップル::りほ": true,
           "グリーンアップル::みる": true,
-          "グリーンアップル::りつ": true,
           "グリーンアップル::あゆ": true,
           "グリーンアップル::かるあ": true,
           "グリーンアップル::きょうな": true,
-          "グリーンアップル::みゆ": true,
+          "グリーンアップル::りつ": true,
           "グリーンアップル::すみれ": true,
+          "グリーンアップル::みゆ": true,
           "グリーンアップル::ぱん": true,
           "グリーンアップル::るる": true,
           "グリーンアップル::ゆかな": true,
@@ -1022,10 +1021,10 @@
           "Tigger::ゆい": true,
           "Tigger::のあ": true,
           "Tigger::れい": true,
-          "Tigger::せな": true,
           "Tigger::ゆのん": true,
           "Tigger::ゆら": true,
           "Tigger::ぴゅあ": true,
+          "Tigger::せな": true,
           "Tigger::らむ": true,
           "Tigger::しの": true,
           "Tigger::きらら": true,
@@ -2493,6 +2492,13 @@
           "url": ""
         },
         {
+          "key": "LINDA SPA::三ツ矢るり",
+          "name": "三ツ矢るり",
+          "area": "中目黒",
+          "shop": "LINDA SPA",
+          "url": ""
+        },
+        {
           "key": "LINDA SPA::三原みきな",
           "name": "三原みきな",
           "area": "中目黒",
@@ -2500,9 +2506,30 @@
           "url": ""
         },
         {
+          "key": "LINDA SPA::三田もなみ",
+          "name": "三田もなみ",
+          "area": "恵比寿",
+          "shop": "LINDA SPA",
+          "url": ""
+        },
+        {
+          "key": "LINDA SPA::中村あい",
+          "name": "中村あい",
+          "area": "中目黒",
+          "shop": "LINDA SPA",
+          "url": ""
+        },
+        {
+          "key": "LINDA SPA::中条あきな",
+          "name": "中条あきな",
+          "area": "中目黒",
+          "shop": "LINDA SPA",
+          "url": ""
+        },
+        {
           "key": "LINDA SPA::五十嵐ゆり",
           "name": "五十嵐ゆり",
-          "area": "中目黒",
+          "area": "麻布十番",
           "shop": "LINDA SPA",
           "url": ""
         },
@@ -2530,7 +2557,14 @@
         {
           "key": "LINDA SPA::伊藤るな",
           "name": "伊藤るな",
-          "area": "目黒駅",
+          "area": "恵比寿",
+          "shop": "LINDA SPA",
+          "url": ""
+        },
+        {
+          "key": "LINDA SPA::佐久間ひなた",
+          "name": "佐久間ひなた",
+          "area": "中目黒",
           "shop": "LINDA SPA",
           "url": ""
         },
@@ -2542,9 +2576,30 @@
           "url": ""
         },
         {
+          "key": "LINDA SPA::倉橋ゆずき",
+          "name": "倉橋ゆずき",
+          "area": "中目黒",
+          "shop": "LINDA SPA",
+          "url": ""
+        },
+        {
+          "key": "LINDA SPA::倉科みみ",
+          "name": "倉科みみ",
+          "area": "恵比寿",
+          "shop": "LINDA SPA",
+          "url": ""
+        },
+        {
+          "key": "LINDA SPA::冬月りな",
+          "name": "冬月りな",
+          "area": "中目黒",
+          "shop": "LINDA SPA",
+          "url": ""
+        },
+        {
           "key": "LINDA SPA::十条せいら",
           "name": "十条せいら",
-          "area": "中目黒",
+          "area": "三軒茶屋",
           "shop": "LINDA SPA",
           "url": ""
         },
@@ -2556,16 +2611,51 @@
           "url": ""
         },
         {
+          "key": "LINDA SPA::及川さくら",
+          "name": "及川さくら",
+          "area": "中目黒",
+          "shop": "LINDA SPA",
+          "url": ""
+        },
+        {
           "key": "LINDA SPA::君浦はる",
           "name": "君浦はる",
+          "area": "中目黒",
+          "shop": "LINDA SPA",
+          "url": ""
+        },
+        {
+          "key": "LINDA SPA::和久井なお",
+          "name": "和久井なお",
+          "area": "中目黒",
+          "shop": "LINDA SPA",
+          "url": ""
+        },
+        {
+          "key": "LINDA SPA::品川あみ",
+          "name": "品川あみ",
+          "area": "中目黒",
+          "shop": "LINDA SPA",
+          "url": ""
+        },
+        {
+          "key": "LINDA SPA::喜多島あかり",
+          "name": "喜多島あかり",
           "area": "恵比寿",
+          "shop": "LINDA SPA",
+          "url": ""
+        },
+        {
+          "key": "LINDA SPA::堺ゆり",
+          "name": "堺ゆり",
+          "area": "麻布十番",
           "shop": "LINDA SPA",
           "url": ""
         },
         {
           "key": "LINDA SPA::壇おと",
           "name": "壇おと",
-          "area": "恵比寿",
+          "area": "中目黒",
           "shop": "LINDA SPA",
           "url": ""
         },
@@ -2577,16 +2667,37 @@
           "url": ""
         },
         {
+          "key": "LINDA SPA::大野みなみ",
+          "name": "大野みなみ",
+          "area": "中目黒",
+          "shop": "LINDA SPA",
+          "url": ""
+        },
+        {
           "key": "LINDA SPA::天塚みはる",
           "name": "天塚みはる",
+          "area": "目黒駅",
+          "shop": "LINDA SPA",
+          "url": ""
+        },
+        {
+          "key": "LINDA SPA::天野るな",
+          "name": "天野るな",
           "area": "中目黒",
+          "shop": "LINDA SPA",
+          "url": ""
+        },
+        {
+          "key": "LINDA SPA::如月りり",
+          "name": "如月りり",
+          "area": "恵比寿",
           "shop": "LINDA SPA",
           "url": ""
         },
         {
           "key": "LINDA SPA::安藤そら",
           "name": "安藤そら",
-          "area": "恵比寿",
+          "area": "目黒駅",
           "shop": "LINDA SPA",
           "url": ""
         },
@@ -2607,7 +2718,14 @@
         {
           "key": "LINDA SPA::川瀬ここ",
           "name": "川瀬ここ",
-          "area": "目黒駅",
+          "area": "麻布十番",
+          "shop": "LINDA SPA",
+          "url": ""
+        },
+        {
+          "key": "LINDA SPA::平川ゆり",
+          "name": "平川ゆり",
+          "area": "中目黒",
           "shop": "LINDA SPA",
           "url": ""
         },
@@ -2640,6 +2758,13 @@
           "url": ""
         },
         {
+          "key": "LINDA SPA::新木ゆう",
+          "name": "新木ゆう",
+          "area": "恵比寿",
+          "shop": "LINDA SPA",
+          "url": ""
+        },
+        {
           "key": "LINDA SPA::新藤なな",
           "name": "新藤なな",
           "area": "中目黒",
@@ -2654,9 +2779,23 @@
           "url": ""
         },
         {
+          "key": "LINDA SPA::日比谷らん",
+          "name": "日比谷らん",
+          "area": "恵比寿",
+          "shop": "LINDA SPA",
+          "url": ""
+        },
+        {
           "key": "LINDA SPA::日比野くるみ",
           "name": "日比野くるみ",
           "area": "中目黒",
+          "shop": "LINDA SPA",
+          "url": ""
+        },
+        {
+          "key": "LINDA SPA::日野エレナ",
+          "name": "日野エレナ",
+          "area": "麻布十番",
           "shop": "LINDA SPA",
           "url": ""
         },
@@ -2668,6 +2807,20 @@
           "url": ""
         },
         {
+          "key": "LINDA SPA::春日なな",
+          "name": "春日なな",
+          "area": "目黒駅",
+          "shop": "LINDA SPA",
+          "url": ""
+        },
+        {
+          "key": "LINDA SPA::月城りん",
+          "name": "月城りん",
+          "area": "麻布十番",
+          "shop": "LINDA SPA",
+          "url": ""
+        },
+        {
           "key": "LINDA SPA::有栖もも",
           "name": "有栖もも",
           "area": "恵比寿",
@@ -2675,9 +2828,23 @@
           "url": ""
         },
         {
+          "key": "LINDA SPA::有森りら",
+          "name": "有森りら",
+          "area": "中目黒",
+          "shop": "LINDA SPA",
+          "url": ""
+        },
+        {
           "key": "LINDA SPA::有馬みさき",
           "name": "有馬みさき",
           "area": "麻布十番",
+          "shop": "LINDA SPA",
+          "url": ""
+        },
+        {
+          "key": "LINDA SPA::木下ゆう",
+          "name": "木下ゆう",
+          "area": "恵比寿",
           "shop": "LINDA SPA",
           "url": ""
         },
@@ -2699,6 +2866,13 @@
           "key": "LINDA SPA::東堂ルカ",
           "name": "東堂ルカ",
           "area": "中目黒",
+          "shop": "LINDA SPA",
+          "url": ""
+        },
+        {
+          "key": "LINDA SPA::松岡あや",
+          "name": "松岡あや",
+          "area": "恵比寿",
           "shop": "LINDA SPA",
           "url": ""
         },
@@ -2731,6 +2905,13 @@
           "url": ""
         },
         {
+          "key": "LINDA SPA::森まな",
+          "name": "森まな",
+          "area": "中目黒",
+          "shop": "LINDA SPA",
+          "url": ""
+        },
+        {
           "key": "LINDA SPA::椎名ティナ",
           "name": "椎名ティナ",
           "area": "麻布十番",
@@ -2752,30 +2933,72 @@
           "url": ""
         },
         {
+          "key": "LINDA SPA::毛利かすみ",
+          "name": "毛利かすみ",
+          "area": "中目黒",
+          "shop": "LINDA SPA",
+          "url": ""
+        },
+        {
+          "key": "LINDA SPA::水野るか",
+          "name": "水野るか",
+          "area": "中目黒",
+          "shop": "LINDA SPA",
+          "url": ""
+        },
+        {
           "key": "LINDA SPA::波川なみ",
           "name": "波川なみ",
-          "area": "麻布十番",
+          "area": "恵比寿",
+          "shop": "LINDA SPA",
+          "url": ""
+        },
+        {
+          "key": "LINDA SPA::湯川なつ",
+          "name": "湯川なつ",
+          "area": "恵比寿",
+          "shop": "LINDA SPA",
+          "url": ""
+        },
+        {
+          "key": "LINDA SPA::満島あかり",
+          "name": "満島あかり",
+          "area": "三軒茶屋",
           "shop": "LINDA SPA",
           "url": ""
         },
         {
           "key": "LINDA SPA::滝川ななこ",
           "name": "滝川ななこ",
-          "area": "恵比寿",
+          "area": "中目黒",
           "shop": "LINDA SPA",
           "url": ""
         },
         {
           "key": "LINDA SPA::玉城もも",
           "name": "玉城もも",
-          "area": "恵比寿",
+          "area": "麻布十番",
+          "shop": "LINDA SPA",
+          "url": ""
+        },
+        {
+          "key": "LINDA SPA::白沢ゆり",
+          "name": "白沢ゆり",
+          "area": "麻布十番",
           "shop": "LINDA SPA",
           "url": ""
         },
         {
           "key": "LINDA SPA::白金じゅりあ",
           "name": "白金じゅりあ",
-          "area": "麻布十番",
+          "area": "恵比寿",
+          "shop": "LINDA SPA",
+          "url": ""
+        },
+        {
+          "key": "LINDA SPA::百合川みら",
+          "name": "百合川みら",
+          "area": "中目黒",
           "shop": "LINDA SPA",
           "url": ""
         },
@@ -2783,6 +3006,41 @@
           "key": "LINDA SPA::益若つばさ",
           "name": "益若つばさ",
           "area": "麻布十番",
+          "shop": "LINDA SPA",
+          "url": ""
+        },
+        {
+          "key": "LINDA SPA::目白あい",
+          "name": "目白あい",
+          "area": "恵比寿",
+          "shop": "LINDA SPA",
+          "url": ""
+        },
+        {
+          "key": "LINDA SPA::真島きらり",
+          "name": "真島きらり",
+          "area": "中目黒",
+          "shop": "LINDA SPA",
+          "url": ""
+        },
+        {
+          "key": "LINDA SPA::矢神えりか",
+          "name": "矢神えりか",
+          "area": "中目黒",
+          "shop": "LINDA SPA",
+          "url": ""
+        },
+        {
+          "key": "LINDA SPA::矢野ひかる",
+          "name": "矢野ひかる",
+          "area": "三軒茶屋",
+          "shop": "LINDA SPA",
+          "url": ""
+        },
+        {
+          "key": "LINDA SPA::神谷すずね",
+          "name": "神谷すずね",
+          "area": "中目黒",
           "shop": "LINDA SPA",
           "url": ""
         },
@@ -2796,7 +3054,7 @@
         {
           "key": "LINDA SPA::秋山ゆかり",
           "name": "秋山ゆかり",
-          "area": "中目黒",
+          "area": "恵比寿",
           "shop": "LINDA SPA",
           "url": ""
         },
@@ -2808,9 +3066,37 @@
           "url": ""
         },
         {
+          "key": "LINDA SPA::篠原りほ",
+          "name": "篠原りほ",
+          "area": "恵比寿",
+          "shop": "LINDA SPA",
+          "url": ""
+        },
+        {
+          "key": "LINDA SPA::結城れいか",
+          "name": "結城れいか",
+          "area": "麻布十番",
+          "shop": "LINDA SPA",
+          "url": ""
+        },
+        {
           "key": "LINDA SPA::緒川はるみ",
           "name": "緒川はるみ",
           "area": "中目黒",
+          "shop": "LINDA SPA",
+          "url": ""
+        },
+        {
+          "key": "LINDA SPA::美月ゆな",
+          "name": "美月ゆな",
+          "area": "麻布十番",
+          "shop": "LINDA SPA",
+          "url": ""
+        },
+        {
+          "key": "LINDA SPA::聖りみ",
+          "name": "聖りみ",
+          "area": "目黒駅",
           "shop": "LINDA SPA",
           "url": ""
         },
@@ -2829,6 +3115,13 @@
           "url": ""
         },
         {
+          "key": "LINDA SPA::菜月まりな",
+          "name": "菜月まりな",
+          "area": "麻布十番",
+          "shop": "LINDA SPA",
+          "url": ""
+        },
+        {
           "key": "LINDA SPA::薬師みこ",
           "name": "薬師みこ",
           "area": "恵比寿",
@@ -2836,9 +3129,37 @@
           "url": ""
         },
         {
+          "key": "LINDA SPA::藤井ゆり",
+          "name": "藤井ゆり",
+          "area": "恵比寿",
+          "shop": "LINDA SPA",
+          "url": ""
+        },
+        {
+          "key": "LINDA SPA::藤森ありさ",
+          "name": "藤森ありさ",
+          "area": "中目黒",
+          "shop": "LINDA SPA",
+          "url": ""
+        },
+        {
+          "key": "LINDA SPA::藤沢れい",
+          "name": "藤沢れい",
+          "area": "麻布十番",
+          "shop": "LINDA SPA",
+          "url": ""
+        },
+        {
+          "key": "LINDA SPA::西島れい",
+          "name": "西島れい",
+          "area": "恵比寿",
+          "shop": "LINDA SPA",
+          "url": ""
+        },
+        {
           "key": "LINDA SPA::西村ゆめ",
           "name": "西村ゆめ",
-          "area": "中目黒",
+          "area": "恵比寿",
           "shop": "LINDA SPA",
           "url": ""
         },
@@ -2857,6 +3178,20 @@
           "url": ""
         },
         {
+          "key": "LINDA SPA::鈴風ゆら",
+          "name": "鈴風ゆら",
+          "area": "麻布十番",
+          "shop": "LINDA SPA",
+          "url": ""
+        },
+        {
+          "key": "LINDA SPA::関谷かな",
+          "name": "関谷かな",
+          "area": "恵比寿",
+          "shop": "LINDA SPA",
+          "url": ""
+        },
+        {
           "key": "LINDA SPA::雛形めぐ",
           "name": "雛形めぐ",
           "area": "恵比寿",
@@ -2864,8 +3199,29 @@
           "url": ""
         },
         {
+          "key": "LINDA SPA::雫石みみ",
+          "name": "雫石みみ",
+          "area": "恵比寿",
+          "shop": "LINDA SPA",
+          "url": ""
+        },
+        {
           "key": "LINDA SPA::青山めぐ",
           "name": "青山めぐ",
+          "area": "中目黒",
+          "shop": "LINDA SPA",
+          "url": ""
+        },
+        {
+          "key": "LINDA SPA::飯島なつ",
+          "name": "飯島なつ",
+          "area": "中目黒",
+          "shop": "LINDA SPA",
+          "url": ""
+        },
+        {
+          "key": "LINDA SPA::鷲見りな",
+          "name": "鷲見りな",
           "area": "中目黒",
           "shop": "LINDA SPA",
           "url": ""
@@ -2880,7 +3236,7 @@
         {
           "key": "LINDA SPA::黒木ゆずは",
           "name": "黒木ゆずは",
-          "area": "目黒駅",
+          "area": "三軒茶屋",
           "shop": "LINDA SPA",
           "url": ""
         },
@@ -3504,10 +3860,11 @@
           "アロマモア::花城りん": true,
           "アロマモア::夏乃うた": true,
           "アロマモア::嬉野そよか": true,
+          "アロマモア::深田ゆきの": true,
+          "アロマモア::泉ふう": true,
           "アロマモア::瑞原しょうこ": true,
           "アロマモア::森さとみ": true,
           "アロマモア::水無月ありさ": true,
-          "アロマモア::天使かのん": true,
           "アロマモア::姫野あい": true,
           "アロマモア::白羽せいら": true,
           "アロマモア::葵うみ": true,
@@ -3515,7 +3872,6 @@
           "アロマモア::茅野せいは": true,
           "アロマモア::藤原みお": true,
           "アロマモア::三上あかね": true,
-          "アロマモア::広末みさ": true,
           "アロマモア::鳴宮こころ": true,
           "アロマモア::乙葉くるみ": true,
           "アロマモア::花籠りま": true,
@@ -3543,18 +3899,19 @@
           "アロマモア::桐谷れいな": true,
           "アロマモア::芹沢えみり": true,
           "アロマモア::白咲あいり": true,
+          "アロマモア::南雲みさと": true,
           "アロマモア::南沢ほの": true,
           "アロマモア::花宮いちか": true,
           "アロマモア::花澤かのん": true,
           "アロマモア::梓ことね": true,
           "アロマモア::月島えり": true,
-          "アロマモア::泉ふう": true,
           "アロマモア::白石るな": true,
           "アロマモア::望月みゆ": true,
           "アロマモア::日南いろは": true,
           "アロマモア::琥珀たお": true,
-          "アロマモア::深田ゆきの": true,
+          "アロマモア::天使かのん": true,
           "アロマモア::愛沢かぐや": true,
+          "アロマモア::広末みさ": true,
           "アロマモア::胡桃のあ": true,
           "アロマモア::川口ゆうこ": true,
           "アロマモア::水城はな": true,
@@ -3570,13 +3927,13 @@
           "エステの気分::みりあ": true,
           "エステの気分::ゆら": true,
           "エステの気分::さつき": true,
-          "エステの気分::さく": true,
           "エステの気分::ななせ": true,
           "エステの気分::りりか": true,
+          "エステの気分::きこ": true,
           "エステの気分::りほ": true,
           "エステの気分::なぎさ": true,
+          "エステの気分::さく": true,
           "エステの気分::のあ": true,
-          "エステの気分::きこ": true,
           "エステの気分::のん": true,
           "エステの気分::まる": true,
           "エステの気分::まなつ": true,
@@ -3631,14 +3988,10 @@
           "LINDA SPA::黒川あやめ": true,
           "LINDA SPA::今江みう": true,
           "LINDA SPA::辰巳りな": true,
-          "NEW+PLUS::伊織らえ": true,
-          "NEW+PLUS::如月るな": true,
-          "NEW+PLUS::エマ": true,
-          "NEW+PLUS::渚すず": true,
-          "NEW+PLUS::内藤あいり": true,
-          "NEW+PLUS::工藤るか": true,
-          "NEW+PLUS::星街しずく": true,
           "NEW+PLUS::黒崎ひめか": true,
+          "NEW+PLUS::エマ": true,
+          "NEW+PLUS::内藤あいり": true,
+          "NEW+PLUS::渚すず": true,
           "NEW+PLUS::弓乃かほ": true,
           "NEW+PLUS::髙橋はるか": true,
           "NEW+PLUS::音海かりん": true,
@@ -3648,7 +4001,11 @@
           "NEW+PLUS::七瀬ふうか": true,
           "NEW+PLUS::桃園めぐみ": true,
           "NEW+PLUS::苺あめ": true,
+          "NEW+PLUS::伊織らえ": true,
+          "NEW+PLUS::如月るな": true,
           "NEW+PLUS::白雪みるく": true,
+          "NEW+PLUS::星街しずく": true,
+          "NEW+PLUS::工藤るか": true,
           "NEW+PLUS::天使そら": true,
           "NEW+PLUS::小日向うい": true,
           "ウサじょ学園::みいの": true,
@@ -3783,14 +4140,6 @@
           "LINDA SPA::川瀬ここ": true,
           "LINDA SPA::柊あやか": true,
           "LINDA SPA::稲森すず": true,
-          "NEW+PLUS::姫来みあり": true,
-          "NEW+PLUS::百花れいか": true,
-          "NEW+PLUS::苺あめ": true,
-          "NEW+PLUS::清水りり": true,
-          "NEW+PLUS::百瀬ゆあ": true,
-          "NEW+PLUS::のあ": true,
-          "NEW+PLUS::町田りこ": true,
-          "NEW+PLUS::小日向うい": true,
           "NEW+PLUS::水城さくら": true,
           "NEW+PLUS::弓乃かほ": true,
           "NEW+PLUS::白雪みるく": true,
@@ -3804,6 +4153,14 @@
           "NEW+PLUS::渚すず": true,
           "NEW+PLUS::水瀬みなみ": true,
           "NEW+PLUS::工藤るか": true,
+          "NEW+PLUS::姫来みあり": true,
+          "NEW+PLUS::百花れいか": true,
+          "NEW+PLUS::苺あめ": true,
+          "NEW+PLUS::清水りり": true,
+          "NEW+PLUS::百瀬ゆあ": true,
+          "NEW+PLUS::のあ": true,
+          "NEW+PLUS::町田りこ": true,
+          "NEW+PLUS::小日向うい": true,
           "ウサじょ学園::れの": true,
           "ウサじょ学園::ゆか": true,
           "ウサじょ学園::うい": true,
@@ -3834,7 +4191,6 @@
           "アロマモア::神乃みらん": true,
           "アロマモア::藤原みお": true,
           "アロマモア::茜まり": true,
-          "アロマモア::広末みさ": true,
           "アロマモア::月野うさぎ": true,
           "アロマモア::香坂ゆずは": true,
           "アロマモア::南野ここみ": true,
@@ -3869,6 +4225,7 @@
           "アロマモア::日南いろは": true,
           "アロマモア::七瀬とあ": true,
           "アロマモア::愛沢かぐや": true,
+          "アロマモア::広末みさ": true,
           "アロマモア::川口ゆうこ": true,
           "アロマモア::本城まゆ": true,
           "エステの気分::みき": true,
@@ -3902,6 +4259,45 @@
           "エステの気分::うい": true,
           "エステの気分::まや": true,
           "エステの気分::みさ": true,
+          "LINDA SPA::飯島なつ": true,
+          "LINDA SPA::一条かえで": true,
+          "LINDA SPA::藤森ありさ": true,
+          "LINDA SPA::五十嵐ゆり": true,
+          "LINDA SPA::篠原りほ": true,
+          "LINDA SPA::青山めぐ": true,
+          "LINDA SPA::壇おと": true,
+          "LINDA SPA::和久井なお": true,
+          "LINDA SPA::大野みなみ": true,
+          "LINDA SPA::喜多島あかり": true,
+          "LINDA SPA::平野あかり": true,
+          "LINDA SPA::日比野くるみ": true,
+          "LINDA SPA::恵美えな": true,
+          "LINDA SPA::水野るか": true,
+          "LINDA SPA::新木ゆう": true,
+          "LINDA SPA::伊藤るな": true,
+          "LINDA SPA::雛形めぐ": true,
+          "LINDA SPA::広瀬みすず": true,
+          "LINDA SPA::十条せいら": true,
+          "LINDA SPA::日比谷らん": true,
+          "LINDA SPA::佐久間ひなた": true,
+          "LINDA SPA::倉科みみ": true,
+          "LINDA SPA::有栖もも": true,
+          "LINDA SPA::西村ゆめ": true,
+          "LINDA SPA::橋本まなみ": true,
+          "LINDA SPA::早乙女くれは": true,
+          "LINDA SPA::秋山ゆかり": true,
+          "LINDA SPA::美月ゆな": true,
+          "LINDA SPA::玉城もも": true,
+          "LINDA SPA::堺ゆり": true,
+          "LINDA SPA::安藤そら": true,
+          "LINDA SPA::日野エレナ": true,
+          "LINDA SPA::藤井ゆり": true,
+          "LINDA SPA::結城れいか": true,
+          "LINDA SPA::黒木ゆずは": true,
+          "LINDA SPA::天塚みはる": true,
+          "LINDA SPA::桜井しずく": true,
+          "LINDA SPA::中条あきな": true,
+          "LINDA SPA::稲森すず": true,
           "NEW+PLUS::二ノ宮さな": true,
           "NEW+PLUS::高瀬さゆり": true,
           "NEW+PLUS::神田きら": true,
@@ -3958,6 +4354,7 @@
           "アロマモア::茜まり": true,
           "アロマモア::立花るい": true,
           "アロマモア::成海のん": true,
+          "アロマモア::有馬ゆあ": true,
           "アロマモア::愛瀬のの": true,
           "アロマモア::桜下さら": true,
           "アロマモア::櫻ななお": true,
@@ -4002,6 +4399,45 @@
           "エステの気分::みい": true,
           "エステの気分::れい": true,
           "エステの気分::えま": true,
+          "LINDA SPA::飯島なつ": true,
+          "LINDA SPA::品川あみ": true,
+          "LINDA SPA::有森りら": true,
+          "LINDA SPA::百合川みら": true,
+          "LINDA SPA::滝川ななこ": true,
+          "LINDA SPA::君浦はる": true,
+          "LINDA SPA::新藤なな": true,
+          "LINDA SPA::和久井なお": true,
+          "LINDA SPA::冬月りな": true,
+          "LINDA SPA::十条せいら": true,
+          "LINDA SPA::倉橋ゆずき": true,
+          "LINDA SPA::毛利かすみ": true,
+          "LINDA SPA::天塚みはる": true,
+          "LINDA SPA::東堂ルカ": true,
+          "LINDA SPA::平川ゆり": true,
+          "LINDA SPA::恵美えな": true,
+          "LINDA SPA::橋本まなみ": true,
+          "LINDA SPA::白金じゅりあ": true,
+          "LINDA SPA::如月りり": true,
+          "LINDA SPA::玉城もも": true,
+          "LINDA SPA::小山えり": true,
+          "LINDA SPA::三田もなみ": true,
+          "LINDA SPA::夏音りぜ": true,
+          "LINDA SPA::西島れい": true,
+          "LINDA SPA::新木ゆう": true,
+          "LINDA SPA::西村ゆめ": true,
+          "LINDA SPA::日比野くるみ": true,
+          "LINDA SPA::平野あかり": true,
+          "LINDA SPA::佐山ひなの": true,
+          "LINDA SPA::藤井ゆり": true,
+          "LINDA SPA::矢野ひかる": true,
+          "LINDA SPA::関谷かな": true,
+          "LINDA SPA::今宮カレン": true,
+          "LINDA SPA::有馬みさき": true,
+          "LINDA SPA::天野るな": true,
+          "LINDA SPA::聖りみ": true,
+          "LINDA SPA::春日なな": true,
+          "LINDA SPA::安藤そら": true,
+          "LINDA SPA::中条あきな": true,
           "NEW+PLUS::姫来みあり": true,
           "NEW+PLUS::水城さくら": true,
           "NEW+PLUS::町田りこ": true,
@@ -4109,6 +4545,48 @@
           "エステの気分::しろ": true,
           "エステの気分::みい": true,
           "エステの気分::うと": true,
+          "LINDA SPA::緒川はるみ": true,
+          "LINDA SPA::飯島なつ": true,
+          "LINDA SPA::品川あみ": true,
+          "LINDA SPA::藤森ありさ": true,
+          "LINDA SPA::有森りら": true,
+          "LINDA SPA::百合川みら": true,
+          "LINDA SPA::森まな": true,
+          "LINDA SPA::本郷りいさ": true,
+          "LINDA SPA::滝川ななこ": true,
+          "LINDA SPA::新藤なな": true,
+          "LINDA SPA::宮田れい": true,
+          "LINDA SPA::鷲見りな": true,
+          "LINDA SPA::及川さくら": true,
+          "LINDA SPA::三ツ矢るり": true,
+          "LINDA SPA::恵美えな": true,
+          "LINDA SPA::水野るか": true,
+          "LINDA SPA::伊藤るな": true,
+          "LINDA SPA::如月りり": true,
+          "LINDA SPA::木下ゆう": true,
+          "LINDA SPA::雛形めぐ": true,
+          "LINDA SPA::篠原りほ": true,
+          "LINDA SPA::仁神のあ": true,
+          "LINDA SPA::佐久間ひなた": true,
+          "LINDA SPA::夏音りぜ": true,
+          "LINDA SPA::倉科みみ": true,
+          "LINDA SPA::中村あい": true,
+          "LINDA SPA::桐生あや": true,
+          "LINDA SPA::松岡あや": true,
+          "LINDA SPA::喜多島あかり": true,
+          "LINDA SPA::佐山ひなの": true,
+          "LINDA SPA::日比野くるみ": true,
+          "LINDA SPA::天野るな": true,
+          "LINDA SPA::五十嵐ゆり": true,
+          "LINDA SPA::今宮カレン": true,
+          "LINDA SPA::堺ゆり": true,
+          "LINDA SPA::黒川あやめ": true,
+          "LINDA SPA::川瀬ここ": true,
+          "LINDA SPA::白沢ゆり": true,
+          "LINDA SPA::三田もなみ": true,
+          "LINDA SPA::天塚みはる": true,
+          "LINDA SPA::十条せいら": true,
+          "LINDA SPA::今江みう": true,
           "NEW+PLUS::南雲るみな": true,
           "NEW+PLUS::百花れいか": true,
           "NEW+PLUS::藤堂ゆり": true,
@@ -4157,7 +4635,6 @@
           "アロマモア::愛川めぐ": true,
           "アロマモア::月野うさぎ": true,
           "アロマモア::加賀美ゆり": true,
-          "アロマモア::佐野ほのか": true,
           "アロマモア::南野ここみ": true,
           "アロマモア::阿達れむ": true,
           "アロマモア::八千草あやめ": true,
@@ -4180,6 +4657,7 @@
           "アロマモア::白花ゆか": true,
           "アロマモア::南雲みさと": true,
           "アロマモア::皆川じゅり": true,
+          "アロマモア::佐野ほのか": true,
           "アロマモア::愛蘭みあ": true,
           "アロマモア::月島えり": true,
           "アロマモア::寿まい": true,
@@ -4216,6 +4694,46 @@
           "エステの気分::ここ": true,
           "エステの気分::みさ": true,
           "エステの気分::れい": true,
+          "LINDA SPA::神谷すずね": true,
+          "LINDA SPA::飯島なつ": true,
+          "LINDA SPA::品川あみ": true,
+          "LINDA SPA::桜井しずく": true,
+          "LINDA SPA::滝川ななこ": true,
+          "LINDA SPA::広瀬みすず": true,
+          "LINDA SPA::君浦はる": true,
+          "LINDA SPA::壇おと": true,
+          "LINDA SPA::中村あい": true,
+          "LINDA SPA::東堂ルカ": true,
+          "LINDA SPA::倉橋ゆずき": true,
+          "LINDA SPA::菊池うみ": true,
+          "LINDA SPA::三ツ矢るり": true,
+          "LINDA SPA::日比野くるみ": true,
+          "LINDA SPA::宮田れい": true,
+          "LINDA SPA::伊藤るな": true,
+          "LINDA SPA::天野るな": true,
+          "LINDA SPA::本多りお": true,
+          "LINDA SPA::日比谷らん": true,
+          "LINDA SPA::関谷かな": true,
+          "LINDA SPA::橋本まなみ": true,
+          "LINDA SPA::夏音りぜ": true,
+          "LINDA SPA::目白あい": true,
+          "LINDA SPA::西島れい": true,
+          "LINDA SPA::波川なみ": true,
+          "LINDA SPA::有栖もも": true,
+          "LINDA SPA::雫石みみ": true,
+          "LINDA SPA::平野あかり": true,
+          "LINDA SPA::秋山ゆかり": true,
+          "LINDA SPA::美月ゆな": true,
+          "LINDA SPA::玉城もも": true,
+          "LINDA SPA::有馬みさき": true,
+          "LINDA SPA::安藤そら": true,
+          "LINDA SPA::川瀬ここ": true,
+          "LINDA SPA::菜月まりな": true,
+          "LINDA SPA::鈴風ゆら": true,
+          "LINDA SPA::春日なな": true,
+          "LINDA SPA::黒川あやめ": true,
+          "LINDA SPA::柊あやか": true,
+          "LINDA SPA::満島あかり": true,
           "NEW+PLUS::髙橋はるか": true,
           "NEW+PLUS::小日向うい": true,
           "NEW+PLUS::橋本まりな": true,
@@ -4238,6 +4756,45 @@
           "NEW+PLUS::片瀬ありす": true
         },
         "2026-12-18": {
+          "LINDA SPA::緒川はるみ": true,
+          "LINDA SPA::品川あみ": true,
+          "LINDA SPA::一条かえで": true,
+          "LINDA SPA::藤森ありさ": true,
+          "LINDA SPA::天野るな": true,
+          "LINDA SPA::及川さくら": true,
+          "LINDA SPA::森まな": true,
+          "LINDA SPA::佐久間ひなた": true,
+          "LINDA SPA::新藤なな": true,
+          "LINDA SPA::中条あきな": true,
+          "LINDA SPA::林みどり": true,
+          "LINDA SPA::矢神えりか": true,
+          "LINDA SPA::三ツ矢るり": true,
+          "LINDA SPA::宮田れい": true,
+          "LINDA SPA::真島きらり": true,
+          "LINDA SPA::恵美えな": true,
+          "LINDA SPA::日比野くるみ": true,
+          "LINDA SPA::雫石みみ": true,
+          "LINDA SPA::橋本まなみ": true,
+          "LINDA SPA::三田もなみ": true,
+          "LINDA SPA::仁神のあ": true,
+          "LINDA SPA::小山えり": true,
+          "LINDA SPA::雛形めぐ": true,
+          "LINDA SPA::湯川なつ": true,
+          "LINDA SPA::桐生あや": true,
+          "LINDA SPA::松岡あや": true,
+          "LINDA SPA::喜多島あかり": true,
+          "LINDA SPA::平野あかり": true,
+          "LINDA SPA::佐山ひなの": true,
+          "LINDA SPA::月城りん": true,
+          "LINDA SPA::川瀬ここ": true,
+          "LINDA SPA::今宮カレン": true,
+          "LINDA SPA::益若つばさ": true,
+          "LINDA SPA::藤沢れい": true,
+          "LINDA SPA::安藤そら": true,
+          "LINDA SPA::天塚みはる": true,
+          "LINDA SPA::黒木ゆずは": true,
+          "LINDA SPA::柊あやか": true,
+          "LINDA SPA::矢野ひかる": true,
           "NEW+PLUS::藤堂ゆり": true,
           "NEW+PLUS::音海かりん": true,
           "NEW+PLUS::小鳥遊みう": true,
@@ -4726,13 +5283,6 @@
           "url": ""
         },
         {
-          "key": "Queendom::守屋みずき",
-          "name": "守屋みずき",
-          "area": "大宮",
-          "shop": "Queendom",
-          "url": ""
-        },
-        {
           "key": "Queendom::宝城れん",
           "name": "宝城れん",
           "area": "大宮",
@@ -4940,10 +5490,6 @@
       ],
       "schedule": {
         "2026-12-12": {
-          "Offsuit::高峰　まや": true,
-          "Offsuit::黒木　ゆみ": true,
-          "Offsuit::一二三　さつき": true,
-          "Offsuit::高比良　いずみ": true,
           "Offsuit::白石　えま": true,
           "Offsuit::月見　あむ": true,
           "Offsuit::白雪　ゆうこ": true,
@@ -4960,23 +5506,26 @@
           "Offsuit::野田　りん": true,
           "Offsuit::いちか": true,
           "Offsuit::月城　さら": true,
+          "Offsuit::高峰　まや": true,
           "Offsuit::黒崎　いちご": true,
           "Offsuit::天使　ひめな": true,
           "Offsuit::与田　ゆらの": true,
+          "Offsuit::黒木　ゆみ": true,
+          "Offsuit::一二三　さつき": true,
+          "Offsuit::高比良　いずみ": true,
           "Offsuit::前田　せな": true,
           "Queendom::野咲ののか": true,
           "Queendom::桐谷すい": true,
           "Queendom::長濱ゆいな": true,
           "Queendom::宝城れん": true,
-          "Queendom::守屋みずき": true,
           "Queendom::城之内まふゆ": true,
           "Queendom::帝えな": true,
           "Queendom::東雲けい": true,
-          "Queendom::九条つばき": true,
           "Queendom::金木さゆり": true,
           "Queendom::成瀬えま": true,
           "Queendom::池田かりな": true,
           "Queendom::大塚のあ": true,
+          "Queendom::九条つばき": true,
           "Queendom::大林あいみ": true,
           "Queendom::楠ひなの": true,
           "Queendom::桃瀬もも": true,
@@ -5073,6 +5622,7 @@
           "Offsuit::真鍋　りりか": true,
           "Offsuit::今井　蛍": true,
           "Offsuit::成瀬　しおん": true,
+          "Offsuit::桃園　かれん": true,
           "Offsuit::天使　ひめな": true,
           "Offsuit::りお": true,
           "Offsuit::神楽　ゆん": true,
@@ -5082,7 +5632,6 @@
           "Offsuit::白咲　まな": true,
           "Offsuit::吉岡　みれい": true,
           "Offsuit::鈴音　えり": true,
-          "Offsuit::桃園　かれん": true,
           "Offsuit::夏川りんね": true
         },
         "2026-12-16": {
@@ -5497,7 +6046,6 @@
       ],
       "schedule": {
         "2026-12-12": {
-          "ささやき::平松りんか": true,
           "ささやき::神楽そら": true,
           "ささやき::白鳥れいか": true,
           "ささやき::茅野きく": true,
@@ -5524,6 +6072,7 @@
           "ささやき::白金れいな": true,
           "ささやき::月城みかぜ": true,
           "ささやき::小野田ゆら": true,
+          "ささやき::平松りんか": true,
           "ささやき::四季いちか": true,
           "ささやき::霞ゆうき": true
         },
@@ -5924,17 +6473,17 @@
         "2026-12-12": {
           "トキョプラ::佐藤まゆ": true,
           "トキョプラ::桃木もな♦︎": true,
+          "トキョプラ::白野すず♦︎": true,
           "トキョプラ::森あかり♦︎": true,
           "トキョプラ::小日向ちい♦︎": true,
-          "トキョプラ::白野すず♦︎": true,
           "トキョプラ::氷室いろは♦︎": true,
           "トキョプラ::河北ゆきな": true,
           "トキョプラ::胡桃りほ♦︎": true,
           "トキョプラ::水瀬せな♦︎": true,
           "トキョプラ::寺西みあり": true,
-          "トキョプラ::三柴わかな♦︎": true,
           "トキョプラ::七沢かりん♦︎": true,
           "トキョプラ::京本あや♦︎": true,
+          "トキョプラ::三柴わかな♦︎": true,
           "トキョプラ::岩佐のぞみ♦︎": true,
           "トキョプラ::水入まき♦︎": true,
           "トキョプラ::一色ゆう♦︎": true,
@@ -5965,9 +6514,9 @@
           "トキョプラ::桜井ひより♦︎": true,
           "トキョプラ::白瀬まりあ♦︎": true,
           "トキョプラ::荻野目りんご": true,
-          "トキョプラ::有栖りこ♦︎": true,
           "トキョプラ::一色ゆう♦︎": true,
           "トキョプラ::愛須める♦︎": true,
+          "トキョプラ::有栖りこ♦︎": true,
           "トキョプラ::七沢かりん♦︎": true
         },
         "2026-12-14": {
@@ -5977,6 +6526,7 @@
           "トキョプラ::水瀬せな♦︎": true,
           "トキョプラ::長濱ももか♦︎": true,
           "トキョプラ::渚みおり♦︎": true,
+          "トキョプラ::七沢かりん♦︎": true,
           "トキョプラ::森あかり♦︎": true,
           "トキョプラ::野尻さき": true,
           "トキョプラ::小鳥遊もね": true,
