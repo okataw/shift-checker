@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T00:41:59+09:00",
+  "generated_at": "2026-12-13T03:28:16+09:00",
   "regions": {
     "神奈川": {
       "therapists": [
@@ -522,11 +522,67 @@
           "url": "https://greenapple-esthe.com/therapist/59960"
         },
         {
+          "key": "グリーンアップル::あさか",
+          "name": "あさか",
+          "area": "向ケ丘遊園",
+          "shop": "グリーンアップル",
+          "url": "https://greenapple-esthe.com/therapist/71453"
+        },
+        {
+          "key": "グリーンアップル::あすか",
+          "name": "あすか",
+          "area": "登戸",
+          "shop": "グリーンアップル",
+          "url": "https://greenapple-esthe.com/therapist/76169"
+        },
+        {
+          "key": "グリーンアップル::あすな",
+          "name": "あすな",
+          "area": "登戸",
+          "shop": "グリーンアップル",
+          "url": "https://greenapple-esthe.com/therapist/37693"
+        },
+        {
+          "key": "グリーンアップル::あみ",
+          "name": "あみ",
+          "area": "稲田堤",
+          "shop": "グリーンアップル",
+          "url": "https://greenapple-esthe.com/therapist/71455"
+        },
+        {
+          "key": "グリーンアップル::あめ",
+          "name": "あめ",
+          "area": "新百合ヶ丘",
+          "shop": "グリーンアップル",
+          "url": "https://greenapple-esthe.com/therapist/74814"
+        },
+        {
+          "key": "グリーンアップル::あゆ",
+          "name": "あゆ",
+          "area": "稲田堤",
+          "shop": "グリーンアップル",
+          "url": "https://greenapple-esthe.com/therapist/63354"
+        },
+        {
           "key": "グリーンアップル::えむ",
           "name": "えむ",
           "area": "向ケ丘遊園",
           "shop": "グリーンアップル",
           "url": "https://greenapple-esthe.com/therapist/60960"
+        },
+        {
+          "key": "グリーンアップル::きい",
+          "name": "きい",
+          "area": "登戸",
+          "shop": "グリーンアップル",
+          "url": "https://greenapple-esthe.com/therapist/71572"
+        },
+        {
+          "key": "グリーンアップル::きき",
+          "name": "きき",
+          "area": "稲田堤",
+          "shop": "グリーンアップル",
+          "url": "https://greenapple-esthe.com/therapist/81379"
         },
         {
           "key": "グリーンアップル::きこ",
@@ -550,6 +606,55 @@
           "url": "https://greenapple-esthe.com/therapist/80526"
         },
         {
+          "key": "グリーンアップル::ここな",
+          "name": "ここな",
+          "area": "向ケ丘遊園",
+          "shop": "グリーンアップル",
+          "url": "https://greenapple-esthe.com/therapist/75835"
+        },
+        {
+          "key": "グリーンアップル::しの",
+          "name": "しの",
+          "area": "新百合ヶ丘",
+          "shop": "グリーンアップル",
+          "url": "https://greenapple-esthe.com/therapist/34546"
+        },
+        {
+          "key": "グリーンアップル::しゅうか",
+          "name": "しゅうか",
+          "area": "登戸",
+          "shop": "グリーンアップル",
+          "url": "https://greenapple-esthe.com/therapist/60957"
+        },
+        {
+          "key": "グリーンアップル::しろな",
+          "name": "しろな",
+          "area": "向ケ丘遊園",
+          "shop": "グリーンアップル",
+          "url": "https://greenapple-esthe.com/therapist/83002"
+        },
+        {
+          "key": "グリーンアップル::じゅな",
+          "name": "じゅな",
+          "area": "稲田堤",
+          "shop": "グリーンアップル",
+          "url": "https://greenapple-esthe.com/therapist/79741"
+        },
+        {
+          "key": "グリーンアップル::すい",
+          "name": "すい",
+          "area": "登戸",
+          "shop": "グリーンアップル",
+          "url": "https://greenapple-esthe.com/therapist/34189"
+        },
+        {
+          "key": "グリーンアップル::すず",
+          "name": "すず",
+          "area": "稲田堤",
+          "shop": "グリーンアップル",
+          "url": "https://greenapple-esthe.com/therapist/26504"
+        },
+        {
           "key": "グリーンアップル::すみれ",
           "name": "すみれ",
           "area": "向ケ丘遊園",
@@ -557,11 +662,39 @@
           "url": "https://greenapple-esthe.com/therapist/81373"
         },
         {
+          "key": "グリーンアップル::すや",
+          "name": "すや",
+          "area": "登戸",
+          "shop": "グリーンアップル",
+          "url": "https://greenapple-esthe.com/therapist/28513"
+        },
+        {
+          "key": "グリーンアップル::せな",
+          "name": "せな",
+          "area": "登戸",
+          "shop": "グリーンアップル",
+          "url": "https://greenapple-esthe.com/therapist/43080"
+        },
+        {
           "key": "グリーンアップル::ちか",
           "name": "ちか",
           "area": "登戸",
           "shop": "グリーンアップル",
           "url": "https://greenapple-esthe.com/therapist/63816"
+        },
+        {
+          "key": "グリーンアップル::なぎさ",
+          "name": "なぎさ",
+          "area": "向ケ丘遊園",
+          "shop": "グリーンアップル",
+          "url": "https://greenapple-esthe.com/therapist/74965"
+        },
+        {
+          "key": "グリーンアップル::なつき",
+          "name": "なつき",
+          "area": "登戸",
+          "shop": "グリーンアップル",
+          "url": "https://greenapple-esthe.com/therapist/21489"
         },
         {
           "key": "グリーンアップル::ねね",
@@ -578,6 +711,13 @@
           "url": "https://greenapple-esthe.com/therapist/54780"
         },
         {
+          "key": "グリーンアップル::のん",
+          "name": "のん",
+          "area": "新百合ヶ丘",
+          "shop": "グリーンアップル",
+          "url": "https://greenapple-esthe.com/therapist/63173"
+        },
+        {
           "key": "グリーンアップル::ぱん",
           "name": "ぱん",
           "area": "登戸",
@@ -590,6 +730,27 @@
           "area": "登戸",
           "shop": "グリーンアップル",
           "url": "https://greenapple-esthe.com/therapist/42470"
+        },
+        {
+          "key": "グリーンアップル::ひまわり",
+          "name": "ひまわり",
+          "area": "登戸",
+          "shop": "グリーンアップル",
+          "url": "https://greenapple-esthe.com/therapist/28055"
+        },
+        {
+          "key": "グリーンアップル::まどか",
+          "name": "まどか",
+          "area": "登戸",
+          "shop": "グリーンアップル",
+          "url": "https://greenapple-esthe.com/therapist/56986"
+        },
+        {
+          "key": "グリーンアップル::まや",
+          "name": "まや",
+          "area": "稲田堤",
+          "shop": "グリーンアップル",
+          "url": "https://greenapple-esthe.com/therapist/62217"
         },
         {
           "key": "グリーンアップル::みく",
@@ -606,11 +767,46 @@
           "url": "https://greenapple-esthe.com/therapist/31614"
         },
         {
+          "key": "グリーンアップル::みゆ",
+          "name": "みゆ",
+          "area": "登戸",
+          "shop": "グリーンアップル",
+          "url": "https://greenapple-esthe.com/therapist/82893"
+        },
+        {
+          "key": "グリーンアップル::みる",
+          "name": "みる",
+          "area": "稲田堤",
+          "shop": "グリーンアップル",
+          "url": "https://greenapple-esthe.com/therapist/74908"
+        },
+        {
+          "key": "グリーンアップル::むぎ",
+          "name": "むぎ",
+          "area": "登戸",
+          "shop": "グリーンアップル",
+          "url": "https://greenapple-esthe.com/therapist/20926"
+        },
+        {
+          "key": "グリーンアップル::ゆい",
+          "name": "ゆい",
+          "area": "新百合ヶ丘",
+          "shop": "グリーンアップル",
+          "url": "https://greenapple-esthe.com/therapist/32857"
+        },
+        {
           "key": "グリーンアップル::ゆうみ",
           "name": "ゆうみ",
           "area": "登戸",
           "shop": "グリーンアップル",
           "url": "https://greenapple-esthe.com/therapist/72687"
+        },
+        {
+          "key": "グリーンアップル::ゆかな",
+          "name": "ゆかな",
+          "area": "登戸",
+          "shop": "グリーンアップル",
+          "url": "https://greenapple-esthe.com/therapist/41135"
         },
         {
           "key": "グリーンアップル::ゆの",
@@ -620,11 +816,74 @@
           "url": "https://greenapple-esthe.com/therapist/63815"
         },
         {
+          "key": "グリーンアップル::ゆま",
+          "name": "ゆま",
+          "area": "登戸",
+          "shop": "グリーンアップル",
+          "url": "https://greenapple-esthe.com/therapist/70828"
+        },
+        {
+          "key": "グリーンアップル::ゆりか",
+          "name": "ゆりか",
+          "area": "登戸",
+          "shop": "グリーンアップル",
+          "url": "https://greenapple-esthe.com/therapist/63742"
+        },
+        {
+          "key": "グリーンアップル::ゆん",
+          "name": "ゆん",
+          "area": "稲田堤",
+          "shop": "グリーンアップル",
+          "url": "https://greenapple-esthe.com/therapist/64710"
+        },
+        {
+          "key": "グリーンアップル::よつば",
+          "name": "よつば",
+          "area": "登戸",
+          "shop": "グリーンアップル",
+          "url": "https://greenapple-esthe.com/therapist/82889"
+        },
+        {
+          "key": "グリーンアップル::らら",
+          "name": "らら",
+          "area": "向ケ丘遊園",
+          "shop": "グリーンアップル",
+          "url": "https://greenapple-esthe.com/therapist/42127"
+        },
+        {
+          "key": "グリーンアップル::りおん",
+          "name": "りおん",
+          "area": "登戸",
+          "shop": "グリーンアップル",
+          "url": "https://greenapple-esthe.com/therapist/84307"
+        },
+        {
+          "key": "グリーンアップル::りこ",
+          "name": "りこ",
+          "area": "向ケ丘遊園",
+          "shop": "グリーンアップル",
+          "url": "https://greenapple-esthe.com/therapist/77254"
+        },
+        {
           "key": "グリーンアップル::りさ",
           "name": "りさ",
           "area": "稲田堤",
           "shop": "グリーンアップル",
           "url": "https://greenapple-esthe.com/therapist/83783"
+        },
+        {
+          "key": "グリーンアップル::りつ",
+          "name": "りつ",
+          "area": "登戸",
+          "shop": "グリーンアップル",
+          "url": "https://greenapple-esthe.com/therapist/84308"
+        },
+        {
+          "key": "グリーンアップル::りほ",
+          "name": "りほ",
+          "area": "登戸",
+          "shop": "グリーンアップル",
+          "url": "https://greenapple-esthe.com/therapist/49438"
         },
         {
           "key": "グリーンアップル::るしあ",
@@ -639,6 +898,20 @@
           "area": "稲田堤",
           "shop": "グリーンアップル",
           "url": "https://greenapple-esthe.com/therapist/49927"
+        },
+        {
+          "key": "グリーンアップル::るん",
+          "name": "るん",
+          "area": "登戸",
+          "shop": "グリーンアップル",
+          "url": "https://greenapple-esthe.com/therapist/23182"
+        },
+        {
+          "key": "グリーンアップル::れの",
+          "name": "れの",
+          "area": "登戸",
+          "shop": "グリーンアップル",
+          "url": "https://greenapple-esthe.com/therapist/83558"
         },
         {
           "key": "Tigger::あい",
@@ -898,10 +1171,10 @@
       "schedule": {
         "2026-12-13": {
           "アマテラス横浜::さあや": true,
-          "アマテラス横浜::れいか": true,
           "アマテラス横浜::せり": true,
           "アマテラス横浜::のん": true,
           "アマテラス横浜::みつり": true,
+          "アマテラス横浜::れいか": true,
           "アマテラス横浜::ぴあの": true,
           "アマテラス横浜::ひな": true,
           "アマテラス横浜::りつ": true,
@@ -948,7 +1221,6 @@
           "Tigger::めぐ": true,
           "Tigger::しの": true,
           "Tigger::りお": true,
-          "Tigger::みこと": true,
           "Tigger::いろは": true,
           "Tigger::れい": true,
           "Tigger::ほたる": true,
@@ -956,6 +1228,7 @@
           "Tigger::はる": true,
           "Tigger::れいか": true,
           "Tigger::まりな": true,
+          "Tigger::みこと": true,
           "Tigger::ぴゅあ": true,
           "Tigger::ゆり": true,
           "Tigger::ましろ": true,
@@ -994,6 +1267,16 @@
           "アマテラス横浜::りせ": true,
           "アマテラス横浜::るる": true,
           "アマテラス横浜::ほのか": true,
+          "グリーンアップル::きい": true,
+          "グリーンアップル::しゅうか": true,
+          "グリーンアップル::すみれ": true,
+          "グリーンアップル::ひまわり": true,
+          "グリーンアップル::りおん": true,
+          "グリーンアップル::すず": true,
+          "グリーンアップル::ゆい": true,
+          "グリーンアップル::ゆりか": true,
+          "グリーンアップル::ゆん": true,
+          "グリーンアップル::りさ": true,
           "Tigger::りな": true,
           "Tigger::いちか": true,
           "Tigger::のどか": true,
@@ -1040,6 +1323,22 @@
           "アマテラス横浜::るる": true,
           "アマテラス横浜::なえ": true,
           "アマテラス横浜::ほのか": true,
+          "グリーンアップル::ゆかな": true,
+          "グリーンアップル::きい": true,
+          "グリーンアップル::すず": true,
+          "グリーンアップル::みく": true,
+          "グリーンアップル::あすな": true,
+          "グリーンアップル::えむ": true,
+          "グリーンアップル::あめ": true,
+          "グリーンアップル::なぎさ": true,
+          "グリーンアップル::あすか": true,
+          "グリーンアップル::あかり": true,
+          "グリーンアップル::らら": true,
+          "グリーンアップル::あみ": true,
+          "グリーンアップル::すや": true,
+          "グリーンアップル::るる": true,
+          "グリーンアップル::みる": true,
+          "グリーンアップル::れの": true,
           "Tigger::きょう": true,
           "Tigger::まりな": true,
           "Tigger::のどか": true,
@@ -1088,6 +1387,16 @@
           "アマテラス横浜::にこ": true,
           "アマテラス横浜::ひなた": true,
           "アマテラス横浜::さえ": true,
+          "グリーンアップル::まどか": true,
+          "グリーンアップル::しゅうか": true,
+          "グリーンアップル::あめ": true,
+          "グリーンアップル::あすか": true,
+          "グリーンアップル::りおん": true,
+          "グリーンアップル::きこ": true,
+          "グリーンアップル::ひなこ": true,
+          "グリーンアップル::しの": true,
+          "グリーンアップル::せな": true,
+          "グリーンアップル::ゆま": true,
           "Tigger::めぐ": true,
           "Tigger::あず": true,
           "Tigger::りな": true,
@@ -1127,15 +1436,28 @@
           "アマテラス横浜::けい": true,
           "アマテラス横浜::みらい": true,
           "アマテラス横浜::のあ": true,
-          "アマテラス横浜::ここあ": true,
           "アマテラス横浜::ちなつ": true,
           "アマテラス横浜::るな": true,
           "アマテラス横浜::りりさ": true,
           "アマテラス横浜::ひまり": true,
           "アマテラス横浜::ましろ": true,
+          "アマテラス横浜::ここあ": true,
           "アマテラス横浜::りせ": true,
           "アマテラス横浜::ゆのん": true,
           "アマテラス横浜::かなえ": true,
+          "グリーンアップル::ここな": true,
+          "グリーンアップル::むぎ": true,
+          "グリーンアップル::しゅうか": true,
+          "グリーンアップル::あすか": true,
+          "グリーンアップル::りつ": true,
+          "グリーンアップル::すい": true,
+          "グリーンアップル::のん": true,
+          "グリーンアップル::あゆ": true,
+          "グリーンアップル::よつば": true,
+          "グリーンアップル::るる": true,
+          "グリーンアップル::まや": true,
+          "グリーンアップル::りこ": true,
+          "グリーンアップル::りさ": true,
           "Tigger::めぐ": true,
           "Tigger::きょう": true,
           "Tigger::さくや": true,
@@ -1190,6 +1512,17 @@
           "アマテラス横浜::みお": true,
           "アマテラス横浜::はな": true,
           "アマテラス横浜::るる": true,
+          "グリーンアップル::まどか": true,
+          "グリーンアップル::きい": true,
+          "グリーンアップル::じゅな": true,
+          "グリーンアップル::しろな": true,
+          "グリーンアップル::むぎ": true,
+          "グリーンアップル::みく": true,
+          "グリーンアップル::ゆうみ": true,
+          "グリーンアップル::ひなこ": true,
+          "グリーンアップル::りほ": true,
+          "グリーンアップル::きき": true,
+          "グリーンアップル::ここ": true,
           "Tigger::めぐ": true,
           "Tigger::ひかり": true,
           "Tigger::きょう": true,
@@ -1222,13 +1555,13 @@
           "アマテラス横浜::りお": true,
           "アマテラス横浜::りま": true,
           "アマテラス横浜::りつ": true,
-          "アマテラス横浜::かりん": true,
           "アマテラス横浜::ゆめ": true,
           "アマテラス横浜::じゅな": true,
           "アマテラス横浜::もみじ": true,
           "アマテラス横浜::うみ": true,
           "アマテラス横浜::おと": true,
           "アマテラス横浜::ゆみ": true,
+          "アマテラス横浜::かりん": true,
           "アマテラス横浜::きなこ": true,
           "アマテラス横浜::この": true,
           "アマテラス横浜::ぴあの": true,
@@ -1243,6 +1576,18 @@
           "アマテラス横浜::かなえ": true,
           "アマテラス横浜::るな": true,
           "アマテラス横浜::るる": true,
+          "グリーンアップル::あさか": true,
+          "グリーンアップル::あめ": true,
+          "グリーンアップル::なぎさ": true,
+          "グリーンアップル::すみれ": true,
+          "グリーンアップル::なつき": true,
+          "グリーンアップル::りほ": true,
+          "グリーンアップル::あかり": true,
+          "グリーンアップル::ここ": true,
+          "グリーンアップル::るん": true,
+          "グリーンアップル::すず": true,
+          "グリーンアップル::せな": true,
+          "グリーンアップル::みゆ": true,
           "Tigger::あず": true,
           "Tigger::まりな": true,
           "Tigger::いちか": true,
@@ -4168,7 +4513,6 @@
           "アロマモア::白雪めい": true,
           "アロマモア::光月みさ": true,
           "アロマモア::白鳥みなも": true,
-          "アロマモア::白羽せいら": true,
           "アロマモア::音海あんな": true,
           "アロマモア::神楽みく": true,
           "アロマモア::姫野あい": true,
@@ -4186,7 +4530,6 @@
           "アロマモア::桃愛りこ": true,
           "アロマモア::新垣ひかり": true,
           "アロマモア::一ノ瀬みるく": true,
-          "アロマモア::星乃もか": true,
           "アロマモア::立花るい": true,
           "アロマモア::愛原めい": true,
           "アロマモア::愛川めぐ": true,
@@ -4201,9 +4544,11 @@
           "アロマモア::早乙女まい": true,
           "アロマモア::千里ひかる": true,
           "アロマモア::加美乃まりん": true,
+          "アロマモア::星乃もか": true,
           "アロマモア::月島えり": true,
           "アロマモア::花籠りま": true,
           "アロマモア::浜辺さな": true,
+          "アロマモア::白羽せいら": true,
           "アロマモア::麻美りん": true,
           "アロマモア::四葉かなの": true,
           "アロマモア::日南いろは": true,
@@ -4246,6 +4591,8 @@
           "エステの気分::まきま": true,
           "エステの気分::るい": true,
           "エステの気分::せりな": true,
+          "エステの気分::なつ": true,
+          "エステの気分::ここ": true,
           "LINDA SPA::緒川はるみ": true,
           "LINDA SPA::一条かえで": true,
           "LINDA SPA::広瀬みすず": true,
@@ -4280,19 +4627,19 @@
           "LINDA SPA::川瀬ここ": true,
           "LINDA SPA::柊あやか": true,
           "LINDA SPA::稲森すず": true,
-          "NEW+PLUS::雪野りな": true,
-          "NEW+PLUS::三澄こはる": true,
-          "NEW+PLUS::如月るな": true,
-          "NEW+PLUS::渚すず": true,
           "NEW+PLUS::水瀬みなみ": true,
           "NEW+PLUS::工藤るか": true,
           "NEW+PLUS::姫来みあり": true,
           "NEW+PLUS::水城さくら": true,
+          "NEW+PLUS::渚すず": true,
           "NEW+PLUS::弓乃かほ": true,
           "NEW+PLUS::柳冬実": true,
+          "NEW+PLUS::雪野りな": true,
           "NEW+PLUS::百花れいか": true,
           "NEW+PLUS::苺あめ": true,
+          "NEW+PLUS::三澄こはる": true,
           "NEW+PLUS::清水りり": true,
+          "NEW+PLUS::如月るな": true,
           "NEW+PLUS::白雪みるく": true,
           "NEW+PLUS::百瀬ゆあ": true,
           "NEW+PLUS::のあ": true,
@@ -4438,18 +4785,15 @@
           "LINDA SPA::桜井しずく": true,
           "LINDA SPA::中条あきな": true,
           "LINDA SPA::稲森すず": true,
-          "NEW+PLUS::篠崎なつ": true,
-          "NEW+PLUS::高瀬さゆり": true,
-          "NEW+PLUS::皇いちか": true,
-          "NEW+PLUS::二ノ宮さな": true,
-          "NEW+PLUS::桃園めぐみ": true,
-          "NEW+PLUS::神田きら": true,
           "NEW+PLUS::水城さくら": true,
+          "NEW+PLUS::篠崎なつ": true,
           "NEW+PLUS::花園あかね": true,
           "NEW+PLUS::三上もも": true,
           "NEW+PLUS::御影なぎ": true,
           "NEW+PLUS::音海かりん": true,
+          "NEW+PLUS::高瀬さゆり": true,
           "NEW+PLUS::森下すず": true,
+          "NEW+PLUS::皇いちか": true,
           "NEW+PLUS::姫来みあり": true,
           "NEW+PLUS::九条かなえ": true,
           "NEW+PLUS::のあ": true,
@@ -4458,6 +4802,9 @@
           "NEW+PLUS::伊織らえ": true,
           "NEW+PLUS::松本みゆう": true,
           "NEW+PLUS::吉沢えりか": true,
+          "NEW+PLUS::二ノ宮さな": true,
+          "NEW+PLUS::桃園めぐみ": true,
+          "NEW+PLUS::神田きら": true,
           "ウサじょ学園::かぐや": true,
           "ウサじょ学園::みう": true,
           "ウサじょ学園::ゆか": true,
@@ -4478,7 +4825,6 @@
           "アロマモア::美咲あいか": true,
           "アロマモア::水瀬はるか": true,
           "アロマモア::夏乃うた": true,
-          "アロマモア::琥珀たお": true,
           "アロマモア::百瀬りりあ": true,
           "アロマモア::愛沢かぐや": true,
           "アロマモア::緋色れい": true,
@@ -4522,6 +4868,7 @@
           "アロマモア::神宮れいか": true,
           "アロマモア::綾瀬ねね": true,
           "アロマモア::日南いろは": true,
+          "アロマモア::琥珀たお": true,
           "アロマモア::広末みさ": true,
           "アロマモア::胡桃のあ": true,
           "エステの気分::ありす": true,
@@ -4852,6 +5199,7 @@
           "エステの気分::ひかる": true,
           "エステの気分::まい": true,
           "エステの気分::みなみ": true,
+          "エステの気分::あのん": true,
           "エステの気分::まる": true,
           "エステの気分::すい": true,
           "エステの気分::れいな": true,
@@ -6103,11 +6451,6 @@
       "schedule": {
         "2026-12-13": {
           "Offsuit::高峰　まや": true,
-          "Offsuit::前田　せな": true,
-          "Offsuit::一二三　さつき": true,
-          "Offsuit::天野　こころ": true,
-          "Offsuit::神楽　ゆん": true,
-          "Offsuit::高比良　いずみ": true,
           "Offsuit::篠崎　りあ": true,
           "Offsuit::白羽うゆ": true,
           "Offsuit::桃瀬　えれな": true,
@@ -6127,15 +6470,18 @@
           "Offsuit::いちか": true,
           "Offsuit::夏川りんね": true,
           "Offsuit::水澤　すみれ": true,
+          "Offsuit::前田　せな": true,
           "Offsuit::黒崎　いちご": true,
+          "Offsuit::一二三　さつき": true,
+          "Offsuit::天野　こころ": true,
+          "Offsuit::神楽　ゆん": true,
+          "Offsuit::高比良　いずみ": true,
           "Queendom::長濱ゆいな": true,
           "Queendom::宝城れん": true,
           "Queendom::勅使川原みこ": true,
-          "Queendom::山咲あや": true,
           "Queendom::七瀬まむ": true,
           "Queendom::大塚のあ": true,
           "Queendom::西園寺きらら": true,
-          "Queendom::池田かりな": true,
           "Queendom::篠塚ゆの": true,
           "Queendom::楠ひなの": true,
           "Queendom::桐谷すい": true,
@@ -6147,6 +6493,7 @@
           "Queendom::宮城ゆき": true,
           "Queendom::白石なぎさ": true,
           "Queendom::天音るい": true,
+          "Queendom::山咲あや": true,
           "Queendom::咲良えのん": true
         },
         "2026-12-14": {
@@ -7056,9 +7403,9 @@
           "ささやき::御堂ゆり": true,
           "ささやき::倉田みほ": true,
           "ささやき::佐山ひおり": true,
-          "ささやき::恋宵るな": true,
           "ささやき::青空あみか": true,
           "ささやき::小倉ゆうな": true,
+          "ささやき::東雲なの": true,
           "ささやき::柚木りお": true,
           "ささやき::氷室きょうか": true,
           "ささやき::美谷さや": true,
@@ -7592,11 +7939,11 @@
           "トキョプラ::小日向ちい♦︎": true,
           "トキョプラ::白野すず♦︎": true,
           "トキョプラ::河北ゆきな": true,
-          "トキョプラ::森あかり♦︎": true,
           "トキョプラ::三柴わかな♦︎": true,
           "トキョプラ::氷室いろは♦︎": true,
           "トキョプラ::愛川りお": true,
           "トキョプラ::水瀬せな♦︎": true,
+          "トキョプラ::森あかり♦︎": true,
           "トキョプラ::桜井ひより♦︎": true,
           "トキョプラ::岩佐のぞみ♦︎": true,
           "トキョプラ::白瀬まりあ♦︎": true,
