@@ -1,15 +1,15 @@
 {
   "shop": "ささやき",
   "region": "千葉",
-  "updated_at": "2026-12-12T20:17:46+09:00",
+  "updated_at": "2026-12-13T00:41:59+09:00",
   "dates": [
-    "2026-12-12",
     "2026-12-13",
     "2026-12-14",
     "2026-12-15",
     "2026-12-16",
     "2026-12-17",
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-19"
   ],
   "therapists": [
     {
@@ -26,11 +26,6 @@
       "name": "七海りの",
       "area": "",
       "url": "https://sasayaki-esthe.com/item_10035042.html"
-    },
-    {
-      "name": "三上あいね",
-      "area": "",
-      "url": "https://sasayaki-esthe.com/item_10039495.html"
     },
     {
       "name": "三浦わかな",
@@ -88,11 +83,6 @@
       "url": "https://sasayaki-esthe.com/item_10030271.html"
     },
     {
-      "name": "四季いちか",
-      "area": "",
-      "url": "https://sasayaki-esthe.com/item_10029216.html"
-    },
-    {
       "name": "夏目りく",
       "area": "",
       "url": "https://sasayaki-esthe.com/item_10031199.html"
@@ -121,11 +111,6 @@
       "name": "小倉ゆうな",
       "area": "",
       "url": "https://sasayaki-esthe.com/item_10040389.html"
-    },
-    {
-      "name": "小宮もな",
-      "area": "",
-      "url": "https://sasayaki-esthe.com/item_10041162.html"
     },
     {
       "name": "小野田ゆら",
@@ -226,11 +211,6 @@
       "name": "朝倉まりえ",
       "area": "",
       "url": "https://sasayaki-esthe.com/item_10044020.html"
-    },
-    {
-      "name": "朝霧ゆきは",
-      "area": "",
-      "url": "https://sasayaki-esthe.com/item_10043785.html"
     },
     {
       "name": "朝顔りゆ",
@@ -353,11 +333,6 @@
       "url": "https://sasayaki-esthe.com/item_10042597.html"
     },
     {
-      "name": "福丸らむ",
-      "area": "",
-      "url": "https://sasayaki-esthe.com/item_10039646.html"
-    },
-    {
       "name": "福原みこと",
       "area": "",
       "url": "https://sasayaki-esthe.com/item_10043052.html"
@@ -408,11 +383,6 @@
       "url": "https://sasayaki-esthe.com/item_10035569.html"
     },
     {
-      "name": "雪乃れん",
-      "area": "",
-      "url": "https://sasayaki-esthe.com/item_10038696.html"
-    },
-    {
       "name": "雪白みる",
       "area": "",
       "url": "https://sasayaki-esthe.com/item_10036422.html"
@@ -454,36 +424,6 @@
     }
   ],
   "schedule": {
-    "2026-12-12": [
-      "御堂ゆり",
-      "青空あみか",
-      "三上あいね",
-      "秋山れんか",
-      "白石あゆ",
-      "新山れな",
-      "北園らん",
-      "間宮かりん",
-      "龍宮もか",
-      "津田みすず",
-      "湊川やちる",
-      "白金れいな",
-      "月城みかぜ",
-      "小野田ゆら",
-      "平松りんか",
-      "四季いちか",
-      "二宮しんり",
-      "鏡花あやめ",
-      "茅野きく",
-      "神楽そら",
-      "桜てん",
-      "小宮もな",
-      "白鳥れいか",
-      "霞ゆうき",
-      "朝霧ゆきは",
-      "倉田みほ",
-      "雪乃れん",
-      "福丸らむ"
-    ],
     "2026-12-13": [
       "秋山れんか",
       "神楽そら",
@@ -684,6 +624,7 @@
       "高島ちな",
       "小野田ゆら",
       "霞ゆうき"
-    ]
+    ],
+    "2026-12-19": []
   }
 }
