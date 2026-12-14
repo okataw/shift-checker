@@ -1,15 +1,15 @@
 {
   "shop": "グリーンアップル",
   "region": "神奈川",
-  "updated_at": "2026-12-14T19:48:11+09:00",
+  "updated_at": "2026-12-15T00:42:17+09:00",
   "dates": [
-    "2026-12-14",
     "2026-12-15",
     "2026-12-16",
     "2026-12-17",
     "2026-12-18",
     "2026-12-19",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-21"
   ],
   "therapists": [
     {
@@ -69,18 +69,13 @@
     },
     {
       "name": "きい",
-      "area": "登戸",
+      "area": "稲田堤",
       "url": "https://greenapple-esthe.com/therapist/71572"
     },
     {
       "name": "きき",
       "area": "稲田堤",
       "url": "https://greenapple-esthe.com/therapist/81379"
-    },
-    {
-      "name": "きくな",
-      "area": "登戸",
-      "url": "https://greenapple-esthe.com/therapist/81372"
     },
     {
       "name": "きこ",
@@ -101,6 +96,11 @@
       "name": "ここな",
       "area": "向ケ丘遊園",
       "url": "https://greenapple-esthe.com/therapist/75835"
+    },
+    {
+      "name": "ことり",
+      "area": "登戸",
+      "url": "https://greenapple-esthe.com/therapist/84831"
     },
     {
       "name": "さくらこ",
@@ -139,7 +139,7 @@
     },
     {
       "name": "すず",
-      "area": "稲田堤",
+      "area": "登戸",
       "url": "https://greenapple-esthe.com/therapist/26504"
     },
     {
@@ -149,7 +149,7 @@
     },
     {
       "name": "すみれ",
-      "area": "登戸",
+      "area": "稲田堤",
       "url": "https://greenapple-esthe.com/therapist/81373"
     },
     {
@@ -168,11 +168,6 @@
       "url": "https://greenapple-esthe.com/therapist/20705"
     },
     {
-      "name": "そら",
-      "area": "登戸",
-      "url": "https://greenapple-esthe.com/therapist/34541"
-    },
-    {
       "name": "ちか",
       "area": "稲田堤",
       "url": "https://greenapple-esthe.com/therapist/63816"
@@ -186,6 +181,11 @@
       "name": "なつき",
       "area": "登戸",
       "url": "https://greenapple-esthe.com/therapist/21489"
+    },
+    {
+      "name": "ねね",
+      "area": "向ケ丘遊園",
+      "url": "https://greenapple-esthe.com/therapist/84306"
     },
     {
       "name": "のどか",
@@ -203,24 +203,9 @@
       "url": "https://greenapple-esthe.com/therapist/42470"
     },
     {
-      "name": "ひなの",
-      "area": "向ケ丘遊園",
-      "url": "https://greenapple-esthe.com/therapist/84309"
-    },
-    {
       "name": "ひびき",
       "area": "登戸",
       "url": "https://greenapple-esthe.com/therapist/19363"
-    },
-    {
-      "name": "ひまわり",
-      "area": "登戸",
-      "url": "https://greenapple-esthe.com/therapist/28055"
-    },
-    {
-      "name": "ひめ",
-      "area": "新百合ヶ丘",
-      "url": "https://greenapple-esthe.com/therapist/75886"
     },
     {
       "name": "ひより",
@@ -249,7 +234,7 @@
     },
     {
       "name": "みかり",
-      "area": "向ケ丘遊園",
+      "area": "稲田堤",
       "url": "https://greenapple-esthe.com/therapist/65573"
     },
     {
@@ -274,12 +259,12 @@
     },
     {
       "name": "ゆあ",
-      "area": "稲田堤",
+      "area": "登戸",
       "url": "https://greenapple-esthe.com/therapist/84573"
     },
     {
       "name": "ゆい",
-      "area": "新百合ヶ丘",
+      "area": "登戸",
       "url": "https://greenapple-esthe.com/therapist/32857"
     },
     {
@@ -308,9 +293,9 @@
       "url": "https://greenapple-esthe.com/therapist/70828"
     },
     {
-      "name": "ゆりか",
+      "name": "ゆらの",
       "area": "登戸",
-      "url": "https://greenapple-esthe.com/therapist/63742"
+      "url": "https://greenapple-esthe.com/therapist/84970"
     },
     {
       "name": "よつば",
@@ -374,23 +359,6 @@
     }
   ],
   "schedule": {
-    "2026-12-14": [
-      "ゆりか",
-      "みかり",
-      "のどか",
-      "りさ",
-      "りおん",
-      "すず",
-      "ゆい",
-      "きくな",
-      "ひなの",
-      "ひまわり",
-      "そら",
-      "きい",
-      "ひめ",
-      "すみれ",
-      "ゆあ"
-    ],
     "2026-12-15": [
       "きい",
       "すず",
@@ -399,10 +367,11 @@
       "なぎさ",
       "あすか",
       "あかり",
+      "ねね",
+      "るる",
       "のどか",
       "あみ",
       "すや",
-      "るる",
       "みる",
       "れの",
       "ゆかな",
@@ -411,6 +380,7 @@
     ],
     "2026-12-16": [
       "かぐら",
+      "ことり",
       "しゅうか",
       "あめ",
       "あすか",
@@ -419,6 +389,7 @@
       "りおん",
       "きこ",
       "ひなこ",
+      "ゆらの",
       "しの",
       "さくらこ",
       "せな",
@@ -430,16 +401,16 @@
       "ゆの",
       "ここな",
       "すずね",
-      "むぎ",
       "しゅうか",
       "あすか",
+      "むぎ",
       "かりな",
       "りつ",
       "すい",
+      "るる",
       "のん",
       "あゆ",
       "よつば",
-      "るる",
       "りこ",
       "りさ",
       "まや",
@@ -455,13 +426,13 @@
       "すずね",
       "ここあ",
       "まどか",
-      "みかり",
       "ゆうみ",
       "りほ",
       "きき",
       "さくらこ",
       "ひより",
       "ここ",
+      "みかり",
       "ひなこ"
     ],
     "2026-12-19": [
@@ -477,6 +448,7 @@
       "ここ",
       "あいら",
       "のどか",
+      "ことり",
       "すず",
       "せな",
       "みゆ",
@@ -486,21 +458,23 @@
     "2026-12-20": [
       "かぐら",
       "せら",
-      "かりな",
       "ふゆ",
       "さら",
       "ちか",
       "ゆま",
       "きこ",
       "すずね",
+      "かりな",
       "あゆ",
       "ゆず",
+      "ことり",
       "すや",
       "ゆい",
       "しの",
       "せな",
       "るしあ",
       "みゆ"
-    ]
+    ],
+    "2026-12-21": []
   }
 }
