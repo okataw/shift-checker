@@ -1,26 +1,21 @@
 {
   "shop": "ささやき",
   "region": "千葉",
-  "updated_at": "2026-12-15T15:06:15+09:00",
+  "updated_at": "2026-12-16T00:35:07+09:00",
   "dates": [
-    "2026-12-15",
     "2026-12-16",
     "2026-12-17",
     "2026-12-18",
     "2026-12-19",
     "2026-12-20",
-    "2026-12-21"
+    "2026-12-21",
+    "2026-12-22"
   ],
   "therapists": [
     {
       "name": "一ノ瀬のあ",
       "area": "",
       "url": "https://sasayaki-esthe.com/item_10038661.html"
-    },
-    {
-      "name": "七海りの",
-      "area": "",
-      "url": "https://sasayaki-esthe.com/item_10035042.html"
     },
     {
       "name": "三浦わかな",
@@ -173,11 +168,6 @@
       "url": "https://sasayaki-esthe.com/item_10041251.html"
     },
     {
-      "name": "愛葉はな",
-      "area": "",
-      "url": "https://sasayaki-esthe.com/item_10034910.html"
-    },
-    {
       "name": "愛野みるく",
       "area": "",
       "url": "https://sasayaki-esthe.com/item_10041752.html"
@@ -191,11 +181,6 @@
       "name": "新山れな",
       "area": "",
       "url": "https://sasayaki-esthe.com/item_10029228.html"
-    },
-    {
-      "name": "日向なつ",
-      "area": "",
-      "url": "https://sasayaki-esthe.com/item_10030089.html"
     },
     {
       "name": "春ことは",
@@ -221,11 +206,6 @@
       "name": "朝霧ゆきは",
       "area": "",
       "url": "https://sasayaki-esthe.com/item_10043785.html"
-    },
-    {
-      "name": "朝顔りゆ",
-      "area": "",
-      "url": "https://sasayaki-esthe.com/item_10041450.html"
     },
     {
       "name": "朱沢えみ",
@@ -363,11 +343,6 @@
       "url": "https://sasayaki-esthe.com/item_10043298.html"
     },
     {
-      "name": "藍川まい",
-      "area": "",
-      "url": "https://sasayaki-esthe.com/item_10043943.html"
-    },
-    {
       "name": "鏡花あやめ",
       "area": "",
       "url": "https://sasayaki-esthe.com/item_10037781.html"
@@ -419,38 +394,6 @@
     }
   ],
   "schedule": {
-    "2026-12-15": [
-      "朱沢えみ",
-      "茅野きく",
-      "如月あん",
-      "七海りの",
-      "花宮める",
-      "御子柴むぎ",
-      "望月りな",
-      "朝顔りゆ",
-      "広瀬とうか",
-      "霜月らんか",
-      "藍川まい",
-      "樋口もも",
-      "南あや",
-      "氷室きょうか",
-      "来栖ひより",
-      "日向なつ",
-      "湊川やちる",
-      "白金れいな",
-      "須藤みさ",
-      "三浦わかな",
-      "美谷さや",
-      "六花むう",
-      "白羽りこ",
-      "乙ノ井より",
-      "高島ちな",
-      "浜崎せいら",
-      "愛葉はな",
-      "九条かよ",
-      "持田るい",
-      "霞ゆうき"
-    ],
     "2026-12-16": [
       "江黒あんな",
       "白羽りこ",
@@ -618,6 +561,7 @@
       "矢野あいら",
       "霞ゆうき"
     ],
-    "2026-12-21": []
+    "2026-12-21": [],
+    "2026-12-22": []
   }
 }
