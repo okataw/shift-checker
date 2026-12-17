@@ -38,41 +38,59 @@ jobs:
           playwright install --with-deps chromium
 
       - name: エステの気分を取得
+        continue-on-error: true  # この店舗で失敗しても、他の店舗の更新は止めない（前回のデータが残る）
         run: python scrape_kibun.py
 
       - name: ウサじょ学園を取得
+        continue-on-error: true  # この店舗で失敗しても、他の店舗の更新は止めない（前回のデータが残る）
         run: python scrape_rabbitspace.py
 
       - name: アロマモアを取得
+        continue-on-error: true  # この店舗で失敗しても、他の店舗の更新は止めない（前回のデータが残る）
         run: python scrape_aromamore.py
 
+      - name: UNICONを取得
+        continue-on-error: true  # この店舗で失敗しても、他の店舗の更新は止めない（前回のデータが残る）
+        run: python scrape_unicon.py
+
       - name: トキョプラを取得
+        continue-on-error: true  # この店舗で失敗しても、他の店舗の更新は止めない（前回のデータが残る）
         run: python scrape_tokyopla.py
 
+      - name: Motenashiを取得
+        continue-on-error: true  # この店舗で失敗しても、他の店舗の更新は止めない（前回のデータが残る）
+        run: python scrape_motenashi.py
+
       - name: Tiggerを取得
+        continue-on-error: true  # この店舗で失敗しても、他の店舗の更新は止めない（前回のデータが残る）
         run: python scrape_tigger.py
 
       - name: アマテラス横浜を取得
+        continue-on-error: true  # この店舗で失敗しても、他の店舗の更新は止めない（前回のデータが残る）
         run: python scrape_amaterasu.py
 
       - name: グリーンアップルを取得
-        continue-on-error: true  # 新しく追加した店舗のため、失敗しても他の店舗の更新は止めない
+        continue-on-error: true  # この店舗で失敗しても、他の店舗の更新は止めない（前回のデータが残る）
         run: python scrape_greenapple.py
 
       - name: LINDA SPAを取得
+        continue-on-error: true  # この店舗で失敗しても、他の店舗の更新は止めない（前回のデータが残る）
         run: python scrape_lindaspa.py
 
       - name: NEW+PLUSを取得
+        continue-on-error: true  # この店舗で失敗しても、他の店舗の更新は止めない（前回のデータが残る）
         run: python scrape_newplus.py
 
       - name: Offsuitを取得
+        continue-on-error: true  # この店舗で失敗しても、他の店舗の更新は止めない（前回のデータが残る）
         run: python scrape_offsuit.py
 
       - name: Queendomを取得
+        continue-on-error: true  # この店舗で失敗しても、他の店舗の更新は止めない（前回のデータが残る）
         run: python scrape_queendom.py
 
       - name: ささやきを取得
-        continue-on-error: true  # 新しく追加した店舗のため、失敗しても他の店舗の更新は止めない
+        continue-on-error: true  # この店舗で失敗しても、他の店舗の更新は止めない（前回のデータが残る）
         run: python scrape_sasayaki.py
 
       - name: データをまとめる
