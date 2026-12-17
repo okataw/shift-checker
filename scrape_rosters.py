@@ -40,6 +40,7 @@ ROSTER_URLS = {
     "Offsuit": "https://offsuit.site/therapist",
     "Queendom": "https://omiya-mens-este.net/therapist.html",
     "グリーンアップル": "https://greenapple-esthe.com/therapist",
+    "UNICON": "https://unicon-sugamo.com/therapist",
 }
 
 MAX_PAGES = 10          # 1店舗あたり最大何ページまで「次のページ」をたどるか
@@ -354,7 +355,7 @@ def load_previous():
 
 
 def main():
-    print("scrape_rosters.py（2026-10-10 版H）")
+    print("scrape_rosters.py（2026-10-10 版I）")
     schedule_names = load_schedule_names()
     previous = load_previous()
     shops = {}
