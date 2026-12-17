@@ -228,6 +228,36 @@
     cursor:pointer;
   }
   .filterbtn .star{ color: var(--brass); }
+  .filterbtns{ display:flex; gap:8px; flex-wrap:wrap; }
+  .filterbar{ flex-wrap:wrap; }
+
+  /* 店舗の並び替え */
+  .order-row{
+    display:flex;
+    align-items:center;
+    gap:8px;
+    padding: 8px 4px;
+    border-bottom: 1px solid var(--line);
+    font-size:14px;
+  }
+  .order-row .order-num{
+    width:22px;
+    font-family:'Space Mono', monospace;
+    font-size:12px;
+    color: var(--text-faint);
+  }
+  .order-row .order-name{ flex:1; }
+  .order-btn{
+    width:38px; height:34px;
+    border-radius:8px;
+    border:1px solid var(--line);
+    background: var(--surface-2);
+    color: var(--text);
+    font-size:15px;
+    cursor:pointer;
+  }
+  .order-btn:disabled{ opacity:0.3; cursor:default; }
+  .order-note{ font-size:11.5px; color: var(--text-faint); margin: -4px 0 10px; }
   .filter-toggle{
     display:flex;
     align-items:center;
@@ -367,7 +397,10 @@
   <div class="tabs" id="tabs"></div>
 
   <div class="filterbar">
-    <button class="filterbtn" id="openFilter"><span class="star">★</span>セラピストを選ぶ</button>
+    <div class="filterbtns">
+      <button class="filterbtn" id="openFilter"><span class="star">★</span>セラピストを選ぶ</button>
+      <button class="filterbtn" id="openOrder"><span class="star">⇅</span>店舗の順番</button>
+    </div>
     <label class="filter-toggle">
       選択のみ表示
       <span class="switch" id="favToggle"></span>
@@ -388,6 +421,15 @@
     <h2>セラピストを選ぶ</h2>
     <div class="modal-list" id="modalList"></div>
     <button class="modal-close" id="modalClose">閉じる</button>
+  </div>
+</div>
+
+<div class="modal-backdrop" id="orderBackdrop">
+  <div class="modal">
+    <h2>店舗の順番</h2>
+    <div class="order-note" id="orderNote"></div>
+    <div class="modal-list" id="orderList"></div>
+    <button class="modal-close" id="orderClose">閉じる</button>
   </div>
 </div>
 
@@ -663,10 +705,13 @@ function render(){
     });
   }
 
-  // 店舗名でグループ化されるよう並べ替え（同じ店舗が連続するように）
+  // 店舗ごとにまとまるよう並べ替え（店舗の順番は「店舗の順番」で決めた順。決めていなければ名前順）
+  const shopOrder = orderedShops(currentRegion);
+  const shopRank = shop => { const i = shopOrder.indexOf(shop || ''); return i === -1 ? 9999 : i; };
   const visibleTherapists = [...baseList].sort((a, b) => {
-    const sa = a.shop || '';
-    const sb = b.shop || '';
+    const ra = shopRank(a.shop), rb = shopRank(b.shop);
+    if(ra !== rb) return ra - rb;
+    const sa = a.shop || '', sb = b.shop || '';
     return sa === sb ? 0 : sa.localeCompare(sb, 'ja');
   });
   let lastShop = null;
@@ -780,6 +825,69 @@ function closeModal(){
   render();
 }
 document.getElementById('openFilter').onclick = openModal;
+
+// ---- 店舗の並び替え（タブごとに、このタブレット／スマホの中に保存） ----
+const SHOP_ORDER_KEY = 'shiftapp_shop_order';
+function loadShopOrder(){
+  try{ return JSON.parse(localStorage.getItem(SHOP_ORDER_KEY) || '{}'); }
+  catch(e){ return {}; }
+}
+function saveShopOrder(order){
+  try{ localStorage.setItem(SHOP_ORDER_KEY, JSON.stringify(order)); }catch(e){}
+}
+let shopOrderAll = loadShopOrder();
+
+// その地域にある店舗を、決めた順番で返す（新しく増えた店舗は名前順で後ろに付ける）
+function orderedShops(region){
+  const data = regions[region];
+  const set = new Set();
+  if(data && data.therapists) data.therapists.forEach(t => { if(t.shop) set.add(t.shop); });
+  Object.values(favMeta).forEach(m => { if(m && m.region === region && m.shop) set.add(m.shop); });
+  const saved = (shopOrderAll[region] || []).filter(s => set.has(s));
+  const rest = [...set].filter(s => !saved.includes(s)).sort((a, b) => a.localeCompare(b, 'ja'));
+  return [...saved, ...rest];
+}
+
+function renderOrderList(){
+  const list = document.getElementById('orderList');
+  const shops = orderedShops(currentRegion);
+  document.getElementById('orderNote').textContent =
+    `「${currentRegion}」タブの店舗の並び順です。↑↓で入れ替えると、すぐに表に反映されます。`;
+  list.innerHTML = '';
+  shops.forEach((shop, i) => {
+    const row = document.createElement('div');
+    row.className = 'order-row';
+    row.innerHTML = `<span class="order-num">${i + 1}</span><span class="order-name"></span>`;
+    row.querySelector('.order-name').textContent = shop;
+    const up = document.createElement('button');
+    up.className = 'order-btn'; up.textContent = '↑'; up.disabled = (i === 0);
+    up.onclick = () => moveShop(i, -1);
+    const down = document.createElement('button');
+    down.className = 'order-btn'; down.textContent = '↓'; down.disabled = (i === shops.length - 1);
+    down.onclick = () => moveShop(i, 1);
+    row.appendChild(up);
+    row.appendChild(down);
+    list.appendChild(row);
+  });
+}
+function moveShop(index, dir){
+  const shops = orderedShops(currentRegion);
+  const j = index + dir;
+  if(j < 0 || j >= shops.length) return;
+  [shops[index], shops[j]] = [shops[j], shops[index]];
+  shopOrderAll[currentRegion] = shops;
+  saveShopOrder(shopOrderAll);
+  renderOrderList();
+  render();
+}
+const orderBackdrop = document.getElementById('orderBackdrop');
+document.getElementById('openOrder').onclick = () => {
+  if(!regions[currentRegion]) return;
+  renderOrderList();
+  orderBackdrop.classList.add('open');
+};
+document.getElementById('orderClose').onclick = () => orderBackdrop.classList.remove('open');
+orderBackdrop.onclick = (e) => { if(e.target === orderBackdrop) orderBackdrop.classList.remove('open'); };
 document.getElementById('modalClose').onclick = closeModal;
 modalBackdrop.onclick = (e) => { if(e.target === modalBackdrop) closeModal(); };
 
