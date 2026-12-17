@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T19:02:51+09:00",
+  "generated_at": "2026-12-17T22:54:34+09:00",
   "regions": {
     "神奈川": {
       "therapists": [
@@ -1135,21 +1135,17 @@
       ],
       "schedule": {
         "2026-12-17": {
-          "アマテラス横浜::みお": true,
-          "アマテラス横浜::きらり": true,
+          "アマテラス横浜::ひまり": true,
+          "アマテラス横浜::みらい": true,
           "アマテラス横浜::るな": true,
           "アマテラス横浜::りりさ": true,
-          "アマテラス横浜::みらい": true,
-          "アマテラス横浜::ひまり": true,
-          "アマテラス横浜::ちなつ": true,
-          "アマテラス横浜::りせ": true,
           "アマテラス横浜::ゆのん": true,
           "アマテラス横浜::かなえ": true,
-          "アマテラス横浜::らな": true,
-          "アマテラス横浜::ましろ": true,
+          "アマテラス横浜::りせ": true,
+          "アマテラス横浜::ちなつ": true,
           "アマテラス横浜::のあ": true,
-          "アマテラス横浜::じゅな": true,
           "アマテラス横浜::りま": true,
+          "アマテラス横浜::ましろ": true,
           "アマテラス横浜::ゆうり": true,
           "アマテラス横浜::のん": true,
           "アマテラス横浜::ゆい": true,
@@ -1158,17 +1154,21 @@
           "アマテラス横浜::れいか": true,
           "アマテラス横浜::りな": true,
           "アマテラス横浜::けい": true,
+          "アマテラス横浜::らな": true,
+          "アマテラス横浜::みお": true,
           "アマテラス横浜::こもも": true,
+          "アマテラス横浜::じゅな": true,
           "アマテラス横浜::いおり": true,
+          "アマテラス横浜::きらり": true,
           "アマテラス横浜::あい": true,
-          "グリーンアップル::ゆあ": true,
-          "グリーンアップル::るる": true,
-          "グリーンアップル::あゆ": true,
-          "グリーンアップル::よつば": true,
-          "グリーンアップル::りこ": true,
-          "グリーンアップル::のん": true,
           "グリーンアップル::りさ": true,
+          "グリーンアップル::あゆ": true,
           "グリーンアップル::まや": true,
+          "グリーンアップル::よつば": true,
+          "グリーンアップル::るる": true,
+          "グリーンアップル::のん": true,
+          "グリーンアップル::ゆあ": true,
+          "グリーンアップル::りこ": true,
           "グリーンアップル::すい": true,
           "グリーンアップル::ひびき": true,
           "グリーンアップル::ゆの": true,
@@ -1178,14 +1178,14 @@
           "グリーンアップル::しゅうか": true,
           "グリーンアップル::えむ": true,
           "グリーンアップル::あすか": true,
-          "Tigger::ゆい": true,
-          "Tigger::のあ": true,
-          "Tigger::きらら": true,
-          "Tigger::きょう": true,
           "Tigger::ふみか": true,
-          "Tigger::ゆのん": true,
+          "Tigger::きらら": true,
+          "Tigger::ゆい": true,
+          "Tigger::きょう": true,
+          "Tigger::のあ": true,
           "Tigger::ぴゅあ": true,
           "Tigger::れい": true,
+          "Tigger::ゆのん": true,
           "Tigger::らむ": true,
           "Tigger::せな": true,
           "Tigger::さくや": true,
@@ -1194,14 +1194,14 @@
         },
         "2026-12-18": {
           "アマテラス横浜::はなび": true,
-          "アマテラス横浜::みかん": true,
           "アマテラス横浜::いおり": true,
           "アマテラス横浜::ゆのん": true,
           "アマテラス横浜::まき": true,
-          "アマテラス横浜::あむ": true,
+          "アマテラス横浜::みかん": true,
           "アマテラス横浜::りま": true,
           "アマテラス横浜::きらり": true,
           "アマテラス横浜::みらい": true,
+          "アマテラス横浜::あむ": true,
           "アマテラス横浜::りお": true,
           "アマテラス横浜::ゆずは": true,
           "アマテラス横浜::みさき": true,
@@ -1259,12 +1259,12 @@
           "Tigger::いろは": true,
           "Tigger::れい": true,
           "Tigger::ゆのん": true,
-          "Tigger::さくや": true,
           "Tigger::ゆり": true,
           "Tigger::ほたる": true,
           "Tigger::ありさ": true,
           "Tigger::ひかり": true,
           "Tigger::きょう": true,
+          "Tigger::さくや": true,
           "Tigger::りお": true,
           "Tigger::みこと": true,
           "Tigger::はる": true,
@@ -1273,6 +1273,7 @@
         "2026-12-19": {
           "アマテラス横浜::まこ": true,
           "アマテラス横浜::はなび": true,
+          "アマテラス横浜::みかん": true,
           "アマテラス横浜::いおり": true,
           "アマテラス横浜::あやな": true,
           "アマテラス横浜::せり": true,
@@ -1307,9 +1308,9 @@
           "アマテラス横浜::じゅな": true,
           "アマテラス横浜::かりん": true,
           "グリーンアップル::れいあ": true,
-          "グリーンアップル::あさか": true,
           "グリーンアップル::なつき": true,
           "グリーンアップル::りほ": true,
+          "グリーンアップル::あさか": true,
           "グリーンアップル::なぎさ": true,
           "グリーンアップル::あめ": true,
           "グリーンアップル::まこ": true,
@@ -1390,8 +1391,8 @@
           "グリーンアップル::しの": true,
           "グリーンアップル::せな": true,
           "グリーンアップル::るしあ": true,
-          "グリーンアップル::みゆ": true,
           "グリーンアップル::すずね": true,
+          "グリーンアップル::みゆ": true,
           "Tigger::りな": true,
           "Tigger::のどか": true,
           "Tigger::らむ": true,
@@ -2288,9 +2289,9 @@
           "url": "https://aromamore.tokyo/item_10028935.html"
         },
         {
-          "key": "エステの気分::2000雨割",
-          "name": "2000雨割",
-          "area": "不明",
+          "key": "エステの気分::2000ゲリラ割",
+          "name": "2000ゲリラ割",
+          "area": "秋葉原",
           "shop": "エステの気分",
           "url": ""
         },
@@ -2386,13 +2387,6 @@
           "url": ""
         },
         {
-          "key": "エステの気分::かりな",
-          "name": "かりな",
-          "area": "不明",
-          "shop": "エステの気分",
-          "url": ""
-        },
-        {
           "key": "エステの気分::かれん",
           "name": "かれん",
           "area": "不明",
@@ -2409,13 +2403,6 @@
         {
           "key": "エステの気分::きらり",
           "name": "きらり",
-          "area": "不明",
-          "shop": "エステの気分",
-          "url": ""
-        },
-        {
-          "key": "エステの気分::ここ",
-          "name": "ここ",
           "area": "不明",
           "shop": "エステの気分",
           "url": ""
@@ -2444,13 +2431,6 @@
         {
           "key": "エステの気分::さくら",
           "name": "さくら",
-          "area": "不明",
-          "shop": "エステの気分",
-          "url": ""
-        },
-        {
-          "key": "エステの気分::さつき",
-          "name": "さつき",
           "area": "不明",
           "shop": "エステの気分",
           "url": ""
@@ -2584,13 +2564,6 @@
         {
           "key": "エステの気分::ふう",
           "name": "ふう",
-          "area": "不明",
-          "shop": "エステの気分",
-          "url": ""
-        },
-        {
-          "key": "エステの気分::まい",
-          "name": "まい",
           "area": "不明",
           "shop": "エステの気分",
           "url": ""
@@ -2743,13 +2716,6 @@
           "url": ""
         },
         {
-          "key": "エステの気分::ももな",
-          "name": "ももな",
-          "area": "不明",
-          "shop": "エステの気分",
-          "url": ""
-        },
-        {
           "key": "エステの気分::ゆうな",
           "name": "ゆうな",
           "area": "不明",
@@ -2808,13 +2774,6 @@
         {
           "key": "エステの気分::れい",
           "name": "れい",
-          "area": "不明",
-          "shop": "エステの気分",
-          "url": ""
-        },
-        {
-          "key": "エステの気分::わかな",
-          "name": "わかな",
           "area": "不明",
           "shop": "エステの気分",
           "url": ""
@@ -4169,6 +4128,363 @@
           "area": "不明",
           "shop": "ウサじょ学園",
           "url": ""
+        },
+        {
+          "key": "UNICON::上原ひまり",
+          "name": "上原ひまり",
+          "area": "巣鴨",
+          "shop": "UNICON",
+          "url": "https://unicon-sugamo.com/therapist/56605"
+        },
+        {
+          "key": "UNICON::乙茂内らみ",
+          "name": "乙茂内らみ",
+          "area": "巣鴨",
+          "shop": "UNICON",
+          "url": "https://unicon-sugamo.com/therapist/82792"
+        },
+        {
+          "key": "UNICON::九条みこと",
+          "name": "九条みこと",
+          "area": "巣鴨",
+          "shop": "UNICON",
+          "url": "https://unicon-sugamo.com/therapist/56696"
+        },
+        {
+          "key": "UNICON::五色みれい",
+          "name": "五色みれい",
+          "area": "巣鴨",
+          "shop": "UNICON",
+          "url": "https://unicon-sugamo.com/therapist/79152"
+        },
+        {
+          "key": "UNICON::佐伯みく",
+          "name": "佐伯みく",
+          "area": "大塚",
+          "shop": "UNICON",
+          "url": "https://unicon-sugamo.com/therapist/79559"
+        },
+        {
+          "key": "UNICON::加藤あやこ",
+          "name": "加藤あやこ",
+          "area": "大塚",
+          "shop": "UNICON",
+          "url": "https://unicon-sugamo.com/therapist/56598"
+        },
+        {
+          "key": "UNICON::北条あやみ",
+          "name": "北条あやみ",
+          "area": "巣鴨",
+          "shop": "UNICON",
+          "url": "https://unicon-sugamo.com/therapist/63434"
+        },
+        {
+          "key": "UNICON::南川あみ",
+          "name": "南川あみ",
+          "area": "巣鴨",
+          "shop": "UNICON",
+          "url": "https://unicon-sugamo.com/therapist/71442"
+        },
+        {
+          "key": "UNICON::咲真じゅり",
+          "name": "咲真じゅり",
+          "area": "巣鴨",
+          "shop": "UNICON",
+          "url": "https://unicon-sugamo.com/therapist/56591"
+        },
+        {
+          "key": "UNICON::多田ありす",
+          "name": "多田ありす",
+          "area": "巣鴨",
+          "shop": "UNICON",
+          "url": "https://unicon-sugamo.com/therapist/56681"
+        },
+        {
+          "key": "UNICON::夢咲みあ",
+          "name": "夢咲みあ",
+          "area": "巣鴨",
+          "shop": "UNICON",
+          "url": "https://unicon-sugamo.com/therapist/84282"
+        },
+        {
+          "key": "UNICON::天瀬りり",
+          "name": "天瀬りり",
+          "area": "巣鴨",
+          "shop": "UNICON",
+          "url": "https://unicon-sugamo.com/therapist/82783"
+        },
+        {
+          "key": "UNICON::小川あい",
+          "name": "小川あい",
+          "area": "巣鴨",
+          "shop": "UNICON",
+          "url": "https://unicon-sugamo.com/therapist/84436"
+        },
+        {
+          "key": "UNICON::工藤なお",
+          "name": "工藤なお",
+          "area": "巣鴨",
+          "shop": "UNICON",
+          "url": "https://unicon-sugamo.com/therapist/80467"
+        },
+        {
+          "key": "UNICON::志田ねね",
+          "name": "志田ねね",
+          "area": "巣鴨",
+          "shop": "UNICON",
+          "url": "https://unicon-sugamo.com/therapist/73913"
+        },
+        {
+          "key": "UNICON::愛乃もあ",
+          "name": "愛乃もあ",
+          "area": "大塚",
+          "shop": "UNICON",
+          "url": "https://unicon-sugamo.com/therapist/56685"
+        },
+        {
+          "key": "UNICON::斉藤りあ",
+          "name": "斉藤りあ",
+          "area": "大塚",
+          "shop": "UNICON",
+          "url": "https://unicon-sugamo.com/therapist/56679"
+        },
+        {
+          "key": "UNICON::日向りおん",
+          "name": "日向りおん",
+          "area": "巣鴨",
+          "shop": "UNICON",
+          "url": "https://unicon-sugamo.com/therapist/82159"
+        },
+        {
+          "key": "UNICON::早乙女しの",
+          "name": "早乙女しの",
+          "area": "巣鴨",
+          "shop": "UNICON",
+          "url": "https://unicon-sugamo.com/therapist/79127"
+        },
+        {
+          "key": "UNICON::星乃りの",
+          "name": "星乃りの",
+          "area": "巣鴨",
+          "shop": "UNICON",
+          "url": "https://unicon-sugamo.com/therapist/78014"
+        },
+        {
+          "key": "UNICON::春瀬みら",
+          "name": "春瀬みら",
+          "area": "大塚",
+          "shop": "UNICON",
+          "url": "https://unicon-sugamo.com/therapist/80248"
+        },
+        {
+          "key": "UNICON::有村ゆきな",
+          "name": "有村ゆきな",
+          "area": "大塚",
+          "shop": "UNICON",
+          "url": "https://unicon-sugamo.com/therapist/56628"
+        },
+        {
+          "key": "UNICON::朝比奈すい",
+          "name": "朝比奈すい",
+          "area": "巣鴨",
+          "shop": "UNICON",
+          "url": "https://unicon-sugamo.com/therapist/82923"
+        },
+        {
+          "key": "UNICON::東条ちあき",
+          "name": "東条ちあき",
+          "area": "巣鴨",
+          "shop": "UNICON",
+          "url": "https://unicon-sugamo.com/therapist/83840"
+        },
+        {
+          "key": "UNICON::柊れの",
+          "name": "柊れの",
+          "area": "大塚",
+          "shop": "UNICON",
+          "url": "https://unicon-sugamo.com/therapist/82571"
+        },
+        {
+          "key": "UNICON::栗花落れい",
+          "name": "栗花落れい",
+          "area": "大塚",
+          "shop": "UNICON",
+          "url": "https://unicon-sugamo.com/therapist/73983"
+        },
+        {
+          "key": "UNICON::桜井りん",
+          "name": "桜井りん",
+          "area": "巣鴨",
+          "shop": "UNICON",
+          "url": "https://unicon-sugamo.com/therapist/56618"
+        },
+        {
+          "key": "UNICON::桜咲こはな",
+          "name": "桜咲こはな",
+          "area": "巣鴨",
+          "shop": "UNICON",
+          "url": "https://unicon-sugamo.com/therapist/56677"
+        },
+        {
+          "key": "UNICON::椎名ひより",
+          "name": "椎名ひより",
+          "area": "巣鴨",
+          "shop": "UNICON",
+          "url": "https://unicon-sugamo.com/therapist/56595"
+        },
+        {
+          "key": "UNICON::椿のぞみ",
+          "name": "椿のぞみ",
+          "area": "巣鴨",
+          "shop": "UNICON",
+          "url": "https://unicon-sugamo.com/therapist/56669"
+        },
+        {
+          "key": "UNICON::橘ことね",
+          "name": "橘ことね",
+          "area": "大塚",
+          "shop": "UNICON",
+          "url": "https://unicon-sugamo.com/therapist/56599"
+        },
+        {
+          "key": "UNICON::水瀬さくら",
+          "name": "水瀬さくら",
+          "area": "大塚",
+          "shop": "UNICON",
+          "url": "https://unicon-sugamo.com/therapist/56610"
+        },
+        {
+          "key": "UNICON::水谷せな",
+          "name": "水谷せな",
+          "area": "巣鴨",
+          "shop": "UNICON",
+          "url": "https://unicon-sugamo.com/therapist/75841"
+        },
+        {
+          "key": "UNICON::水野かな",
+          "name": "水野かな",
+          "area": "大塚",
+          "shop": "UNICON",
+          "url": "https://unicon-sugamo.com/therapist/80107"
+        },
+        {
+          "key": "UNICON::浜崎あお",
+          "name": "浜崎あお",
+          "area": "巣鴨",
+          "shop": "UNICON",
+          "url": "https://unicon-sugamo.com/therapist/62921"
+        },
+        {
+          "key": "UNICON::渚ふうか",
+          "name": "渚ふうか",
+          "area": "巣鴨",
+          "shop": "UNICON",
+          "url": "https://unicon-sugamo.com/therapist/81122"
+        },
+        {
+          "key": "UNICON::猫田ふゆ",
+          "name": "猫田ふゆ",
+          "area": "巣鴨",
+          "shop": "UNICON",
+          "url": "https://unicon-sugamo.com/therapist/69968"
+        },
+        {
+          "key": "UNICON::白布すみれ",
+          "name": "白布すみれ",
+          "area": "巣鴨",
+          "shop": "UNICON",
+          "url": "https://unicon-sugamo.com/therapist/81607"
+        },
+        {
+          "key": "UNICON::皐月れいか",
+          "name": "皐月れいか",
+          "area": "巣鴨",
+          "shop": "UNICON",
+          "url": "https://unicon-sugamo.com/therapist/81423"
+        },
+        {
+          "key": "UNICON::真白りい",
+          "name": "真白りい",
+          "area": "巣鴨",
+          "shop": "UNICON",
+          "url": "https://unicon-sugamo.com/therapist/56678"
+        },
+        {
+          "key": "UNICON::矢吹せりな",
+          "name": "矢吹せりな",
+          "area": "巣鴨",
+          "shop": "UNICON",
+          "url": "https://unicon-sugamo.com/therapist/56683"
+        },
+        {
+          "key": "UNICON::神楽りぼん",
+          "name": "神楽りぼん",
+          "area": "巣鴨",
+          "shop": "UNICON",
+          "url": "https://unicon-sugamo.com/therapist/69541"
+        },
+        {
+          "key": "UNICON::穂波みなこ",
+          "name": "穂波みなこ",
+          "area": "巣鴨",
+          "shop": "UNICON",
+          "url": "https://unicon-sugamo.com/therapist/76342"
+        },
+        {
+          "key": "UNICON::花宮るな",
+          "name": "花宮るな",
+          "area": "巣鴨",
+          "shop": "UNICON",
+          "url": "https://unicon-sugamo.com/therapist/85105"
+        },
+        {
+          "key": "UNICON::蒼月れおな",
+          "name": "蒼月れおな",
+          "area": "巣鴨",
+          "shop": "UNICON",
+          "url": "https://unicon-sugamo.com/therapist/80321"
+        },
+        {
+          "key": "UNICON::藤間みき",
+          "name": "藤間みき",
+          "area": "大塚",
+          "shop": "UNICON",
+          "url": "https://unicon-sugamo.com/therapist/83666"
+        },
+        {
+          "key": "UNICON::谷口らな",
+          "name": "谷口らな",
+          "area": "巣鴨",
+          "shop": "UNICON",
+          "url": "https://unicon-sugamo.com/therapist/61828"
+        },
+        {
+          "key": "UNICON::遥かなた",
+          "name": "遥かなた",
+          "area": "巣鴨",
+          "shop": "UNICON",
+          "url": "https://unicon-sugamo.com/therapist/80168"
+        },
+        {
+          "key": "UNICON::雨宮うらら",
+          "name": "雨宮うらら",
+          "area": "巣鴨",
+          "shop": "UNICON",
+          "url": "https://unicon-sugamo.com/therapist/63674"
+        },
+        {
+          "key": "UNICON::香月もも",
+          "name": "香月もも",
+          "area": "巣鴨",
+          "shop": "UNICON",
+          "url": "https://unicon-sugamo.com/therapist/68438"
+        },
+        {
+          "key": "UNICON::高咲れんげ",
+          "name": "高咲れんげ",
+          "area": "巣鴨",
+          "shop": "UNICON",
+          "url": "https://unicon-sugamo.com/therapist/59811"
         }
       ],
       "dates": [
@@ -4182,19 +4498,12 @@
       ],
       "schedule": {
         "2026-12-17": {
-          "アロマモア::心結ゆあ": true,
-          "アロマモア::常盤るか": true,
-          "アロマモア::心愛える": true,
-          "アロマモア::一ノ瀬みるく": true,
-          "アロマモア::愛須りか": true,
-          "アロマモア::椛りり": true,
-          "アロマモア::夢かなの": true,
-          "アロマモア::月城せりか": true,
           "アロマモア::若葉えな": true,
           "アロマモア::小日向ひなの": true,
           "アロマモア::有馬ゆあ": true,
           "アロマモア::白花ゆか": true,
           "アロマモア::南雲みさと": true,
+          "アロマモア::月城せりか": true,
           "アロマモア::天馬ふう": true,
           "アロマモア::小野しおん": true,
           "アロマモア::柊ありな": true,
@@ -4203,10 +4512,12 @@
           "アロマモア::佐野ほのか": true,
           "アロマモア::茅野せいは": true,
           "アロマモア::愛原めい": true,
+          "アロマモア::心結ゆあ": true,
           "アロマモア::愛蘭みあ": true,
           "アロマモア::天城かなで": true,
           "アロマモア::社かぐら": true,
           "アロマモア::千歳もか": true,
+          "アロマモア::一ノ瀬みるく": true,
           "アロマモア::月野うさぎ": true,
           "アロマモア::梓ことね": true,
           "アロマモア::宇佐美みらい": true,
@@ -4215,6 +4526,8 @@
           "アロマモア::加賀美ゆり": true,
           "アロマモア::浜辺さな": true,
           "アロマモア::白羽せいら": true,
+          "アロマモア::椛りり": true,
+          "アロマモア::心愛える": true,
           "アロマモア::白石るな": true,
           "アロマモア::愛川めぐ": true,
           "アロマモア::茜まり": true,
@@ -4226,45 +4539,35 @@
           "アロマモア::夏乃うた": true,
           "アロマモア::新垣ひかり": true,
           "アロマモア::虹野ゆめ": true,
+          "アロマモア::愛須りか": true,
           "アロマモア::白雪めい": true,
           "アロマモア::綾瀬ねね": true,
           "アロマモア::芹沢えみり": true,
           "アロマモア::百瀬りりあ": true,
           "アロマモア::天使かのん": true,
           "アロマモア::深田ゆきの": true,
+          "アロマモア::夢かなの": true,
           "アロマモア::天音みゆ": true,
+          "アロマモア::常盤るか": true,
           "アロマモア::環みお": true,
           "アロマモア::本城まゆ": true,
           "アロマモア::南野ここみ": true,
           "アロマモア::八千草あやめ": true,
-          "エステの気分::れい": true,
-          "エステの気分::さつき": true,
-          "エステの気分::かりな": true,
-          "エステの気分::わかな": true,
-          "エステの気分::きらり": true,
-          "エステの気分::ももな": true,
-          "エステの気分::かな": true,
-          "エステの気分::すい": true,
-          "エステの気分::まなつ": true,
-          "エステの気分::ここ": true,
-          "エステの気分::ゆうな": true,
-          "エステの気分::みなみ": true,
-          "エステの気分::まい": true,
+          "エステの気分::2000ゲリラ割": true,
+          "エステの気分::せな": true,
+          "エステの気分::まみ": true,
+          "エステの気分::しろ": true,
+          "エステの気分::みほ": true,
           "エステの気分::ゆめ": true,
           "エステの気分::えり": true,
           "エステの気分::のん": true,
           "エステの気分::あのん": true,
           "エステの気分::まや": true,
-          "エステの気分::あいな": true,
-          "エステの気分::みほ": true,
-          "エステの気分::まみ": true,
-          "エステの気分::きこ": true,
-          "エステの気分::まり": true,
           "エステの気分::なつ": true,
-          "エステの気分::しろ": true,
-          "エステの気分::せな": true,
+          "エステの気分::あいな": true,
+          "エステの気分::まり": true,
+          "エステの気分::きこ": true,
           "エステの気分::まる": true,
-          "エステの気分::2000雨割": true,
           "LINDA SPA::神谷すずね": true,
           "LINDA SPA::飯島なつ": true,
           "LINDA SPA::品川あみ": true,
@@ -4310,13 +4613,12 @@
           "LINDA SPA::満島あかり": true,
           "NEW+PLUS::雪野りな": true,
           "NEW+PLUS::水瀬みなみ": true,
-          "NEW+PLUS::木かなの": true,
           "NEW+PLUS::のあ": true,
+          "NEW+PLUS::木かなの": true,
           "NEW+PLUS::夏目うた": true,
           "NEW+PLUS::星街しずく": true,
           "NEW+PLUS::エマ": true,
           "NEW+PLUS::内藤あいり": true,
-          "NEW+PLUS::清浦まりあ": true,
           "NEW+PLUS::鈴木ももな": true,
           "NEW+PLUS::望月みつき": true,
           "NEW+PLUS::弓乃かほ": true,
@@ -4328,10 +4630,6 @@
           "NEW+PLUS::藤堂ゆり": true,
           "NEW+PLUS::三上もも": true,
           "NEW+PLUS::小鳥遊みう": true,
-          "ウサじょ学園::こゆん": true,
-          "ウサじょ学園::あのん": true,
-          "ウサじょ学園::はに": true,
-          "ウサじょ学園::ねね": true,
           "ウサじょ学園::のどか": true,
           "ウサじょ学園::うい": true,
           "ウサじょ学園::べあ": true,
@@ -4339,8 +4637,31 @@
           "ウサじょ学園::ふうな": true,
           "ウサじょ学園::えみ": true,
           "ウサじょ学園::みずき": true,
+          "ウサじょ学園::ねね": true,
+          "ウサじょ学園::はに": true,
           "ウサじょ学園::りお": true,
-          "ウサじょ学園::むぎ": true
+          "ウサじょ学園::むぎ": true,
+          "ウサじょ学園::あのん": true,
+          "ウサじょ学園::こゆん": true,
+          "UNICON::南川あみ": true,
+          "UNICON::神楽りぼん": true,
+          "UNICON::水谷せな": true,
+          "UNICON::谷口らな": true,
+          "UNICON::猫田ふゆ": true,
+          "UNICON::多田ありす": true,
+          "UNICON::志田ねね": true,
+          "UNICON::佐伯みく": true,
+          "UNICON::水野かな": true,
+          "UNICON::工藤なお": true,
+          "UNICON::渚ふうか": true,
+          "UNICON::日向りおん": true,
+          "UNICON::朝比奈すい": true,
+          "UNICON::東条ちあき": true,
+          "UNICON::桜咲こはな": true,
+          "UNICON::九条みこと": true,
+          "UNICON::香月もも": true,
+          "UNICON::咲真じゅり": true,
+          "UNICON::有村ゆきな": true
         },
         "2026-12-18": {
           "アロマモア::水瀬はるか": true,
@@ -4491,8 +4812,8 @@
           "ウサじょ学園::かぐや": true,
           "ウサじょ学園::あのん": true,
           "ウサじょ学園::るい": true,
-          "ウサじょ学園::えみ": true,
           "ウサじょ学園::さら": true,
+          "ウサじょ学園::えみ": true,
           "ウサじょ学園::あき": true,
           "ウサじょ学園::あむ": true,
           "ウサじょ学園::ぽめ": true,
@@ -4500,7 +4821,25 @@
           "ウサじょ学園::れあ": true,
           "ウサじょ学園::もも": true,
           "ウサじょ学園::ひなの": true,
-          "ウサじょ学園::ねね": true
+          "ウサじょ学園::ねね": true,
+          "UNICON::藤間みき": true,
+          "UNICON::夢咲みあ": true,
+          "UNICON::有村ゆきな": true,
+          "UNICON::咲真じゅり": true,
+          "UNICON::上原ひまり": true,
+          "UNICON::九条みこと": true,
+          "UNICON::水瀬さくら": true,
+          "UNICON::水谷せな": true,
+          "UNICON::志田ねね": true,
+          "UNICON::皐月れいか": true,
+          "UNICON::真白りい": true,
+          "UNICON::神楽りぼん": true,
+          "UNICON::猫田ふゆ": true,
+          "UNICON::乙茂内らみ": true,
+          "UNICON::五色みれい": true,
+          "UNICON::多田ありす": true,
+          "UNICON::桜咲こはな": true,
+          "UNICON::浜崎あお": true
         },
         "2026-12-19": {
           "アロマモア::観月ゆり": true,
@@ -4669,7 +5008,26 @@
           "ウサじょ学園::みおか": true,
           "ウサじょ学園::べあ": true,
           "ウサじょ学園::ねね": true,
-          "ウサじょ学園::るん": true
+          "ウサじょ学園::るん": true,
+          "UNICON::水野かな": true,
+          "UNICON::天瀬りり": true,
+          "UNICON::東条ちあき": true,
+          "UNICON::桜井りん": true,
+          "UNICON::蒼月れおな": true,
+          "UNICON::椿のぞみ": true,
+          "UNICON::水瀬さくら": true,
+          "UNICON::矢吹せりな": true,
+          "UNICON::桜咲こはな": true,
+          "UNICON::遥かなた": true,
+          "UNICON::渚ふうか": true,
+          "UNICON::多田ありす": true,
+          "UNICON::水谷せな": true,
+          "UNICON::愛乃もあ": true,
+          "UNICON::北条あやみ": true,
+          "UNICON::神楽りぼん": true,
+          "UNICON::星乃りの": true,
+          "UNICON::白布すみれ": true,
+          "UNICON::椎名ひより": true
         },
         "2026-12-20": {
           "アロマモア::桐谷れいな": true,
@@ -4825,7 +5183,23 @@
           "ウサじょ学園::こゆん": true,
           "ウサじょ学園::もゆ": true,
           "ウサじょ学園::みり": true,
-          "ウサじょ学園::れな": true
+          "ウサじょ学園::れな": true,
+          "UNICON::橘ことね": true,
+          "UNICON::蒼月れおな": true,
+          "UNICON::東条ちあき": true,
+          "UNICON::水瀬さくら": true,
+          "UNICON::早乙女しの": true,
+          "UNICON::咲真じゅり": true,
+          "UNICON::九条みこと": true,
+          "UNICON::皐月れいか": true,
+          "UNICON::多田ありす": true,
+          "UNICON::春瀬みら": true,
+          "UNICON::桜咲こはな": true,
+          "UNICON::柊れの": true,
+          "UNICON::小川あい": true,
+          "UNICON::佐伯みく": true,
+          "UNICON::椎名ひより": true,
+          "UNICON::上原ひまり": true
         },
         "2026-12-21": {
           "アロマモア::水瀬はるか": true,
@@ -4906,7 +5280,25 @@
           "NEW+PLUS::柳冬実": true,
           "NEW+PLUS::白瀬れな": true,
           "NEW+PLUS::工藤るか": true,
-          "NEW+PLUS::吉沢えりか": true
+          "NEW+PLUS::吉沢えりか": true,
+          "UNICON::志田ねね": true,
+          "UNICON::遥かなた": true,
+          "UNICON::工藤なお": true,
+          "UNICON::天瀬りり": true,
+          "UNICON::朝比奈すい": true,
+          "UNICON::藤間みき": true,
+          "UNICON::東条ちあき": true,
+          "UNICON::加藤あやこ": true,
+          "UNICON::上原ひまり": true,
+          "UNICON::水谷せな": true,
+          "UNICON::神楽りぼん": true,
+          "UNICON::渚ふうか": true,
+          "UNICON::愛乃もあ": true,
+          "UNICON::猫田ふゆ": true,
+          "UNICON::夢咲みあ": true,
+          "UNICON::椿のぞみ": true,
+          "UNICON::斉藤りあ": true,
+          "UNICON::春瀬みら": true
         },
         "2026-12-22": {
           "アロマモア::愛原めい": true,
@@ -4987,7 +5379,27 @@
           "NEW+PLUS::白瀬れな": true,
           "NEW+PLUS::渚すず": true,
           "NEW+PLUS::宇佐見しいな": true,
-          "NEW+PLUS::吉沢えりか": true
+          "NEW+PLUS::吉沢えりか": true,
+          "UNICON::工藤なお": true,
+          "UNICON::朝比奈すい": true,
+          "UNICON::夢咲みあ": true,
+          "UNICON::花宮るな": true,
+          "UNICON::雨宮うらら": true,
+          "UNICON::椎名ひより": true,
+          "UNICON::早乙女しの": true,
+          "UNICON::東条ちあき": true,
+          "UNICON::水野かな": true,
+          "UNICON::九条みこと": true,
+          "UNICON::水谷せな": true,
+          "UNICON::星乃りの": true,
+          "UNICON::渚ふうか": true,
+          "UNICON::高咲れんげ": true,
+          "UNICON::乙茂内らみ": true,
+          "UNICON::谷口らな": true,
+          "UNICON::神楽りぼん": true,
+          "UNICON::小川あい": true,
+          "UNICON::斉藤りあ": true,
+          "UNICON::桜咲こはな": true
         },
         "2026-12-23": {
           "アロマモア::百瀬りりあ": true,
@@ -5064,8 +5476,446 @@
           "NEW+PLUS::白羽はく": true,
           "NEW+PLUS::七瀬ふうか": true,
           "NEW+PLUS::伊織らえ": true,
-          "NEW+PLUS::宇佐見しいな": true
+          "NEW+PLUS::宇佐見しいな": true,
+          "UNICON::星乃りの": true,
+          "UNICON::早乙女しの": true,
+          "UNICON::工藤なお": true,
+          "UNICON::花宮るな": true,
+          "UNICON::桜井りん": true,
+          "UNICON::上原ひまり": true,
+          "UNICON::水瀬さくら": true,
+          "UNICON::咲真じゅり": true,
+          "UNICON::桜咲こはな": true,
+          "UNICON::加藤あやこ": true,
+          "UNICON::水谷せな": true,
+          "UNICON::栗花落れい": true,
+          "UNICON::穂波みなこ": true,
+          "UNICON::神楽りぼん": true,
+          "UNICON::小川あい": true,
+          "UNICON::高咲れんげ": true,
+          "UNICON::春瀬みら": true
         }
+      }
+    },
+    "多摩": {
+      "therapists": [
+        {
+          "key": "トキョプラ::一色ゆう♦︎",
+          "name": "一色ゆう♦︎",
+          "area": "新宿",
+          "shop": "トキョプラ",
+          "url": ""
+        },
+        {
+          "key": "トキョプラ::七森さつき♦︎",
+          "name": "七森さつき♦︎",
+          "area": "新宿",
+          "shop": "トキョプラ",
+          "url": ""
+        },
+        {
+          "key": "トキョプラ::七沢かりん♦︎",
+          "name": "七沢かりん♦︎",
+          "area": "新宿",
+          "shop": "トキョプラ",
+          "url": ""
+        },
+        {
+          "key": "トキョプラ::三柴わかな♦︎",
+          "name": "三柴わかな♦︎",
+          "area": "八王子",
+          "shop": "トキョプラ",
+          "url": ""
+        },
+        {
+          "key": "トキョプラ::京本あや♦︎",
+          "name": "京本あや♦︎",
+          "area": "新宿",
+          "shop": "トキョプラ",
+          "url": ""
+        },
+        {
+          "key": "トキョプラ::佐々木りんか♦︎",
+          "name": "佐々木りんか♦︎",
+          "area": "新宿",
+          "shop": "トキョプラ",
+          "url": ""
+        },
+        {
+          "key": "トキョプラ::佐藤まゆ",
+          "name": "佐藤まゆ",
+          "area": "八王子",
+          "shop": "トキョプラ",
+          "url": ""
+        },
+        {
+          "key": "トキョプラ::佐野まや♦︎",
+          "name": "佐野まや♦︎",
+          "area": "新宿",
+          "shop": "トキョプラ",
+          "url": ""
+        },
+        {
+          "key": "トキョプラ::古川あおい",
+          "name": "古川あおい",
+          "area": "新宿",
+          "shop": "トキョプラ",
+          "url": ""
+        },
+        {
+          "key": "トキョプラ::天野にいな♦︎",
+          "name": "天野にいな♦︎",
+          "area": "新宿",
+          "shop": "トキョプラ",
+          "url": ""
+        },
+        {
+          "key": "トキョプラ::姫宮ののみ♦︎",
+          "name": "姫宮ののみ♦︎",
+          "area": "立川",
+          "shop": "トキョプラ",
+          "url": ""
+        },
+        {
+          "key": "トキョプラ::寺西みあり",
+          "name": "寺西みあり",
+          "area": "新宿",
+          "shop": "トキョプラ",
+          "url": ""
+        },
+        {
+          "key": "トキョプラ::小日向ちい♦︎",
+          "name": "小日向ちい♦︎",
+          "area": "立川",
+          "shop": "トキョプラ",
+          "url": ""
+        },
+        {
+          "key": "トキョプラ::小鳥遊もね",
+          "name": "小鳥遊もね",
+          "area": "八王子",
+          "shop": "トキョプラ",
+          "url": ""
+        },
+        {
+          "key": "トキョプラ::岩佐のぞみ♦︎",
+          "name": "岩佐のぞみ♦︎",
+          "area": "立川",
+          "shop": "トキョプラ",
+          "url": ""
+        },
+        {
+          "key": "トキョプラ::愛川りお",
+          "name": "愛川りお",
+          "area": "八王子",
+          "shop": "トキョプラ",
+          "url": ""
+        },
+        {
+          "key": "トキョプラ::愛須める♦︎",
+          "name": "愛須める♦︎",
+          "area": "立川",
+          "shop": "トキョプラ",
+          "url": ""
+        },
+        {
+          "key": "トキョプラ::星乃りあん♦︎",
+          "name": "星乃りあん♦︎",
+          "area": "立川",
+          "shop": "トキョプラ",
+          "url": ""
+        },
+        {
+          "key": "トキョプラ::星川ありさ♦︎",
+          "name": "星川ありさ♦︎",
+          "area": "立川",
+          "shop": "トキョプラ",
+          "url": ""
+        },
+        {
+          "key": "トキョプラ::有坂みく♦︎",
+          "name": "有坂みく♦︎",
+          "area": "新宿",
+          "shop": "トキョプラ",
+          "url": ""
+        },
+        {
+          "key": "トキョプラ::有栖りこ♦︎",
+          "name": "有栖りこ♦︎",
+          "area": "新宿",
+          "shop": "トキョプラ",
+          "url": ""
+        },
+        {
+          "key": "トキョプラ::松村ゆり♦︎",
+          "name": "松村ゆり♦︎",
+          "area": "新宿",
+          "shop": "トキョプラ",
+          "url": ""
+        },
+        {
+          "key": "トキョプラ::桃木もな♦︎",
+          "name": "桃木もな♦︎",
+          "area": "八王子",
+          "shop": "トキョプラ",
+          "url": ""
+        },
+        {
+          "key": "トキョプラ::桜井ひより♦︎",
+          "name": "桜井ひより♦︎",
+          "area": "新宿",
+          "shop": "トキョプラ",
+          "url": ""
+        },
+        {
+          "key": "トキョプラ::森あかり♦︎",
+          "name": "森あかり♦︎",
+          "area": "新宿",
+          "shop": "トキョプラ",
+          "url": ""
+        },
+        {
+          "key": "トキョプラ::水入まき♦︎",
+          "name": "水入まき♦︎",
+          "area": "新宿",
+          "shop": "トキョプラ",
+          "url": ""
+        },
+        {
+          "key": "トキョプラ::水瀬せな♦︎",
+          "name": "水瀬せな♦︎",
+          "area": "新宿",
+          "shop": "トキョプラ",
+          "url": ""
+        },
+        {
+          "key": "トキョプラ::氷室いろは♦︎",
+          "name": "氷室いろは♦︎",
+          "area": "新宿",
+          "shop": "トキョプラ",
+          "url": ""
+        },
+        {
+          "key": "トキョプラ::池田あいな♦︎",
+          "name": "池田あいな♦︎",
+          "area": "八王子",
+          "shop": "トキョプラ",
+          "url": ""
+        },
+        {
+          "key": "トキョプラ::河北ゆきな",
+          "name": "河北ゆきな",
+          "area": "新宿",
+          "shop": "トキョプラ",
+          "url": ""
+        },
+        {
+          "key": "トキョプラ::渚みおり♦︎",
+          "name": "渚みおり♦︎",
+          "area": "新宿",
+          "shop": "トキョプラ",
+          "url": ""
+        },
+        {
+          "key": "トキョプラ::滝沢あみ",
+          "name": "滝沢あみ",
+          "area": "新宿",
+          "shop": "トキョプラ",
+          "url": ""
+        },
+        {
+          "key": "トキョプラ::白瀬まりあ♦︎",
+          "name": "白瀬まりあ♦︎",
+          "area": "新宿",
+          "shop": "トキョプラ",
+          "url": ""
+        },
+        {
+          "key": "トキョプラ::白野すず♦︎",
+          "name": "白野すず♦︎",
+          "area": "八王子",
+          "shop": "トキョプラ",
+          "url": ""
+        },
+        {
+          "key": "トキョプラ::百田れん♦︎",
+          "name": "百田れん♦︎",
+          "area": "新宿",
+          "shop": "トキョプラ",
+          "url": ""
+        },
+        {
+          "key": "トキョプラ::真白あず",
+          "name": "真白あず",
+          "area": "八王子",
+          "shop": "トキョプラ",
+          "url": ""
+        },
+        {
+          "key": "トキョプラ::神谷はるか♦︎",
+          "name": "神谷はるか♦︎",
+          "area": "八王子",
+          "shop": "トキョプラ",
+          "url": ""
+        },
+        {
+          "key": "トキョプラ::美波みな",
+          "name": "美波みな",
+          "area": "新宿",
+          "shop": "トキョプラ",
+          "url": ""
+        },
+        {
+          "key": "トキョプラ::胡桃りほ♦︎",
+          "name": "胡桃りほ♦︎",
+          "area": "新宿",
+          "shop": "トキョプラ",
+          "url": ""
+        },
+        {
+          "key": "トキョプラ::荻野目りんご",
+          "name": "荻野目りんご",
+          "area": "八王子",
+          "shop": "トキョプラ",
+          "url": ""
+        },
+        {
+          "key": "トキョプラ::野々宮つかさ♦︎",
+          "name": "野々宮つかさ♦︎",
+          "area": "新宿",
+          "shop": "トキョプラ",
+          "url": ""
+        },
+        {
+          "key": "トキョプラ::野尻さき",
+          "name": "野尻さき",
+          "area": "八王子",
+          "shop": "トキョプラ",
+          "url": ""
+        },
+        {
+          "key": "トキョプラ::長濱ももか♦︎",
+          "name": "長濱ももか♦︎",
+          "area": "新宿",
+          "shop": "トキョプラ",
+          "url": ""
+        },
+        {
+          "key": "トキョプラ::高嶺れな",
+          "name": "高嶺れな",
+          "area": "新宿",
+          "shop": "トキョプラ",
+          "url": ""
+        }
+      ],
+      "dates": [
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-20",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23"
+      ],
+      "schedule": {
+        "2026-12-17": {
+          "トキョプラ::滝沢あみ": true,
+          "トキョプラ::佐々木りんか♦︎": true,
+          "トキョプラ::一色ゆう♦︎": true,
+          "トキョプラ::姫宮ののみ♦︎": true,
+          "トキョプラ::美波みな": true,
+          "トキョプラ::野尻さき": true,
+          "トキョプラ::小鳥遊もね": true,
+          "トキョプラ::池田あいな♦︎": true,
+          "トキョプラ::愛須める♦︎": true,
+          "トキョプラ::小日向ちい♦︎": true,
+          "トキョプラ::渚みおり♦︎": true,
+          "トキョプラ::桜井ひより♦︎": true,
+          "トキョプラ::水瀬せな♦︎": true,
+          "トキョプラ::河北ゆきな": true,
+          "トキョプラ::有坂みく♦︎": true,
+          "トキョプラ::神谷はるか♦︎": true,
+          "トキョプラ::白野すず♦︎": true,
+          "トキョプラ::佐野まや♦︎": true,
+          "トキョプラ::桃木もな♦︎": true,
+          "トキョプラ::高嶺れな": true,
+          "トキョプラ::白瀬まりあ♦︎": true,
+          "トキョプラ::愛川りお": true
+        },
+        "2026-12-18": {
+          "トキョプラ::佐藤まゆ": true,
+          "トキョプラ::姫宮ののみ♦︎": true,
+          "トキョプラ::野々宮つかさ♦︎": true,
+          "トキョプラ::森あかり♦︎": true,
+          "トキョプラ::美波みな": true,
+          "トキョプラ::古川あおい": true,
+          "トキョプラ::松村ゆり♦︎": true,
+          "トキョプラ::小日向ちい♦︎": true,
+          "トキョプラ::渚みおり♦︎": true,
+          "トキョプラ::河北ゆきな": true,
+          "トキョプラ::水瀬せな♦︎": true,
+          "トキョプラ::白瀬まりあ♦︎": true,
+          "トキョプラ::星乃りあん♦︎": true,
+          "トキョプラ::三柴わかな♦︎": true,
+          "トキョプラ::佐々木りんか♦︎": true,
+          "トキョプラ::荻野目りんご": true,
+          "トキョプラ::天野にいな♦︎": true,
+          "トキョプラ::有栖りこ♦︎": true,
+          "トキョプラ::一色ゆう♦︎": true,
+          "トキョプラ::京本あや♦︎": true,
+          "トキョプラ::寺西みあり": true,
+          "トキョプラ::百田れん♦︎": true,
+          "トキョプラ::星川ありさ♦︎": true,
+          "トキョプラ::七森さつき♦︎": true,
+          "トキョプラ::白野すず♦︎": true
+        },
+        "2026-12-19": {
+          "トキョプラ::美波みな": true,
+          "トキョプラ::松村ゆり♦︎": true,
+          "トキョプラ::小日向ちい♦︎": true,
+          "トキョプラ::水入まき♦︎": true,
+          "トキョプラ::桃木もな♦︎": true,
+          "トキョプラ::京本あや♦︎": true,
+          "トキョプラ::河北ゆきな": true,
+          "トキョプラ::寺西みあり": true,
+          "トキョプラ::三柴わかな♦︎": true,
+          "トキョプラ::氷室いろは♦︎": true,
+          "トキョプラ::星乃りあん♦︎": true,
+          "トキョプラ::七沢かりん♦︎": true,
+          "トキョプラ::渚みおり♦︎": true,
+          "トキョプラ::佐々木りんか♦︎": true,
+          "トキョプラ::星川ありさ♦︎": true,
+          "トキョプラ::滝沢あみ": true,
+          "トキョプラ::白瀬まりあ♦︎": true,
+          "トキョプラ::長濱ももか♦︎": true,
+          "トキョプラ::白野すず♦︎": true
+        },
+        "2026-12-20": {
+          "トキョプラ::佐藤まゆ": true,
+          "トキョプラ::河北ゆきな": true,
+          "トキョプラ::愛川りお": true,
+          "トキョプラ::野々宮つかさ♦︎": true,
+          "トキョプラ::岩佐のぞみ♦︎": true,
+          "トキョプラ::寺西みあり": true,
+          "トキョプラ::七沢かりん♦︎": true,
+          "トキョプラ::小日向ちい♦︎": true,
+          "トキョプラ::渚みおり♦︎": true,
+          "トキョプラ::三柴わかな♦︎": true,
+          "トキョプラ::真白あず": true,
+          "トキョプラ::胡桃りほ♦︎": true,
+          "トキョプラ::桜井ひより♦︎": true,
+          "トキョプラ::水瀬せな♦︎": true,
+          "トキョプラ::白瀬まりあ♦︎": true,
+          "トキョプラ::佐々木りんか♦︎": true,
+          "トキョプラ::野尻さき": true,
+          "トキョプラ::高嶺れな": true,
+          "トキョプラ::一色ゆう♦︎": true,
+          "トキョプラ::美波みな": true,
+          "トキョプラ::森あかり♦︎": true
+        },
+        "2026-12-21": {},
+        "2026-12-22": {},
+        "2026-12-23": {}
       }
     },
     "埼玉": {
@@ -5395,6 +6245,13 @@
         {
           "key": "Offsuit::野田　りん",
           "name": "野田　りん",
+          "area": "大宮/浦和/赤羽",
+          "shop": "Offsuit",
+          "url": ""
+        },
+        {
+          "key": "Offsuit::青山　ねね",
+          "name": "青山　ねね",
           "area": "大宮/浦和/赤羽",
           "shop": "Offsuit",
           "url": ""
@@ -5866,15 +6723,12 @@
       ],
       "schedule": {
         "2026-12-17": {
-          "Offsuit::りお": true,
-          "Offsuit::木野 りの": true,
           "Offsuit::天野　こころ": true,
           "Offsuit::清野　ちひろ": true,
           "Offsuit::天使　ひめな": true,
           "Offsuit::桃瀬　えれな": true,
           "Offsuit::前田　せな": true,
           "Offsuit::末永　もえか": true,
-          "Offsuit::高比良　いずみ": true,
           "Offsuit::黒木　ゆみ": true,
           "Offsuit::瀬名 いおり": true,
           "Offsuit::西沢　はる": true,
@@ -5889,17 +6743,12 @@
           "Offsuit::れむ": true,
           "Offsuit::相原　しの": true,
           "Offsuit::今井　蛍": true,
+          "Offsuit::りお": true,
+          "Offsuit::木野 りの": true,
           "Offsuit::夏川りんね": true,
-          "Queendom::石井ひかる": true,
-          "Queendom::紫月りゅうり": true,
-          "Queendom::大塚のあ": true,
-          "Queendom::池田かりな": true,
-          "Queendom::佐々木ほのか": true,
-          "Queendom::宇多田かほ": true,
-          "Queendom::楠ひなの": true,
+          "Offsuit::高比良　いずみ": true,
           "Queendom::南なお": true,
           "Queendom::神楽ゆあ": true,
-          "Queendom::九条つばき": true,
           "Queendom::小栗ゆりな": true,
           "Queendom::七瀬まむ": true,
           "Queendom::泉ゆう": true,
@@ -5911,6 +6760,7 @@
           "Queendom::流川なぎさ": true,
           "Queendom::一条ななせ": true,
           "Queendom::白石なぎさ": true,
+          "Queendom::大塚のあ": true,
           "Queendom::田中みみ": true,
           "Queendom::月城るか": true,
           "Queendom::芹沢じゅり": true,
@@ -5918,8 +6768,15 @@
           "Queendom::勅使川原みこ": true,
           "Queendom::夢咲るあ": true,
           "Queendom::城之内まふゆ": true,
+          "Queendom::石井ひかる": true,
+          "Queendom::紫月りゅうり": true,
           "Queendom::金木さゆり": true,
-          "Queendom::瀬戸内ねおん": true
+          "Queendom::瀬戸内ねおん": true,
+          "Queendom::池田かりな": true,
+          "Queendom::宇多田かほ": true,
+          "Queendom::楠ひなの": true,
+          "Queendom::九条つばき": true,
+          "Queendom::佐々木ほのか": true
         },
         "2026-12-18": {
           "Offsuit::凛堂　ゆいか": true,
@@ -6055,6 +6912,7 @@
           "Offsuit::水澤　すみれ": true,
           "Offsuit::相原　しの": true,
           "Offsuit::真鍋　りりか": true,
+          "Offsuit::青山　ねね": true,
           "Offsuit::芳根　ひより": true,
           "Offsuit::高峰　まや": true,
           "Offsuit::神楽　ゆん": true,
@@ -6611,7 +7469,6 @@
         "2026-12-17": {
           "ささやき::望月りな": true,
           "ささやき::月青ひすい": true,
-          "ささやき::津田みすず": true,
           "ささやき::間宮かりん": true,
           "ささやき::白石あゆ": true,
           "ささやき::湊みらい": true,
@@ -6637,6 +7494,7 @@
           "ささやき::倉田みほ": true,
           "ささやき::夢咲ふう": true,
           "ささやき::白羽りこ": true,
+          "ささやき::津田みすず": true,
           "ささやき::羽衣すず": true,
           "ささやき::高島ちな": true
         },
@@ -6740,435 +7598,6 @@
           "ささやき::一ノ瀬のあ": true,
           "ささやき::矢野あいら": true,
           "ささやき::霞ゆうき": true
-        },
-        "2026-12-21": {},
-        "2026-12-22": {},
-        "2026-12-23": {}
-      }
-    },
-    "多摩": {
-      "therapists": [
-        {
-          "key": "トキョプラ::一色ゆう♦︎",
-          "name": "一色ゆう♦︎",
-          "area": "新宿",
-          "shop": "トキョプラ",
-          "url": ""
-        },
-        {
-          "key": "トキョプラ::七森さつき♦︎",
-          "name": "七森さつき♦︎",
-          "area": "新宿",
-          "shop": "トキョプラ",
-          "url": ""
-        },
-        {
-          "key": "トキョプラ::七沢かりん♦︎",
-          "name": "七沢かりん♦︎",
-          "area": "新宿",
-          "shop": "トキョプラ",
-          "url": ""
-        },
-        {
-          "key": "トキョプラ::三柴わかな♦︎",
-          "name": "三柴わかな♦︎",
-          "area": "八王子",
-          "shop": "トキョプラ",
-          "url": ""
-        },
-        {
-          "key": "トキョプラ::京本あや♦︎",
-          "name": "京本あや♦︎",
-          "area": "新宿",
-          "shop": "トキョプラ",
-          "url": ""
-        },
-        {
-          "key": "トキョプラ::佐々木りんか♦︎",
-          "name": "佐々木りんか♦︎",
-          "area": "新宿",
-          "shop": "トキョプラ",
-          "url": ""
-        },
-        {
-          "key": "トキョプラ::佐藤まゆ",
-          "name": "佐藤まゆ",
-          "area": "八王子",
-          "shop": "トキョプラ",
-          "url": ""
-        },
-        {
-          "key": "トキョプラ::佐野まや♦︎",
-          "name": "佐野まや♦︎",
-          "area": "新宿",
-          "shop": "トキョプラ",
-          "url": ""
-        },
-        {
-          "key": "トキョプラ::古川あおい",
-          "name": "古川あおい",
-          "area": "新宿",
-          "shop": "トキョプラ",
-          "url": ""
-        },
-        {
-          "key": "トキョプラ::天野にいな♦︎",
-          "name": "天野にいな♦︎",
-          "area": "新宿",
-          "shop": "トキョプラ",
-          "url": ""
-        },
-        {
-          "key": "トキョプラ::姫宮ののみ♦︎",
-          "name": "姫宮ののみ♦︎",
-          "area": "立川",
-          "shop": "トキョプラ",
-          "url": ""
-        },
-        {
-          "key": "トキョプラ::寺西みあり",
-          "name": "寺西みあり",
-          "area": "新宿",
-          "shop": "トキョプラ",
-          "url": ""
-        },
-        {
-          "key": "トキョプラ::小日向ちい♦︎",
-          "name": "小日向ちい♦︎",
-          "area": "立川",
-          "shop": "トキョプラ",
-          "url": ""
-        },
-        {
-          "key": "トキョプラ::小鳥遊もね",
-          "name": "小鳥遊もね",
-          "area": "八王子",
-          "shop": "トキョプラ",
-          "url": ""
-        },
-        {
-          "key": "トキョプラ::岩佐のぞみ♦︎",
-          "name": "岩佐のぞみ♦︎",
-          "area": "立川",
-          "shop": "トキョプラ",
-          "url": ""
-        },
-        {
-          "key": "トキョプラ::愛川りお",
-          "name": "愛川りお",
-          "area": "八王子",
-          "shop": "トキョプラ",
-          "url": ""
-        },
-        {
-          "key": "トキョプラ::愛須める♦︎",
-          "name": "愛須める♦︎",
-          "area": "立川",
-          "shop": "トキョプラ",
-          "url": ""
-        },
-        {
-          "key": "トキョプラ::星乃りあん♦︎",
-          "name": "星乃りあん♦︎",
-          "area": "立川",
-          "shop": "トキョプラ",
-          "url": ""
-        },
-        {
-          "key": "トキョプラ::星川ありさ♦︎",
-          "name": "星川ありさ♦︎",
-          "area": "立川",
-          "shop": "トキョプラ",
-          "url": ""
-        },
-        {
-          "key": "トキョプラ::有坂みく♦︎",
-          "name": "有坂みく♦︎",
-          "area": "新宿",
-          "shop": "トキョプラ",
-          "url": ""
-        },
-        {
-          "key": "トキョプラ::有栖りこ♦︎",
-          "name": "有栖りこ♦︎",
-          "area": "新宿",
-          "shop": "トキョプラ",
-          "url": ""
-        },
-        {
-          "key": "トキョプラ::松村ゆり♦︎",
-          "name": "松村ゆり♦︎",
-          "area": "新宿",
-          "shop": "トキョプラ",
-          "url": ""
-        },
-        {
-          "key": "トキョプラ::桃木もな♦︎",
-          "name": "桃木もな♦︎",
-          "area": "八王子",
-          "shop": "トキョプラ",
-          "url": ""
-        },
-        {
-          "key": "トキョプラ::桜井ひより♦︎",
-          "name": "桜井ひより♦︎",
-          "area": "新宿",
-          "shop": "トキョプラ",
-          "url": ""
-        },
-        {
-          "key": "トキョプラ::森あかり♦︎",
-          "name": "森あかり♦︎",
-          "area": "新宿",
-          "shop": "トキョプラ",
-          "url": ""
-        },
-        {
-          "key": "トキョプラ::水入まき♦︎",
-          "name": "水入まき♦︎",
-          "area": "新宿",
-          "shop": "トキョプラ",
-          "url": ""
-        },
-        {
-          "key": "トキョプラ::水瀬せな♦︎",
-          "name": "水瀬せな♦︎",
-          "area": "新宿",
-          "shop": "トキョプラ",
-          "url": ""
-        },
-        {
-          "key": "トキョプラ::氷室いろは♦︎",
-          "name": "氷室いろは♦︎",
-          "area": "新宿",
-          "shop": "トキョプラ",
-          "url": ""
-        },
-        {
-          "key": "トキョプラ::池田あいな♦︎",
-          "name": "池田あいな♦︎",
-          "area": "八王子",
-          "shop": "トキョプラ",
-          "url": ""
-        },
-        {
-          "key": "トキョプラ::河北ゆきな",
-          "name": "河北ゆきな",
-          "area": "新宿",
-          "shop": "トキョプラ",
-          "url": ""
-        },
-        {
-          "key": "トキョプラ::渚みおり♦︎",
-          "name": "渚みおり♦︎",
-          "area": "新宿",
-          "shop": "トキョプラ",
-          "url": ""
-        },
-        {
-          "key": "トキョプラ::滝沢あみ",
-          "name": "滝沢あみ",
-          "area": "新宿",
-          "shop": "トキョプラ",
-          "url": ""
-        },
-        {
-          "key": "トキョプラ::白瀬まりあ♦︎",
-          "name": "白瀬まりあ♦︎",
-          "area": "新宿",
-          "shop": "トキョプラ",
-          "url": ""
-        },
-        {
-          "key": "トキョプラ::白野すず♦︎",
-          "name": "白野すず♦︎",
-          "area": "八王子",
-          "shop": "トキョプラ",
-          "url": ""
-        },
-        {
-          "key": "トキョプラ::百田れん♦︎",
-          "name": "百田れん♦︎",
-          "area": "新宿",
-          "shop": "トキョプラ",
-          "url": ""
-        },
-        {
-          "key": "トキョプラ::真白あず",
-          "name": "真白あず",
-          "area": "八王子",
-          "shop": "トキョプラ",
-          "url": ""
-        },
-        {
-          "key": "トキョプラ::神谷はるか♦︎",
-          "name": "神谷はるか♦︎",
-          "area": "八王子",
-          "shop": "トキョプラ",
-          "url": ""
-        },
-        {
-          "key": "トキョプラ::神野みう",
-          "name": "神野みう",
-          "area": "新宿",
-          "shop": "トキョプラ",
-          "url": ""
-        },
-        {
-          "key": "トキョプラ::美波みな",
-          "name": "美波みな",
-          "area": "新宿",
-          "shop": "トキョプラ",
-          "url": ""
-        },
-        {
-          "key": "トキョプラ::胡桃りほ♦︎",
-          "name": "胡桃りほ♦︎",
-          "area": "新宿",
-          "shop": "トキョプラ",
-          "url": ""
-        },
-        {
-          "key": "トキョプラ::荻野目りんご",
-          "name": "荻野目りんご",
-          "area": "八王子",
-          "shop": "トキョプラ",
-          "url": ""
-        },
-        {
-          "key": "トキョプラ::野々宮つかさ♦︎",
-          "name": "野々宮つかさ♦︎",
-          "area": "新宿",
-          "shop": "トキョプラ",
-          "url": ""
-        },
-        {
-          "key": "トキョプラ::野尻さき",
-          "name": "野尻さき",
-          "area": "八王子",
-          "shop": "トキョプラ",
-          "url": ""
-        },
-        {
-          "key": "トキョプラ::長濱ももか♦︎",
-          "name": "長濱ももか♦︎",
-          "area": "新宿",
-          "shop": "トキョプラ",
-          "url": ""
-        },
-        {
-          "key": "トキョプラ::高嶺れな",
-          "name": "高嶺れな",
-          "area": "新宿",
-          "shop": "トキョプラ",
-          "url": ""
-        }
-      ],
-      "dates": [
-        "2026-12-17",
-        "2026-12-18",
-        "2026-12-19",
-        "2026-12-20",
-        "2026-12-21",
-        "2026-12-22",
-        "2026-12-23"
-      ],
-      "schedule": {
-        "2026-12-17": {
-          "トキョプラ::小鳥遊もね": true,
-          "トキョプラ::美波みな": true,
-          "トキョプラ::佐々木りんか♦︎": true,
-          "トキョプラ::河北ゆきな": true,
-          "トキョプラ::野尻さき": true,
-          "トキョプラ::高嶺れな": true,
-          "トキョプラ::白野すず♦︎": true,
-          "トキョプラ::滝沢あみ": true,
-          "トキョプラ::一色ゆう♦︎": true,
-          "トキョプラ::愛須める♦︎": true,
-          "トキョプラ::姫宮ののみ♦︎": true,
-          "トキョプラ::白瀬まりあ♦︎": true,
-          "トキョプラ::池田あいな♦︎": true,
-          "トキョプラ::小日向ちい♦︎": true,
-          "トキョプラ::渚みおり♦︎": true,
-          "トキョプラ::桜井ひより♦︎": true,
-          "トキョプラ::水瀬せな♦︎": true,
-          "トキョプラ::有坂みく♦︎": true,
-          "トキョプラ::神谷はるか♦︎": true,
-          "トキョプラ::佐野まや♦︎": true,
-          "トキョプラ::桃木もな♦︎": true,
-          "トキョプラ::愛川りお": true
-        },
-        "2026-12-18": {
-          "トキョプラ::佐藤まゆ": true,
-          "トキョプラ::姫宮ののみ♦︎": true,
-          "トキョプラ::野々宮つかさ♦︎": true,
-          "トキョプラ::森あかり♦︎": true,
-          "トキョプラ::百田れん♦︎": true,
-          "トキョプラ::美波みな": true,
-          "トキョプラ::古川あおい": true,
-          "トキョプラ::松村ゆり♦︎": true,
-          "トキョプラ::小日向ちい♦︎": true,
-          "トキョプラ::河北ゆきな": true,
-          "トキョプラ::水瀬せな♦︎": true,
-          "トキョプラ::白瀬まりあ♦︎": true,
-          "トキョプラ::星乃りあん♦︎": true,
-          "トキョプラ::三柴わかな♦︎": true,
-          "トキョプラ::佐々木りんか♦︎": true,
-          "トキョプラ::渚みおり♦︎": true,
-          "トキョプラ::荻野目りんご": true,
-          "トキョプラ::天野にいな♦︎": true,
-          "トキョプラ::有栖りこ♦︎": true,
-          "トキョプラ::寺西みあり": true,
-          "トキョプラ::京本あや♦︎": true,
-          "トキョプラ::白野すず♦︎": true,
-          "トキョプラ::星川ありさ♦︎": true,
-          "トキョプラ::七森さつき♦︎": true
-        },
-        "2026-12-19": {
-          "トキョプラ::美波みな": true,
-          "トキョプラ::松村ゆり♦︎": true,
-          "トキョプラ::小日向ちい♦︎": true,
-          "トキョプラ::水入まき♦︎": true,
-          "トキョプラ::桃木もな♦︎": true,
-          "トキョプラ::京本あや♦︎": true,
-          "トキョプラ::河北ゆきな": true,
-          "トキョプラ::寺西みあり": true,
-          "トキョプラ::三柴わかな♦︎": true,
-          "トキョプラ::星乃りあん♦︎": true,
-          "トキョプラ::七沢かりん♦︎": true,
-          "トキョプラ::氷室いろは♦︎": true,
-          "トキョプラ::白野すず♦︎": true,
-          "トキョプラ::渚みおり♦︎": true,
-          "トキョプラ::佐々木りんか♦︎": true,
-          "トキョプラ::星川ありさ♦︎": true,
-          "トキョプラ::滝沢あみ": true,
-          "トキョプラ::白瀬まりあ♦︎": true,
-          "トキョプラ::長濱ももか♦︎": true,
-          "トキョプラ::神野みう": true
-        },
-        "2026-12-20": {
-          "トキョプラ::佐藤まゆ": true,
-          "トキョプラ::河北ゆきな": true,
-          "トキョプラ::愛川りお": true,
-          "トキョプラ::野々宮つかさ♦︎": true,
-          "トキョプラ::岩佐のぞみ♦︎": true,
-          "トキョプラ::寺西みあり": true,
-          "トキョプラ::七沢かりん♦︎": true,
-          "トキョプラ::小日向ちい♦︎": true,
-          "トキョプラ::渚みおり♦︎": true,
-          "トキョプラ::三柴わかな♦︎": true,
-          "トキョプラ::真白あず": true,
-          "トキョプラ::胡桃りほ♦︎": true,
-          "トキョプラ::桜井ひより♦︎": true,
-          "トキョプラ::水瀬せな♦︎": true,
-          "トキョプラ::白瀬まりあ♦︎": true,
-          "トキョプラ::佐々木りんか♦︎": true,
-          "トキョプラ::野尻さき": true,
-          "トキョプラ::高嶺れな": true,
-          "トキョプラ::一色ゆう♦︎": true,
-          "トキョプラ::美波みな": true,
-          "トキョプラ::森あかり♦︎": true,
-          "トキョプラ::神野みう": true
         },
         "2026-12-21": {},
         "2026-12-22": {},
