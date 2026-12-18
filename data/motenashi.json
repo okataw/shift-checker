@@ -1,15 +1,15 @@
 {
   "shop": "Motenashi",
   "region": "多摩",
-  "updated_at": "2026-12-17T23:10:51+09:00",
+  "updated_at": "2026-12-18T11:25:04+09:00",
   "dates": [
-    "2026-12-17",
     "2026-12-18",
     "2026-12-19",
     "2026-12-20",
     "2026-12-21",
     "2026-12-22",
-    "2026-12-23"
+    "2026-12-23",
+    "2026-12-24"
   ],
   "therapists": [
     {
@@ -33,11 +33,6 @@
       "url": "https://motenashi.esthe-hp.com/item_10014156.html"
     },
     {
-      "name": "坂本しおり",
-      "area": "",
-      "url": "https://motenashi.esthe-hp.com/item_10032958.html"
-    },
-    {
       "name": "夜空つき",
       "area": "",
       "url": "https://motenashi.esthe-hp.com/item_10033031.html"
@@ -46,11 +41,6 @@
       "name": "夢乃ゆめ",
       "area": "",
       "url": "https://motenashi.esthe-hp.com/item_10039657.html"
-    },
-    {
-      "name": "大島まりあ",
-      "area": "",
-      "url": "https://motenashi.esthe-hp.com/item_10040700.html"
     },
     {
       "name": "大空のぞみ",
@@ -73,11 +63,6 @@
       "url": "https://motenashi.esthe-hp.com/item_10031459.html"
     },
     {
-      "name": "小野あいの",
-      "area": "",
-      "url": "https://motenashi.esthe-hp.com/item_10030678.html"
-    },
-    {
       "name": "御門かなえ",
       "area": "",
       "url": "https://motenashi.esthe-hp.com/item_10041168.html"
@@ -91,11 +76,6 @@
       "name": "愛川みやの",
       "area": "",
       "url": "https://motenashi.esthe-hp.com/item_10030741.html"
-    },
-    {
-      "name": "成宮さとみ",
-      "area": "",
-      "url": "https://motenashi.esthe-hp.com/item_10010843.html"
     },
     {
       "name": "日向なつ",
@@ -148,11 +128,6 @@
       "url": "https://motenashi.esthe-hp.com/item_10042134.html"
     },
     {
-      "name": "橘りず",
-      "area": "",
-      "url": "https://motenashi.esthe-hp.com/item_10043457.html"
-    },
-    {
       "name": "水川めい",
       "area": "",
       "url": "https://motenashi.esthe-hp.com/item_10010482.html"
@@ -193,11 +168,6 @@
       "url": "https://motenashi.esthe-hp.com/item_10038574.html"
     },
     {
-      "name": "瀬川れあ",
-      "area": "",
-      "url": "https://motenashi.esthe-hp.com/item_10041548.html"
-    },
-    {
       "name": "瀬渕まゆ",
       "area": "",
       "url": "https://motenashi.esthe-hp.com/item_10044016.html"
@@ -236,11 +206,6 @@
       "name": "神谷なえ",
       "area": "",
       "url": "https://motenashi.esthe-hp.com/item_10035528.html"
-    },
-    {
-      "name": "稲波さな",
-      "area": "",
-      "url": "https://motenashi.esthe-hp.com/item_10043379.html"
     },
     {
       "name": "竹内りえ",
@@ -309,55 +274,32 @@
     }
   ],
   "schedule": {
-    "2026-12-17": [
-      "瀬渕まゆ",
-      "橘りず",
-      "坂本しおり",
-      "日向なつ",
-      "瀬川れあ",
-      "稲波さな",
-      "水無月うみ",
-      "天野すい",
-      "惣流しど",
-      "沙月ゆいか",
-      "四季いちか",
-      "涼宮あすか",
-      "神谷なえ",
-      "小野あいの",
-      "愛川みやの",
-      "森川みさき",
-      "成宮さとみ",
-      "大島まりあ",
-      "夢乃ゆめ"
-    ],
     "2026-12-18": [
-      "花梨ここね",
       "御門かなえ",
       "榊いちる",
       "神楽さくら",
       "惣流しど",
       "松永しほ",
       "愛川みやの",
-      "森川みさき",
       "木島みか",
       "河本ゆう",
       "夜空つき",
-      "水野すず",
-      "木葉るい",
       "猫田ありす",
       "神白みこ",
       "右京ゆり",
       "白鳥せな",
       "天使えり",
       "沙月ゆいか",
-      "稲波さな",
       "瀬渕まゆ",
       "天野すい",
       "麻生ちか",
       "森かなめ",
       "生田まな",
+      "木葉るい",
+      "水野すず",
       "水川めい",
-      "小松なお"
+      "小松なお",
+      "森川みさき"
     ],
     "2026-12-19": [
       "涼宮あすか",
@@ -366,7 +308,6 @@
       "桜井りん",
       "津雲らら",
       "猫田ありす",
-      "森川みさき",
       "神谷なえ",
       "美月れいか",
       "麻生ちか",
@@ -386,7 +327,8 @@
       "与田みこと",
       "天野すい",
       "森かなめ",
-      "胡蝶しのぶ"
+      "胡蝶しのぶ",
+      "森川みさき"
     ],
     "2026-12-20": [
       "能年まよ",
@@ -415,6 +357,7 @@
     ],
     "2026-12-21": [],
     "2026-12-22": [],
-    "2026-12-23": []
+    "2026-12-23": [],
+    "2026-12-24": []
   }
 }
