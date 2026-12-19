@@ -1,15 +1,15 @@
 {
   "shop": "UNICON",
   "region": "東京",
-  "updated_at": "2026-12-18T22:36:25+09:00",
+  "updated_at": "2026-12-19T09:39:50+09:00",
   "dates": [
-    "2026-12-18",
     "2026-12-19",
     "2026-12-20",
     "2026-12-21",
     "2026-12-22",
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25"
   ],
   "therapists": [
     {
@@ -19,18 +19,13 @@
     },
     {
       "name": "乙茂内らみ",
-      "area": "巣鴨",
+      "area": "大塚",
       "url": "https://unicon-sugamo.com/therapist/82792"
     },
     {
       "name": "九条みこと",
       "area": "巣鴨",
       "url": "https://unicon-sugamo.com/therapist/56696"
-    },
-    {
-      "name": "五色みれい",
-      "area": "巣鴨",
-      "url": "https://unicon-sugamo.com/therapist/79152"
     },
     {
       "name": "佐伯みく",
@@ -46,6 +41,11 @@
       "name": "北条あやみ",
       "area": "巣鴨",
       "url": "https://unicon-sugamo.com/therapist/63434"
+    },
+    {
+      "name": "及川まお",
+      "area": "巣鴨",
+      "url": "https://unicon-sugamo.com/therapist/82630"
     },
     {
       "name": "咲真じゅり",
@@ -78,11 +78,6 @@
       "url": "https://unicon-sugamo.com/therapist/80467"
     },
     {
-      "name": "志田ねね",
-      "area": "巣鴨",
-      "url": "https://unicon-sugamo.com/therapist/73913"
-    },
-    {
       "name": "愛乃もあ",
       "area": "大塚",
       "url": "https://unicon-sugamo.com/therapist/56685"
@@ -111,11 +106,6 @@
       "name": "春瀬みら",
       "area": "大塚",
       "url": "https://unicon-sugamo.com/therapist/80248"
-    },
-    {
-      "name": "有村ゆきな",
-      "area": "巣鴨",
-      "url": "https://unicon-sugamo.com/therapist/56628"
     },
     {
       "name": "朝比奈すい",
@@ -169,18 +159,13 @@
     },
     {
       "name": "水谷せな",
-      "area": "大塚",
+      "area": "巣鴨",
       "url": "https://unicon-sugamo.com/therapist/75841"
     },
     {
       "name": "水野かな",
       "area": "大塚",
       "url": "https://unicon-sugamo.com/therapist/80107"
-    },
-    {
-      "name": "浜崎あお",
-      "area": "巣鴨",
-      "url": "https://unicon-sugamo.com/therapist/62921"
     },
     {
       "name": "清乃えの",
@@ -239,7 +224,7 @@
     },
     {
       "name": "藤間みき",
-      "area": "大塚",
+      "area": "巣鴨",
       "url": "https://unicon-sugamo.com/therapist/83666"
     },
     {
@@ -264,26 +249,6 @@
     }
   ],
   "schedule": {
-    "2026-12-18": [
-      "真白りい",
-      "志田ねね",
-      "神楽りぼん",
-      "皐月れいか",
-      "乙茂内らみ",
-      "水谷せな",
-      "五色みれい",
-      "猫田ふゆ",
-      "多田ありす",
-      "藤間みき",
-      "夢咲みあ",
-      "桜咲こはな",
-      "九条みこと",
-      "咲真じゅり",
-      "上原ひまり",
-      "水瀬さくら",
-      "有村ゆきな",
-      "浜崎あお"
-    ],
     "2026-12-19": [
       "水野かな",
       "天瀬りり",
@@ -293,7 +258,6 @@
       "水瀬さくら",
       "東条ちあき",
       "矢吹せりな",
-      "桜咲こはな",
       "遥かなた",
       "渚ふうか",
       "多田ありす",
@@ -304,7 +268,8 @@
       "星乃りの",
       "白布すみれ",
       "柊れの",
-      "椎名ひより"
+      "椎名ひより",
+      "桜咲こはな"
     ],
     "2026-12-20": [
       "橘ことね",
@@ -380,6 +345,20 @@
       "真白りい",
       "猫田ふゆ",
       "春瀬みら"
+    ],
+    "2026-12-25": [
+      "穂波みなこ",
+      "遥かなた",
+      "朝比奈すい",
+      "藤間みき",
+      "小川あい",
+      "及川まお",
+      "咲真じゅり",
+      "春瀬みら",
+      "猫田ふゆ",
+      "夢咲みあ",
+      "斉藤りあ",
+      "谷口らな"
     ]
   }
 }
