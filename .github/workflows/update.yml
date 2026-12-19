@@ -61,6 +61,10 @@ jobs:
         continue-on-error: true  # この店舗で失敗しても、他の店舗の更新は止めない（前回のデータが残る）
         run: python scrape_motenashi.py
 
+      - name: Disiniを取得
+        continue-on-error: true  # この店舗で失敗しても、他の店舗の更新は止めない（前回のデータが残る）
+        run: python scrape_disini.py
+
       - name: Tiggerを取得
         continue-on-error: true  # この店舗で失敗しても、他の店舗の更新は止めない（前回のデータが残る）
         run: python scrape_tigger.py
