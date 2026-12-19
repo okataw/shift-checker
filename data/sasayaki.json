@@ -1,7 +1,7 @@
 {
   "shop": "ささやき",
   "region": "千葉",
-  "updated_at": "2026-12-19T09:44:30+09:00",
+  "updated_at": "2026-12-19T11:18:26+09:00",
   "dates": [
     "2026-12-19",
     "2026-12-20",
@@ -12,6 +12,26 @@
     "2026-12-25"
   ],
   "therapists": [
+    {
+      "name": "一ノ瀬のあ",
+      "area": "北千住",
+      "url": "https://sasayaku-esthe.com/therapists/12/"
+    },
+    {
+      "name": "一色ももか",
+      "area": "北千住",
+      "url": "https://sasayaku-esthe.com/therapists/258/"
+    },
+    {
+      "name": "七海りの",
+      "area": "柏",
+      "url": "https://sasayaku-esthe.com/therapists/111/"
+    },
+    {
+      "name": "三浦わかな",
+      "area": "北千住",
+      "url": "https://sasayaku-esthe.com/therapists/110/"
+    },
     {
       "name": "乙ノ井より",
       "area": "北千住",
@@ -53,6 +73,16 @@
       "url": "https://sasayaku-esthe.com/therapists/10/"
     },
     {
+      "name": "南あや",
+      "area": "北千住",
+      "url": "https://sasayaku-esthe.com/therapists/169/"
+    },
+    {
+      "name": "吉田えな",
+      "area": "北千住",
+      "url": "https://sasayaku-esthe.com/therapists/7/"
+    },
+    {
       "name": "四葉おんぷ",
       "area": "北千住",
       "url": "https://sasayaku-esthe.com/therapists/63/"
@@ -68,6 +98,16 @@
       "url": "https://sasayaku-esthe.com/therapists/18/"
     },
     {
+      "name": "大谷りん",
+      "area": "北千住",
+      "url": "https://sasayaku-esthe.com/therapists/62/"
+    },
+    {
+      "name": "如月あん",
+      "area": "北千住",
+      "url": "https://sasayaku-esthe.com/therapists/32/"
+    },
+    {
       "name": "姫坂のあ",
       "area": "北千住",
       "url": "https://sasayaku-esthe.com/therapists/177/"
@@ -78,9 +118,19 @@
       "url": "https://sasayaku-esthe.com/therapists/160/"
     },
     {
+      "name": "小倉ゆうな",
+      "area": "北千住",
+      "url": "https://sasayaku-esthe.com/therapists/115/"
+    },
+    {
       "name": "小宮もな",
       "area": "北千住",
       "url": "https://sasayaku-esthe.com/therapists/30/"
+    },
+    {
+      "name": "小野田ゆら",
+      "area": "北千住",
+      "url": "https://sasayaku-esthe.com/therapists/3/"
     },
     {
       "name": "岡咲まき",
@@ -98,14 +148,54 @@
       "url": "https://sasayaku-esthe.com/therapists/67/"
     },
     {
+      "name": "彩音さら",
+      "area": "北千住",
+      "url": "https://sasayaku-esthe.com/therapists/81/"
+    },
+    {
+      "name": "御子柴むぎ",
+      "area": "北千住",
+      "url": "https://sasayaku-esthe.com/therapists/45/"
+    },
+    {
       "name": "志乃りさ",
       "area": "北千住",
       "url": "https://sasayaku-esthe.com/therapists/101/"
     },
     {
+      "name": "恋宵るな",
+      "area": "北千住",
+      "url": "https://sasayaku-esthe.com/therapists/78/"
+    },
+    {
+      "name": "愛染あみ",
+      "area": "柏",
+      "url": "https://sasayaku-esthe.com/therapists/39/"
+    },
+    {
+      "name": "愛葉はな",
+      "area": "柏",
+      "url": "https://sasayaku-esthe.com/therapists/16/"
+    },
+    {
+      "name": "愛野みるく",
+      "area": "北千住",
+      "url": "https://sasayaku-esthe.com/therapists/143/"
+    },
+    {
+      "name": "持田るい",
+      "area": "北千住",
+      "url": "https://sasayaku-esthe.com/therapists/53/"
+    },
+    {
       "name": "新山れな",
       "area": "北千住",
       "url": "https://sasayaku-esthe.com/therapists/40/"
+    },
+    {
+      "name": "日向なつ",
+      "area": "北千住",
+      "url": "https://sasayaku-esthe.com/therapists/41/"
     },
     {
       "name": "春ことは",
@@ -138,9 +228,34 @@
       "url": "https://sasayaku-esthe.com/therapists/247/"
     },
     {
+      "name": "来栖ひより",
+      "area": "北千住",
+      "url": "https://sasayaku-esthe.com/therapists/64/"
+    },
+    {
       "name": "東雲なの",
       "area": "柏",
       "url": "https://sasayaku-esthe.com/therapists/199/"
+    },
+    {
+      "name": "桃乃かぐや",
+      "area": "北千住",
+      "url": "https://sasayaku-esthe.com/therapists/55/"
+    },
+    {
+      "name": "桃井ゆめ",
+      "area": "北千住",
+      "url": "https://sasayaku-esthe.com/therapists/121/"
+    },
+    {
+      "name": "桐谷みゆき",
+      "area": "北千住",
+      "url": "https://sasayaku-esthe.com/therapists/66/"
+    },
+    {
+      "name": "樋口もも",
+      "area": "北千住",
+      "url": "https://sasayaku-esthe.com/therapists/4/"
     },
     {
       "name": "水無月ゆめ",
@@ -153,9 +268,19 @@
       "url": "https://sasayaku-esthe.com/therapists/179/"
     },
     {
+      "name": "江黒あんな",
+      "area": "北千住",
+      "url": "https://sasayaku-esthe.com/therapists/27/"
+    },
+    {
       "name": "津田みすず",
       "area": "北千住",
       "url": "https://sasayaku-esthe.com/therapists/161/"
+    },
+    {
+      "name": "浜崎せいら",
+      "area": "北千住",
+      "url": "https://sasayaku-esthe.com/therapists/14/"
     },
     {
       "name": "湊みらい",
@@ -168,6 +293,11 @@
       "url": "https://sasayaku-esthe.com/therapists/65/"
     },
     {
+      "name": "瀬川こと",
+      "area": "柏",
+      "url": "https://sasayaku-esthe.com/therapists/98/"
+    },
+    {
       "name": "琴音めい",
       "area": "北千住",
       "url": "https://sasayaku-esthe.com/therapists/34/"
@@ -178,14 +308,29 @@
       "url": "https://sasayaku-esthe.com/therapists/20/"
     },
     {
+      "name": "田中あいこ",
+      "area": "北千住",
+      "url": "https://sasayaku-esthe.com/therapists/26/"
+    },
+    {
       "name": "白石あゆ",
       "area": "北千住",
       "url": "https://sasayaku-esthe.com/therapists/17/"
     },
     {
+      "name": "白羽りこ",
+      "area": "北千住",
+      "url": "https://sasayaku-esthe.com/therapists/99/"
+    },
+    {
       "name": "白金れいな",
       "area": "北千住",
       "url": "https://sasayaku-esthe.com/therapists/94/"
+    },
+    {
+      "name": "白雪つむぎ",
+      "area": "柏",
+      "url": "https://sasayaku-esthe.com/therapists/77/"
     },
     {
       "name": "白鳥れいか",
@@ -201,6 +346,11 @@
       "name": "福原みこと",
       "area": "北千住",
       "url": "https://sasayaku-esthe.com/therapists/108/"
+    },
+    {
+      "name": "秋山れんか",
+      "area": "北千住",
+      "url": "https://sasayaku-esthe.com/therapists/35/"
     },
     {
       "name": "穂積せいな",
@@ -223,9 +373,39 @@
       "url": "https://sasayaku-esthe.com/therapists/83/"
     },
     {
+      "name": "花村ここね",
+      "area": "柏",
+      "url": "https://sasayaku-esthe.com/therapists/69/"
+    },
+    {
+      "name": "茅野きく",
+      "area": "北千住",
+      "url": "https://sasayaku-esthe.com/therapists/23/"
+    },
+    {
+      "name": "鏡のえる",
+      "area": "柏",
+      "url": "https://sasayaku-esthe.com/therapists/142/"
+    },
+    {
       "name": "鏡花あやめ",
       "area": "北千住",
       "url": "https://sasayaku-esthe.com/therapists/19/"
+    },
+    {
+      "name": "間宮かりん",
+      "area": "北千住",
+      "url": "https://sasayaku-esthe.com/therapists/48/"
+    },
+    {
+      "name": "雅そあ",
+      "area": "柏",
+      "url": "https://sasayaku-esthe.com/therapists/42/"
+    },
+    {
+      "name": "霞ゆうき",
+      "area": "北千住",
+      "url": "https://sasayaku-esthe.com/therapists/56/"
     },
     {
       "name": "須藤みさ",
@@ -243,6 +423,11 @@
       "url": "https://sasayaku-esthe.com/therapists/126/"
     },
     {
+      "name": "黒川すずか",
+      "area": "柏",
+      "url": "https://sasayaku-esthe.com/therapists/97/"
+    },
+    {
       "name": "龍宮もか",
       "area": "北千住",
       "url": "https://sasayaku-esthe.com/therapists/87/"
@@ -251,12 +436,12 @@
   "schedule": {
     "2026-12-19": [
       "月城みかぜ",
-      "広瀬とうか",
-      "花宮める",
-      "今野さつき",
       "琴音めい",
+      "広瀬とうか",
       "岡咲まき",
       "鏡花あやめ",
+      "今野さつき",
+      "花宮める",
       "龍宮もか",
       "春ことは",
       "新山れな",
@@ -271,9 +456,9 @@
       "水無月ゆめ",
       "湊川やちる",
       "月青ひすい",
-      "東雲なの",
       "夏目りく",
       "望月りな",
+      "東雲なの",
       "高島ちな",
       "羽衣すず"
     ],
@@ -306,22 +491,157 @@
       "夏目りく",
       "朱沢えみ"
     ],
-    "2026-12-21": [],
+    "2026-12-21": [
+      "浜崎せいら",
+      "桃井ゆめ",
+      "桃乃かぐや",
+      "北園らん",
+      "田中あいこ",
+      "春ことは",
+      "福原みこと",
+      "二宮しんり",
+      "茅野きく",
+      "朝霧ゆきは",
+      "恋宵るな",
+      "来栖ひより",
+      "吉田えな",
+      "樋口もも",
+      "持田るい",
+      "美谷さや",
+      "白金れいな",
+      "氷室きょうか",
+      "羽衣すず",
+      "東雲なの",
+      "佐野ひかり",
+      "三浦わかな",
+      "乙ノ井より",
+      "間宮かりん",
+      "愛葉はな",
+      "二葉ゆりか",
+      "黒川すずか",
+      "雅そあ",
+      "夏目りく",
+      "七海りの"
+    ],
     "2026-12-22": [
+      "浜崎せいら",
+      "彩音さら",
+      "愛野みるく",
+      "愛葉はな",
+      "鏡花あやめ",
+      "茅野きく",
+      "如月あん",
+      "琴音めい",
+      "来栖ひより",
+      "朝霧ゆきは",
+      "江黒あんな",
+      "小野田ゆら",
+      "大谷りん",
+      "小倉ゆうな",
+      "氷室きょうか",
+      "持田るい",
+      "新山れな",
       "甘密みさき",
-      "佐野ひかり"
+      "桐谷みゆき",
+      "佐野ひかり",
+      "志乃りさ",
+      "三浦わかな",
+      "湊みらい",
+      "白羽りこ",
+      "須藤みさ",
+      "乙ノ井より",
+      "日向なつ",
+      "七海りの",
+      "夏目りく",
+      "二葉ゆりか",
+      "黒川すずか",
+      "月青ひすい",
+      "羽衣すず"
     ],
     "2026-12-23": [
-      "美谷さや"
+      "浜崎せいら",
+      "神楽そら",
+      "江黒あんな",
+      "来栖ひより",
+      "一ノ瀬のあ",
+      "霞ゆうき",
+      "夜野はづき",
+      "小宮もな",
+      "琴音めい",
+      "広瀬とうか",
+      "大谷りん",
+      "恋宵るな",
+      "吉田えな",
+      "樋口もも",
+      "白石あゆ",
+      "美谷さや",
+      "持田るい",
+      "御子柴むぎ",
+      "湊みらい",
+      "湊川やちる",
+      "白金れいな",
+      "三浦わかな",
+      "東雲なの",
+      "水無月ゆめ",
+      "六花むう",
+      "志乃りさ",
+      "羽衣すず",
+      "白雪つむぎ",
+      "黒川すずか",
+      "雅そあ",
+      "須藤みさ",
+      "鏡のえる"
     ],
     "2026-12-24": [
+      "月青ひすい",
+      "江黒あんな",
+      "霞ゆうき",
+      "春ことは",
+      "花宮める",
+      "恋宵るな",
+      "龍宮もか",
+      "小野田ゆら",
+      "神楽そら",
+      "白羽りこ",
+      "琴音めい",
+      "秋山れんか",
       "四葉おんぷ",
+      "南あや",
+      "湊みらい",
+      "志乃りさ",
       "東雲なの",
-      "穂積せいな"
+      "六花むう",
+      "穂積せいな",
+      "朱沢えみ",
+      "宮野しほ",
+      "愛染あみ",
+      "須藤みさ"
     ],
     "2026-12-25": [
+      "吉田えな",
+      "鏡花あやめ",
+      "田中あいこ",
+      "如月あん",
+      "二宮しんり",
+      "御子柴むぎ",
+      "龍宮もか",
+      "秋山れんか",
+      "美谷さや",
+      "三浦わかな",
+      "甘密みさき",
       "九条かよ",
-      "四葉おんぷ"
+      "白金れいな",
+      "南あや",
+      "一色ももか",
+      "水無月ゆめ",
+      "月青ひすい",
+      "姫坂のあ",
+      "瀬川こと",
+      "夏目りく",
+      "愛染あみ",
+      "花村ここね",
+      "四葉おんぷ",
+      "須藤みさ"
     ]
   }
 }
