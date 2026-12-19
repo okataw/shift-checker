@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T18:23:56+09:00",
+  "generated_at": "2026-12-19T19:38:12+09:00",
   "regions": {
     "神奈川": {
       "therapists": [
@@ -140,13 +140,6 @@
           "key": "アマテラス横浜::ことり",
           "name": "ことり",
           "area": "厚木",
-          "shop": "アマテラス横浜",
-          "url": ""
-        },
-        {
-          "key": "アマテラス横浜::こなつ",
-          "name": "こなつ",
-          "area": "武蔵小杉",
           "shop": "アマテラス横浜",
           "url": ""
         },
@@ -676,13 +669,6 @@
           "url": "https://greenapple-esthe.com/therapist/54780"
         },
         {
-          "key": "グリーンアップル::ふゆ",
-          "name": "ふゆ",
-          "area": "新百合ヶ丘",
-          "shop": "グリーンアップル",
-          "url": "https://greenapple-esthe.com/therapist/40682"
-        },
-        {
           "key": "グリーンアップル::まこ",
           "name": "まこ",
           "area": "稲田堤",
@@ -1016,32 +1002,31 @@
       ],
       "schedule": {
         "2026-12-19": {
-          "アマテラス横浜::うみ": true,
           "アマテラス横浜::りりか": true,
-          "アマテラス横浜::みかん": true,
-          "アマテラス横浜::こはる": true,
-          "アマテラス横浜::きなこ": true,
           "アマテラス横浜::りつ": true,
           "アマテラス横浜::れいか": true,
           "アマテラス横浜::ゆい": true,
           "アマテラス横浜::この": true,
-          "アマテラス横浜::のあ": true,
           "アマテラス横浜::ひまり": true,
           "アマテラス横浜::あず": true,
           "アマテラス横浜::かりな": true,
           "アマテラス横浜::かなえ": true,
           "アマテラス横浜::こもも": true,
+          "アマテラス横浜::こはる": true,
+          "アマテラス横浜::のあ": true,
           "アマテラス横浜::るな": true,
           "アマテラス横浜::みこと": true,
+          "アマテラス横浜::みかん": true,
           "アマテラス横浜::みらい": true,
           "アマテラス横浜::ほむら": true,
+          "アマテラス横浜::きなこ": true,
           "アマテラス横浜::るる": true,
+          "アマテラス横浜::うみ": true,
           "アマテラス横浜::りお": true,
           "アマテラス横浜::りま": true,
           "アマテラス横浜::のん": true,
           "アマテラス横浜::まこ": true,
           "アマテラス横浜::はなび": true,
-          "アマテラス横浜::こなつ": true,
           "アマテラス横浜::ゆみ": true,
           "アマテラス横浜::ねむ": true,
           "アマテラス横浜::せり": true,
@@ -1057,11 +1042,11 @@
           "グリーンアップル::せな": true,
           "グリーンアップル::ゆあ": true,
           "グリーンアップル::あいら": true,
-          "グリーンアップル::ここ": true,
-          "グリーンアップル::のどか": true,
           "グリーンアップル::ことり": true,
           "グリーンアップル::みゆ": true,
+          "グリーンアップル::のどか": true,
           "グリーンアップル::るん": true,
+          "グリーンアップル::ここ": true,
           "グリーンアップル::りほ": true,
           "グリーンアップル::なつき": true,
           "グリーンアップル::れいあ": true,
@@ -1071,22 +1056,22 @@
           "グリーンアップル::あさか": true,
           "グリーンアップル::あめ": true,
           "グリーンアップル::すみれ": true,
-          "Tigger::りお": true,
-          "Tigger::ありさ": true,
-          "Tigger::はる": true,
-          "Tigger::天使りん": true,
           "Tigger::ゆい": true,
+          "Tigger::ありさ": true,
           "Tigger::みこと": true,
-          "Tigger::ゆり": true,
           "Tigger::きほ": true,
+          "Tigger::はる": true,
           "Tigger::めぐ": true,
-          "Tigger::いろは": true,
-          "Tigger::ましろ": true,
+          "Tigger::天使りん": true,
+          "Tigger::ゆり": true,
           "Tigger::あい": true,
+          "Tigger::いろは": true,
           "Tigger::らむ": true,
+          "Tigger::ましろ": true,
           "Tigger::こいと": true,
           "Tigger::れいか": true,
           "Tigger::あず": true,
+          "Tigger::りお": true,
           "Tigger::まりな": true,
           "Tigger::いちか": true,
           "Tigger::しの": true
@@ -1111,6 +1096,7 @@
           "アマテラス横浜::ゆめ": true,
           "アマテラス横浜::みこと": true,
           "アマテラス横浜::ほむら": true,
+          "アマテラス横浜::いと": true,
           "アマテラス横浜::この": true,
           "アマテラス横浜::まこ": true,
           "アマテラス横浜::きなこ": true,
@@ -1121,7 +1107,6 @@
           "アマテラス横浜::にこ": true,
           "アマテラス横浜::じゅな": true,
           "グリーンアップル::せら": true,
-          "グリーンアップル::ふゆ": true,
           "グリーンアップル::ちか": true,
           "グリーンアップル::かぐら": true,
           "グリーンアップル::さら": true,
@@ -1168,17 +1153,17 @@
           "アマテラス横浜::かれん": true,
           "アマテラス横浜::みらい": true,
           "アマテラス横浜::のあ": true,
+          "アマテラス横浜::しおん": true,
           "アマテラス横浜::いと": true,
           "アマテラス横浜::とわ": true,
           "アマテラス横浜::あず": true,
           "アマテラス横浜::みお": true,
           "アマテラス横浜::りりさ": true,
-          "アマテラス横浜::ひな": true,
           "アマテラス横浜::ひまり": true,
           "アマテラス横浜::かりな": true,
           "アマテラス横浜::えみり": true,
-          "アマテラス横浜::なえ": true,
           "アマテラス横浜::ゆうり": true,
+          "アマテラス横浜::なえ": true,
           "アマテラス横浜::るる": true,
           "Tigger::めぐ": true,
           "Tigger::きょう": true,
@@ -1214,11 +1199,11 @@
           "アマテラス横浜::ゆみ": true,
           "アマテラス横浜::とわ": true,
           "アマテラス横浜::ゆうり": true,
+          "アマテラス横浜::しおん": true,
           "アマテラス横浜::けい": true,
           "アマテラス横浜::きなこ": true,
           "アマテラス横浜::みる": true,
           "アマテラス横浜::ゆめ": true,
-          "アマテラス横浜::しおん": true,
           "アマテラス横浜::あいり": true,
           "アマテラス横浜::ここあ": true,
           "アマテラス横浜::あず": true,
@@ -4037,8 +4022,22 @@
           "url": ""
         },
         {
+          "key": "ウサじょ学園::あかね",
+          "name": "あかね",
+          "area": "不明",
+          "shop": "ウサじょ学園",
+          "url": ""
+        },
+        {
           "key": "ウサじょ学園::あき",
           "name": "あき",
+          "area": "不明",
+          "shop": "ウサじょ学園",
+          "url": ""
+        },
+        {
+          "key": "ウサじょ学園::あのん",
+          "name": "あのん",
           "area": "不明",
           "shop": "ウサじょ学園",
           "url": ""
@@ -4051,6 +4050,41 @@
           "url": ""
         },
         {
+          "key": "ウサじょ学園::うい",
+          "name": "うい",
+          "area": "不明",
+          "shop": "ウサじょ学園",
+          "url": ""
+        },
+        {
+          "key": "ウサじょ学園::えみ",
+          "name": "えみ",
+          "area": "不明",
+          "shop": "ウサじょ学園",
+          "url": ""
+        },
+        {
+          "key": "ウサじょ学園::かぐや",
+          "name": "かぐや",
+          "area": "不明",
+          "shop": "ウサじょ学園",
+          "url": ""
+        },
+        {
+          "key": "ウサじょ学園::きなこ",
+          "name": "きなこ",
+          "area": "不明",
+          "shop": "ウサじょ学園",
+          "url": ""
+        },
+        {
+          "key": "ウサじょ学園::くらげ",
+          "name": "くらげ",
+          "area": "不明",
+          "shop": "ウサじょ学園",
+          "url": ""
+        },
+        {
           "key": "ウサじょ学園::こゆん",
           "name": "こゆん",
           "area": "不明",
@@ -4058,8 +4092,50 @@
           "url": ""
         },
         {
+          "key": "ウサじょ学園::さき",
+          "name": "さき",
+          "area": "不明",
+          "shop": "ウサじょ学園",
+          "url": ""
+        },
+        {
+          "key": "ウサじょ学園::さくな",
+          "name": "さくな",
+          "area": "不明",
+          "shop": "ウサじょ学園",
+          "url": ""
+        },
+        {
+          "key": "ウサじょ学園::さや",
+          "name": "さや",
+          "area": "不明",
+          "shop": "ウサじょ学園",
+          "url": ""
+        },
+        {
+          "key": "ウサじょ学園::さら",
+          "name": "さら",
+          "area": "不明",
+          "shop": "ウサじょ学園",
+          "url": ""
+        },
+        {
+          "key": "ウサじょ学園::せり",
+          "name": "せり",
+          "area": "不明",
+          "shop": "ウサじょ学園",
+          "url": ""
+        },
+        {
           "key": "ウサじょ学園::ねね",
           "name": "ねね",
+          "area": "不明",
+          "shop": "ウサじょ学園",
+          "url": ""
+        },
+        {
+          "key": "ウサじょ学園::のどか",
+          "name": "のどか",
           "area": "不明",
           "shop": "ウサじょ学園",
           "url": ""
@@ -4074,6 +4150,27 @@
         {
           "key": "ウサじょ学園::ひめ",
           "name": "ひめ",
+          "area": "不明",
+          "shop": "ウサじょ学園",
+          "url": ""
+        },
+        {
+          "key": "ウサじょ学園::ふうな",
+          "name": "ふうな",
+          "area": "不明",
+          "shop": "ウサじょ学園",
+          "url": ""
+        },
+        {
+          "key": "ウサじょ学園::べあ",
+          "name": "べあ",
+          "area": "不明",
+          "shop": "ウサじょ学園",
+          "url": ""
+        },
+        {
+          "key": "ウサじょ学園::ぽめ",
+          "name": "ぽめ",
           "area": "不明",
           "shop": "ウサじょ学園",
           "url": ""
@@ -4100,6 +4197,13 @@
           "url": ""
         },
         {
+          "key": "ウサじょ学園::みずき",
+          "name": "みずき",
+          "area": "不明",
+          "shop": "ウサじょ学園",
+          "url": ""
+        },
+        {
           "key": "ウサじょ学園::みな",
           "name": "みな",
           "area": "不明",
@@ -4107,8 +4211,22 @@
           "url": ""
         },
         {
+          "key": "ウサじょ学園::みなみ",
+          "name": "みなみ",
+          "area": "不明",
+          "shop": "ウサじょ学園",
+          "url": ""
+        },
+        {
           "key": "ウサじょ学園::みり",
           "name": "みり",
+          "area": "不明",
+          "shop": "ウサじょ学園",
+          "url": ""
+        },
+        {
+          "key": "ウサじょ学園::みれい",
+          "name": "みれい",
           "area": "不明",
           "shop": "ウサじょ学園",
           "url": ""
@@ -4151,6 +4269,27 @@
         {
           "key": "ウサじょ学園::りお",
           "name": "りお",
+          "area": "不明",
+          "shop": "ウサじょ学園",
+          "url": ""
+        },
+        {
+          "key": "ウサじょ学園::りん",
+          "name": "りん",
+          "area": "不明",
+          "shop": "ウサじょ学園",
+          "url": ""
+        },
+        {
+          "key": "ウサじょ学園::るい",
+          "name": "るい",
+          "area": "不明",
+          "shop": "ウサじょ学園",
+          "url": ""
+        },
+        {
+          "key": "ウサじょ学園::れあ",
+          "name": "れあ",
           "area": "不明",
           "shop": "ウサじょ学園",
           "url": ""
@@ -4530,7 +4669,6 @@
           "アロマモア::乙葉くるみ": true,
           "アロマモア::常盤るか": true,
           "アロマモア::南雲みさと": true,
-          "アロマモア::白咲あいり": true,
           "アロマモア::水無月ありさ": true,
           "アロマモア::桃愛りこ": true,
           "アロマモア::立花るい": true,
@@ -4542,6 +4680,7 @@
           "アロマモア::白花ゆか": true,
           "アロマモア::星乃もか": true,
           "アロマモア::小野しおん": true,
+          "アロマモア::白咲あいり": true,
           "アロマモア::月詠ほたる": true,
           "アロマモア::佐野ほのか": true,
           "アロマモア::茅野せいは": true,
@@ -4645,7 +4784,6 @@
           "NEW+PLUS::柳冬実": true,
           "NEW+PLUS::如月るな": true,
           "NEW+PLUS::三澄こはる": true,
-          "NEW+PLUS::吉沢えりか": true,
           "NEW+PLUS::篠宮とうか": true,
           "NEW+PLUS::星街しずく": true,
           "NEW+PLUS::雪宮すみれ": true,
@@ -4672,23 +4810,23 @@
           "ウサじょ学園::れの": true,
           "ウサじょ学園::みいの": true,
           "UNICON::水野かな": true,
-          "UNICON::東条ちあき": true,
-          "UNICON::椿のぞみ": true,
           "UNICON::水瀬さくら": true,
-          "UNICON::遥かなた": true,
           "UNICON::渚ふうか": true,
           "UNICON::多田ありす": true,
           "UNICON::水谷せな": true,
           "UNICON::愛乃もあ": true,
           "UNICON::北条あやみ": true,
+          "UNICON::遥かなた": true,
           "UNICON::神楽りぼん": true,
           "UNICON::星乃りの": true,
           "UNICON::蒼月れおな": true,
           "UNICON::白布すみれ": true,
           "UNICON::柊れの": true,
           "UNICON::天瀬りり": true,
+          "UNICON::東条ちあき": true,
           "UNICON::椎名ひより": true,
           "UNICON::桜井りん": true,
+          "UNICON::椿のぞみ": true,
           "UNICON::桜咲こはな": true,
           "UNICON::矢吹せりな": true
         },
@@ -4848,14 +4986,15 @@
           "ウサじょ学園::もも": true,
           "ウサじょ学園::こゆん": true,
           "ウサじょ学園::もゆ": true,
-          "ウサじょ学園::みり": true,
           "ウサじょ学園::れな": true,
+          "ウサじょ学園::みり": true,
           "UNICON::蒼月れおな": true,
           "UNICON::東条ちあき": true,
           "UNICON::水瀬さくら": true,
           "UNICON::早乙女しの": true,
           "UNICON::橘ことね": true,
           "UNICON::咲真じゅり": true,
+          "UNICON::椎名ひより": true,
           "UNICON::九条みこと": true,
           "UNICON::皐月れいか": true,
           "UNICON::春瀬みら": true,
@@ -4864,7 +5003,6 @@
           "UNICON::小川あい": true,
           "UNICON::多田ありす": true,
           "UNICON::佐伯みく": true,
-          "UNICON::椎名ひより": true,
           "UNICON::上原ひまり": true
         },
         "2026-12-21": {
@@ -5023,7 +5161,21 @@
           "NEW+PLUS::柳冬実": true,
           "NEW+PLUS::白瀬れな": true,
           "NEW+PLUS::工藤るか": true,
-          "NEW+PLUS::吉沢えりか": true
+          "NEW+PLUS::吉沢えりか": true,
+          "ウサじょ学園::かぐや": true,
+          "ウサじょ学園::みう": true,
+          "ウサじょ学園::もも": true,
+          "ウサじょ学園::るい": true,
+          "ウサじょ学園::あき": true,
+          "ウサじょ学園::のどか": true,
+          "ウサじょ学園::みれい": true,
+          "ウサじょ学園::ぽめ": true,
+          "ウサじょ学園::きなこ": true,
+          "ウサじょ学園::りお": true,
+          "ウサじょ学園::もゆ": true,
+          "ウサじょ学園::みり": true,
+          "ウサじょ学園::あかね": true,
+          "ウサじょ学園::りん": true
         },
         "2026-12-22": {
           "アロマモア::愛原めい": true,
@@ -5069,6 +5221,7 @@
           "アロマモア::玉響くれあ": true,
           "アロマモア::千歳もか": true,
           "アロマモア::夢かなの": true,
+          "アロマモア::有馬ゆあ": true,
           "アロマモア::小野しおん": true,
           "アロマモア::愛蘭みあ": true,
           "アロマモア::花宮いちか": true,
@@ -5179,6 +5332,20 @@
           "NEW+PLUS::渚すず": true,
           "NEW+PLUS::宇佐美しいな": true,
           "NEW+PLUS::吉沢えりか": true,
+          "ウサじょ学園::あのん": true,
+          "ウサじょ学園::ゆか": true,
+          "ウサじょ学園::ゆらら": true,
+          "ウサじょ学園::きなこ": true,
+          "ウサじょ学園::るい": true,
+          "ウサじょ学園::さら": true,
+          "ウサじょ学園::みり": true,
+          "ウサじょ学園::みな": true,
+          "ウサじょ学園::こゆん": true,
+          "ウサじょ学園::ぽめ": true,
+          "ウサじょ学園::りお": true,
+          "ウサじょ学園::あむ": true,
+          "ウサじょ学園::べあ": true,
+          "ウサじょ学園::さくな": true,
           "UNICON::工藤なお": true,
           "UNICON::朝比奈すい": true,
           "UNICON::夢咲みあ": true,
@@ -5354,6 +5521,20 @@
           "NEW+PLUS::七瀬ふうか": true,
           "NEW+PLUS::伊織らえ": true,
           "NEW+PLUS::宇佐美しいな": true,
+          "ウサじょ学園::ゆらら": true,
+          "ウサじょ学園::うい": true,
+          "ウサじょ学園::あき": true,
+          "ウサじょ学園::さや": true,
+          "ウサじょ学園::れな": true,
+          "ウサじょ学園::くらげ": true,
+          "ウサじょ学園::みおか": true,
+          "ウサじょ学園::こゆん": true,
+          "ウサじょ学園::ゆか": true,
+          "ウサじょ学園::れいみ": true,
+          "ウサじょ学園::あむ": true,
+          "ウサじょ学園::べあ": true,
+          "ウサじょ学園::むぎ": true,
+          "ウサじょ学園::ひなの": true,
           "UNICON::星乃りの": true,
           "UNICON::早乙女しの": true,
           "UNICON::工藤なお": true,
@@ -5499,6 +5680,18 @@
           "NEW+PLUS::鈴木ももな": true,
           "NEW+PLUS::木かなの": true,
           "NEW+PLUS::桜井せな": true,
+          "ウサじょ学園::さき": true,
+          "ウサじょ学園::ぽめ": true,
+          "ウサじょ学園::もも": true,
+          "ウサじょ学園::るい": true,
+          "ウサじょ学園::みなみ": true,
+          "ウサじょ学園::のどか": true,
+          "ウサじょ学園::れあ": true,
+          "ウサじょ学園::みれい": true,
+          "ウサじょ学園::ふうな": true,
+          "ウサじょ学園::かぐや": true,
+          "ウサじょ学園::みおか": true,
+          "ウサじょ学園::えみ": true,
           "UNICON::清乃えの": true,
           "UNICON::天瀬りり": true,
           "UNICON::朝比奈すい": true,
@@ -5624,6 +5817,17 @@
           "NEW+PLUS::夏目うた": true,
           "NEW+PLUS::渚すず": true,
           "NEW+PLUS::伊舞まい": true,
+          "ウサじょ学園::かぐや": true,
+          "ウサじょ学園::ゆか": true,
+          "ウサじょ学園::みなみ": true,
+          "ウサじょ学園::さら": true,
+          "ウサじょ学園::せり": true,
+          "ウサじょ学園::れあ": true,
+          "ウサじょ学園::のどか": true,
+          "ウサじょ学園::もも": true,
+          "ウサじょ学園::みおか": true,
+          "ウサじょ学園::ねね": true,
+          "ウサじょ学園::みずき": true,
           "UNICON::穂波みなこ": true,
           "UNICON::遥かなた": true,
           "UNICON::朝比奈すい": true,
@@ -5641,6 +5845,223 @@
     },
     "多摩": {
       "therapists": [
+        {
+          "key": "Disini::中山",
+          "name": "中山",
+          "area": "",
+          "shop": "Disini",
+          "url": "https://disini.jp/profile_46.html"
+        },
+        {
+          "key": "Disini::久水",
+          "name": "久水",
+          "area": "",
+          "shop": "Disini",
+          "url": "https://disini.jp/profile_43.html"
+        },
+        {
+          "key": "Disini::佐々岡",
+          "name": "佐々岡",
+          "area": "",
+          "shop": "Disini",
+          "url": "https://disini.jp/profile_18.html"
+        },
+        {
+          "key": "Disini::倉木",
+          "name": "倉木",
+          "area": "",
+          "shop": "Disini",
+          "url": "https://disini.jp/profile_79.html"
+        },
+        {
+          "key": "Disini::坂本",
+          "name": "坂本",
+          "area": "",
+          "shop": "Disini",
+          "url": "https://disini.jp/profile_16.html"
+        },
+        {
+          "key": "Disini::夏川",
+          "name": "夏川",
+          "area": "",
+          "shop": "Disini",
+          "url": "https://disini.jp/profile_81.html"
+        },
+        {
+          "key": "Disini::大原",
+          "name": "大原",
+          "area": "",
+          "shop": "Disini",
+          "url": "https://disini.jp/profile_37.html"
+        },
+        {
+          "key": "Disini::大沢",
+          "name": "大沢",
+          "area": "",
+          "shop": "Disini",
+          "url": "https://disini.jp/profile_53.html"
+        },
+        {
+          "key": "Disini::天海",
+          "name": "天海",
+          "area": "",
+          "shop": "Disini",
+          "url": "https://disini.jp/profile_47.html"
+        },
+        {
+          "key": "Disini::安西",
+          "name": "安西",
+          "area": "",
+          "shop": "Disini",
+          "url": "https://disini.jp/profile_34.html"
+        },
+        {
+          "key": "Disini::小野寺",
+          "name": "小野寺",
+          "area": "",
+          "shop": "Disini",
+          "url": "https://disini.jp/profile_12.html"
+        },
+        {
+          "key": "Disini::山瀬",
+          "name": "山瀬",
+          "area": "",
+          "shop": "Disini",
+          "url": "https://disini.jp/profile_90.html"
+        },
+        {
+          "key": "Disini::後藤",
+          "name": "後藤",
+          "area": "",
+          "shop": "Disini",
+          "url": "https://disini.jp/profile_67.html"
+        },
+        {
+          "key": "Disini::愛瀬",
+          "name": "愛瀬",
+          "area": "",
+          "shop": "Disini",
+          "url": "https://disini.jp/profile_40.html"
+        },
+        {
+          "key": "Disini::手島",
+          "name": "手島",
+          "area": "",
+          "shop": "Disini",
+          "url": "https://disini.jp/profile_71.html"
+        },
+        {
+          "key": "Disini::東出",
+          "name": "東出",
+          "area": "",
+          "shop": "Disini",
+          "url": "https://disini.jp/profile_66.html"
+        },
+        {
+          "key": "Disini::森下",
+          "name": "森下",
+          "area": "",
+          "shop": "Disini",
+          "url": "https://disini.jp/profile_11.html"
+        },
+        {
+          "key": "Disini::水戸",
+          "name": "水戸",
+          "area": "",
+          "shop": "Disini",
+          "url": "https://disini.jp/profile_61.html"
+        },
+        {
+          "key": "Disini::永野",
+          "name": "永野",
+          "area": "",
+          "shop": "Disini",
+          "url": "https://disini.jp/profile_77.html"
+        },
+        {
+          "key": "Disini::池上",
+          "name": "池上",
+          "area": "",
+          "shop": "Disini",
+          "url": "https://disini.jp/profile_39.html"
+        },
+        {
+          "key": "Disini::河野",
+          "name": "河野",
+          "area": "",
+          "shop": "Disini",
+          "url": "https://disini.jp/profile_72.html"
+        },
+        {
+          "key": "Disini::浅倉",
+          "name": "浅倉",
+          "area": "",
+          "shop": "Disini",
+          "url": "https://disini.jp/profile_7.html"
+        },
+        {
+          "key": "Disini::熊森",
+          "name": "熊森",
+          "area": "",
+          "shop": "Disini",
+          "url": "https://disini.jp/profile_23.html"
+        },
+        {
+          "key": "Disini::石山",
+          "name": "石山",
+          "area": "",
+          "shop": "Disini",
+          "url": "https://disini.jp/profile_44.html"
+        },
+        {
+          "key": "Disini::神崎",
+          "name": "神崎",
+          "area": "",
+          "shop": "Disini",
+          "url": "https://disini.jp/profile_89.html"
+        },
+        {
+          "key": "Disini::美月",
+          "name": "美月",
+          "area": "",
+          "shop": "Disini",
+          "url": "https://disini.jp/profile_45.html"
+        },
+        {
+          "key": "Disini::藤間",
+          "name": "藤間",
+          "area": "",
+          "shop": "Disini",
+          "url": "https://disini.jp/profile_35.html"
+        },
+        {
+          "key": "Disini::野村",
+          "name": "野村",
+          "area": "",
+          "shop": "Disini",
+          "url": "https://disini.jp/profile_32.html"
+        },
+        {
+          "key": "Disini::青山",
+          "name": "青山",
+          "area": "",
+          "shop": "Disini",
+          "url": "https://disini.jp/profile_38.html"
+        },
+        {
+          "key": "Disini::香坂",
+          "name": "香坂",
+          "area": "",
+          "shop": "Disini",
+          "url": "https://disini.jp/profile_41.html"
+        },
+        {
+          "key": "Disini::黒澤",
+          "name": "黒澤",
+          "area": "",
+          "shop": "Disini",
+          "url": "https://disini.jp/profile_42.html"
+        },
         {
           "key": "Motenashi::与田みこと",
           "name": "与田みこと",
@@ -6048,13 +6469,6 @@
           "url": "https://motenashi.esthe-hp.com/item_10043922.html"
         },
         {
-          "key": "Motenashi::藤岡つむ",
-          "name": "藤岡つむ",
-          "area": "",
-          "shop": "Motenashi",
-          "url": "https://motenashi.esthe-hp.com/item_10041667.html"
-        },
-        {
           "key": "Motenashi::遠野あやめ",
           "name": "遠野あやめ",
           "area": "",
@@ -6416,17 +6830,22 @@
       ],
       "schedule": {
         "2026-12-19": {
-          "Motenashi::麻生ちか": true,
-          "Motenashi::木島みか": true,
-          "Motenashi::花梨ここね": true,
-          "Motenashi::井川らむ": true,
+          "Disini::坂本": true,
+          "Disini::東出": true,
+          "Disini::小野寺": true,
+          "Disini::大原": true,
+          "Disini::天海": true,
+          "Disini::熊森": true,
+          "Disini::大沢": true,
+          "Disini::佐々岡": true,
+          "Disini::安西": true,
           "Motenashi::永井めぐみ": true,
+          "Motenashi::木島みか": true,
           "Motenashi::桜庭ゆずは": true,
           "Motenashi::白鳥せな": true,
           "Motenashi::水無月うみ": true,
           "Motenashi::沙月ゆいか": true,
           "Motenashi::天使えり": true,
-          "Motenashi::藤岡つむ": true,
           "Motenashi::与田みこと": true,
           "Motenashi::天野すい": true,
           "Motenashi::森かなめ": true,
@@ -6435,6 +6854,8 @@
           "Motenashi::木葉るい": true,
           "Motenashi::水野すず": true,
           "Motenashi::神谷なえ": true,
+          "Motenashi::花梨ここね": true,
+          "Motenashi::麻生ちか": true,
           "Motenashi::猫田ありす": true,
           "Motenashi::津雲らら": true,
           "Motenashi::愛川みやの": true,
@@ -6443,20 +6864,20 @@
           "Motenashi::桜井りん": true,
           "Motenashi::美咲ゆうか": true,
           "Motenashi::惣流しど": true,
-          "トキョプラ::星乃りあん♦︎": true,
-          "トキョプラ::美波みな": true,
-          "トキョプラ::小日向ちい♦︎": true,
-          "トキョプラ::三柴わかな♦︎": true,
+          "トキョプラ::寺西みあり": true,
           "トキョプラ::氷室いろは♦︎": true,
           "トキョプラ::佐々木りんか♦︎": true,
-          "トキョプラ::寺西みあり": true,
+          "トキョプラ::三柴わかな♦︎": true,
+          "トキョプラ::美波みな": true,
           "トキョプラ::滝沢あみ": true,
           "トキョプラ::白瀬まりあ♦︎": true,
           "トキョプラ::長濱ももか♦︎": true,
           "トキョプラ::真白あず": true,
+          "トキョプラ::星乃りあん♦︎": true,
           "トキョプラ::星川ありさ♦︎": true,
           "トキョプラ::松村ゆり♦︎": true,
           "トキョプラ::七沢かりん♦︎": true,
+          "トキョプラ::小日向ちい♦︎": true,
           "トキョプラ::渚みおり♦︎": true,
           "トキョプラ::河北ゆきな": true,
           "トキョプラ::水入まき♦︎": true,
@@ -6465,6 +6886,16 @@
           "トキョプラ::京本あや♦︎": true
         },
         "2026-12-20": {
+          "Disini::大原": true,
+          "Disini::黒澤": true,
+          "Disini::石山": true,
+          "Disini::香坂": true,
+          "Disini::倉木": true,
+          "Disini::天海": true,
+          "Disini::愛瀬": true,
+          "Disini::野村": true,
+          "Disini::池上": true,
+          "Disini::手島": true,
           "Motenashi::能年まよ": true,
           "Motenashi::雛菊あげは": true,
           "Motenashi::津雲らら": true,
@@ -6498,7 +6929,6 @@
           "トキョプラ::三柴わかな♦︎": true,
           "トキョプラ::野々宮つかさ♦︎": true,
           "トキョプラ::愛川りお": true,
-          "トキョプラ::真白あず": true,
           "トキョプラ::桜井ひより♦︎": true,
           "トキョプラ::水瀬せな♦︎": true,
           "トキョプラ::白瀬まりあ♦︎": true,
@@ -6508,18 +6938,29 @@
           "トキョプラ::高嶺れな": true,
           "トキョプラ::一色ゆう♦︎": true,
           "トキョプラ::美波みな": true,
-          "トキョプラ::森あかり♦︎": true
+          "トキョプラ::森あかり♦︎": true,
+          "トキョプラ::真白あず": true
         },
         "2026-12-21": {
+          "Disini::神崎": true,
+          "Disini::野村": true,
+          "Disini::夏川": true,
+          "Disini::美月": true,
+          "Disini::青山": true,
+          "Disini::天海": true,
+          "Disini::大沢": true,
+          "Disini::藤間": true,
+          "Disini::東出": true,
+          "Disini::山瀬": true,
           "Motenashi::井川らむ": true,
           "Motenashi::瀬川れあ": true,
+          "Motenashi::惣流しど": true,
           "Motenashi::稲波さな": true,
           "Motenashi::成宮さとみ": true,
           "Motenashi::音無ななは": true,
           "Motenashi::松永しほ": true,
           "Motenashi::与田みこと": true,
           "Motenashi::榊いちる": true,
-          "Motenashi::惣流しど": true,
           "Motenashi::鏡花あやめ": true,
           "Motenashi::森川みさき": true,
           "Motenashi::木葉るい": true,
@@ -6544,8 +6985,8 @@
           "トキョプラ::水瀬せな♦︎": true,
           "トキョプラ::有坂みく♦︎": true,
           "トキョプラ::渚みおり♦︎": true,
-          "トキョプラ::佐野まや♦︎": true,
           "トキョプラ::京本あや♦︎": true,
+          "トキョプラ::佐野まや♦︎": true,
           "トキョプラ::河北ゆきな": true,
           "トキョプラ::野尻さき": true,
           "トキョプラ::小鳥遊もね": true,
@@ -6557,6 +6998,16 @@
           "トキョプラ::長濱ももか♦︎": true
         },
         "2026-12-22": {
+          "Disini::神崎": true,
+          "Disini::久水": true,
+          "Disini::中山": true,
+          "Disini::大原": true,
+          "Disini::青山": true,
+          "Disini::大沢": true,
+          "Disini::愛瀬": true,
+          "Disini::天海": true,
+          "Disini::東出": true,
+          "Disini::後藤": true,
           "Motenashi::夜空つき": true,
           "Motenashi::成宮さとみ": true,
           "Motenashi::音無ななは": true,
@@ -6600,6 +7051,15 @@
           "トキョプラ::美波みな": true
         },
         "2026-12-23": {
+          "Disini::久水": true,
+          "Disini::大原": true,
+          "Disini::美月": true,
+          "Disini::香坂": true,
+          "Disini::天海": true,
+          "Disini::藤間": true,
+          "Disini::石山": true,
+          "Disini::池上": true,
+          "Disini::熊森": true,
           "Motenashi::生田まな": true,
           "Motenashi::門田むぎ": true,
           "Motenashi::葉山さえ": true,
@@ -6647,6 +7107,16 @@
           "トキョプラ::高嶺れな": true
         },
         "2026-12-24": {
+          "Disini::永野": true,
+          "Disini::水戸": true,
+          "Disini::石山": true,
+          "Disini::浅倉": true,
+          "Disini::中山": true,
+          "Disini::熊森": true,
+          "Disini::藤間": true,
+          "Disini::森下": true,
+          "Disini::野村": true,
+          "Disini::河野": true,
           "Motenashi::夜空つき": true,
           "Motenashi::稲波さな": true,
           "Motenashi::桜花はるか": true,
@@ -7114,6 +7584,13 @@
           "url": ""
         },
         {
+          "key": "Queendom::与田おと",
+          "name": "与田おと",
+          "area": "大宮",
+          "shop": "Queendom",
+          "url": ""
+        },
+        {
           "key": "Queendom::九条つばき",
           "name": "九条つばき",
           "area": "大宮",
@@ -7282,6 +7759,13 @@
           "url": ""
         },
         {
+          "key": "Queendom::山路さーや",
+          "name": "山路さーや",
+          "area": "大宮",
+          "shop": "Queendom",
+          "url": ""
+        },
+        {
           "key": "Queendom::岩田みつき",
           "name": "岩田みつき",
           "area": "大宮",
@@ -7296,8 +7780,29 @@
           "url": ""
         },
         {
+          "key": "Queendom::帝えな",
+          "name": "帝えな",
+          "area": "大宮",
+          "shop": "Queendom",
+          "url": ""
+        },
+        {
           "key": "Queendom::成瀬えま",
           "name": "成瀬えま",
+          "area": "大宮",
+          "shop": "Queendom",
+          "url": ""
+        },
+        {
+          "key": "Queendom::月城るか",
+          "name": "月城るか",
+          "area": "大宮",
+          "shop": "Queendom",
+          "url": ""
+        },
+        {
+          "key": "Queendom::月野かなめ",
+          "name": "月野かなめ",
           "area": "大宮",
           "shop": "Queendom",
           "url": ""
@@ -7373,6 +7878,13 @@
           "url": ""
         },
         {
+          "key": "Queendom::深瀬るる",
+          "name": "深瀬るる",
+          "area": "大宮",
+          "shop": "Queendom",
+          "url": ""
+        },
+        {
           "key": "Queendom::瀬戸ののか",
           "name": "瀬戸ののか",
           "area": "大宮",
@@ -7424,6 +7936,13 @@
         {
           "key": "Queendom::紫月りゅうり",
           "name": "紫月りゅうり",
+          "area": "大宮",
+          "shop": "Queendom",
+          "url": ""
+        },
+        {
+          "key": "Queendom::花芽ももみ",
+          "name": "花芽ももみ",
           "area": "大宮",
           "shop": "Queendom",
           "url": ""
@@ -7516,7 +8035,6 @@
           "Queendom::紫月りゅうり": true,
           "Queendom::東雲けい": true,
           "Queendom::七瀬まむ": true,
-          "Queendom::金木さゆり": true,
           "Queendom::柊れあ": true,
           "Queendom::仲田ひな": true,
           "Queendom::大林あいみ": true,
@@ -7536,13 +8054,14 @@
           "Queendom::瀬戸ののか": true,
           "Queendom::白石なぎさ": true,
           "Queendom::岩田みつき": true,
-          "Queendom::天宮れん": true,
-          "Queendom::天音るい": true,
           "Queendom::大場りさ": true,
           "Queendom::夢咲るあ": true,
           "Queendom::宝城れん": true,
+          "Queendom::金木さゆり": true,
           "Queendom::有村かりん": true,
-          "Queendom::長濱ゆいな": true
+          "Queendom::長濱ゆいな": true,
+          "Queendom::天宮れん": true,
+          "Queendom::天音るい": true
         },
         "2026-12-20": {
           "Offsuit::篠崎　りあ": true,
@@ -7609,18 +8128,31 @@
           "Offsuit::天使　ひめな": true,
           "Offsuit::桃瀬　えれな": true,
           "Offsuit::瀬名 いおり": true,
+          "Queendom::天城まりあ": true,
           "Queendom::木村あみ": true,
           "Queendom::仲田ひな": true,
+          "Queendom::鈴屋すず": true,
           "Queendom::天音るい": true,
+          "Queendom::紫月りゅうり": true,
+          "Queendom::月城るか": true,
+          "Queendom::花芽ももみ": true,
           "Queendom::城之内まふゆ": true,
+          "Queendom::夢咲るあ": true,
           "Queendom::姫咲れな": true,
+          "Queendom::卯月ゆうな": true,
           "Queendom::白石なぎさ": true,
           "Queendom::佐々木ほのか": true,
+          "Queendom::大塚のあ": true,
           "Queendom::七瀬まむ": true,
           "Queendom::芹沢じゅり": true,
+          "Queendom::深瀬るる": true,
           "Queendom::流川なぎさ": true,
+          "Queendom::月野かなめ": true,
           "Queendom::一条ななせ": true,
+          "Queendom::宮城ゆき": true,
+          "Queendom::森山にちか": true,
           "Queendom::石沢ゆうな": true,
+          "Queendom::小栗ゆりな": true,
           "Queendom::瀬戸ののか": true
         },
         "2026-12-22": {
@@ -7651,26 +8183,33 @@
           "Offsuit::吉岡　みれい": true,
           "Offsuit::夏川りんね": true,
           "Offsuit::桃園　かれん": true,
+          "Queendom::天城まりあ": true,
           "Queendom::宝城れん": true,
           "Queendom::木村あみ": true,
           "Queendom::九条つばき": true,
           "Queendom::天音るい": true,
           "Queendom::佐々木ほのか": true,
+          "Queendom::花芽ももみ": true,
           "Queendom::石井ひかる": true,
+          "Queendom::宮城ゆき": true,
           "Queendom::金木さゆり": true,
+          "Queendom::夢咲るあ": true,
           "Queendom::水無月あき": true,
           "Queendom::福山なのは": true,
+          "Queendom::神楽ゆあ": true,
           "Queendom::大林あいみ": true,
           "Queendom::北澤ひびき": true,
           "Queendom::南なお": true,
           "Queendom::七瀬まむ": true,
           "Queendom::泉ゆう": true,
           "Queendom::勅使川原みこ": true,
+          "Queendom::深瀬るる": true,
           "Queendom::篠塚ゆの": true,
           "Queendom::一条ななせ": true,
-          "Queendom::石沢ゆうな": true,
           "Queendom::流川なぎさ": true,
+          "Queendom::石沢ゆうな": true,
           "Queendom::黒崎いちご": true,
+          "Queendom::山路さーや": true,
           "Queendom::白石なぎさ": true,
           "Queendom::菅井なな": true,
           "Queendom::国宝ひめ": true
@@ -7705,20 +8244,30 @@
           "Queendom::宝城れん": true,
           "Queendom::天宮れん": true,
           "Queendom::天音るい": true,
+          "Queendom::帝えな": true,
           "Queendom::七瀬まむ": true,
+          "Queendom::紫月りゅうり": true,
           "Queendom::東雲けい": true,
           "Queendom::九条つばき": true,
           "Queendom::大林あいみ": true,
           "Queendom::成瀬えま": true,
           "Queendom::水無月あき": true,
+          "Queendom::夢咲るあ": true,
           "Queendom::福山なのは": true,
           "Queendom::川崎りさ": true,
+          "Queendom::神楽ゆあ": true,
           "Queendom::山下れい": true,
           "Queendom::瀬戸ののか": true,
           "Queendom::守屋みずき": true,
           "Queendom::芹沢じゅり": true,
           "Queendom::篠塚ゆの": true,
           "Queendom::流川なぎさ": true,
+          "Queendom::増田ねね": true,
+          "Queendom::深瀬るる": true,
+          "Queendom::大塚のあ": true,
+          "Queendom::宮城ゆき": true,
+          "Queendom::月城るか": true,
+          "Queendom::鈴屋すず": true,
           "Queendom::白石なぎさ": true
         },
         "2026-12-24": {
@@ -7740,21 +8289,28 @@
           "Offsuit::前田　せな": true,
           "Offsuit::黒木　ゆみ": true,
           "Queendom::三崎なこ": true,
+          "Queendom::鈴屋すず": true,
           "Queendom::東雲けい": true,
-          "Queendom::七瀬まむ": true,
+          "Queendom::紫月りゅうり": true,
+          "Queendom::与田おと": true,
           "Queendom::城之内まふゆ": true,
+          "Queendom::七瀬まむ": true,
           "Queendom::姫咲れな": true,
           "Queendom::金木さゆり": true,
+          "Queendom::夢咲るあ": true,
           "Queendom::池田かりな": true,
           "Queendom::楠ひなの": true,
           "Queendom::川崎りさ": true,
+          "Queendom::神楽ゆあ": true,
           "Queendom::北澤ひびき": true,
           "Queendom::西園寺きらら": true,
           "Queendom::芹沢じゅり": true,
           "Queendom::泉ゆう": true,
           "Queendom::流川なぎさ": true,
+          "Queendom::月城るか": true,
           "Queendom::黒崎いちご": true,
           "Queendom::瀬戸ののか": true,
+          "Queendom::兎ぽん": true,
           "Queendom::白石なぎさ": true
         },
         "2026-12-25": {
@@ -7783,15 +8339,19 @@
           "Queendom::三崎なこ": true,
           "Queendom::城之内まふゆ": true,
           "Queendom::天宮れん": true,
+          "Queendom::花芽ももみ": true,
           "Queendom::七瀬まむ": true,
           "Queendom::芹沢じゅり": true,
-          "Queendom::池田かりな": true,
           "Queendom::楠ひなの": true,
+          "Queendom::池田かりな": true,
           "Queendom::大林あいみ": true,
+          "Queendom::夢咲るあ": true,
           "Queendom::九条つばき": true,
           "Queendom::川崎りさ": true,
+          "Queendom::神楽ゆあ": true,
           "Queendom::泉ゆう": true,
-          "Queendom::篠塚ゆの": true
+          "Queendom::篠塚ゆの": true,
+          "Queendom::兎ぽん": true
         }
       }
     },
@@ -7896,6 +8456,13 @@
           "url": "https://sasayaku-esthe.com/therapists/7/"
         },
         {
+          "key": "ささやき::四季いちか",
+          "name": "四季いちか",
+          "area": "北千住",
+          "shop": "ささやき",
+          "url": "https://sasayaku-esthe.com/therapists/6/"
+        },
+        {
           "key": "ささやき::四葉おんぷ",
           "name": "四葉おんぷ",
           "area": "北千住",
@@ -7957,6 +8524,13 @@
           "area": "北千住",
           "shop": "ささやき",
           "url": "https://sasayaku-esthe.com/therapists/30/"
+        },
+        {
+          "key": "ささやき::岡咲まき",
+          "name": "岡咲まき",
+          "area": "北千住",
+          "shop": "ささやき",
+          "url": "https://sasayaku-esthe.com/therapists/74/"
         },
         {
           "key": "ささやき::広瀬とうか",
@@ -8080,7 +8654,7 @@
         {
           "key": "ささやき::東雲なの",
           "name": "東雲なの",
-          "area": "北千住",
+          "area": "柏",
           "shop": "ささやき",
           "url": "https://sasayaku-esthe.com/therapists/199/"
         },
@@ -8374,23 +8948,26 @@
           "ささやき::花宮める": true,
           "ささやき::麻生みどり": true,
           "ささやき::津田みすず": true,
-          "ささやき::白石あゆ": true,
           "ささやき::白金れいな": true,
           "ささやき::志乃りさ": true,
           "ささやき::乙ノ井より": true,
           "ささやき::宮野しほ": true,
           "ささやき::水無月ゆめ": true,
-          "ささやき::美谷さや": true,
+          "ささやき::白石あゆ": true,
           "ささやき::湊川やちる": true,
+          "ささやき::四季いちか": true,
           "ささやき::田中あいこ": true,
           "ささやき::琴音めい": true,
           "ささやき::霞ゆうき": true,
+          "ささやき::岡咲まき": true,
           "ささやき::月城みかぜ": true,
           "ささやき::望月りな": true,
           "ささやき::羽衣すず": true,
           "ささやき::高島ちな": true,
           "ささやき::秋山れんか": true,
-          "ささやき::月青ひすい": true
+          "ささやき::月青ひすい": true,
+          "ささやき::東雲なの": true,
+          "ささやき::夏目りく": true
         },
         "2026-12-20": {
           "ささやき::神楽そら": true,

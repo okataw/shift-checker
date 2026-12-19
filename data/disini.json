@@ -1,0 +1,244 @@
+{
+  "shop": "Disini",
+  "region": "多摩",
+  "updated_at": "2026-12-19T19:35:44+09:00",
+  "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-25"
+  ],
+  "therapists": [
+    {
+      "name": "中山",
+      "area": "",
+      "url": "https://disini.jp/profile_46.html"
+    },
+    {
+      "name": "久水",
+      "area": "",
+      "url": "https://disini.jp/profile_43.html"
+    },
+    {
+      "name": "佐々岡",
+      "area": "",
+      "url": "https://disini.jp/profile_18.html"
+    },
+    {
+      "name": "倉木",
+      "area": "",
+      "url": "https://disini.jp/profile_79.html"
+    },
+    {
+      "name": "坂本",
+      "area": "",
+      "url": "https://disini.jp/profile_16.html"
+    },
+    {
+      "name": "夏川",
+      "area": "",
+      "url": "https://disini.jp/profile_81.html"
+    },
+    {
+      "name": "大原",
+      "area": "",
+      "url": "https://disini.jp/profile_37.html"
+    },
+    {
+      "name": "大沢",
+      "area": "",
+      "url": "https://disini.jp/profile_53.html"
+    },
+    {
+      "name": "天海",
+      "area": "",
+      "url": "https://disini.jp/profile_47.html"
+    },
+    {
+      "name": "安西",
+      "area": "",
+      "url": "https://disini.jp/profile_34.html"
+    },
+    {
+      "name": "小野寺",
+      "area": "",
+      "url": "https://disini.jp/profile_12.html"
+    },
+    {
+      "name": "山瀬",
+      "area": "",
+      "url": "https://disini.jp/profile_90.html"
+    },
+    {
+      "name": "後藤",
+      "area": "",
+      "url": "https://disini.jp/profile_67.html"
+    },
+    {
+      "name": "愛瀬",
+      "area": "",
+      "url": "https://disini.jp/profile_40.html"
+    },
+    {
+      "name": "手島",
+      "area": "",
+      "url": "https://disini.jp/profile_71.html"
+    },
+    {
+      "name": "東出",
+      "area": "",
+      "url": "https://disini.jp/profile_66.html"
+    },
+    {
+      "name": "森下",
+      "area": "",
+      "url": "https://disini.jp/profile_11.html"
+    },
+    {
+      "name": "水戸",
+      "area": "",
+      "url": "https://disini.jp/profile_61.html"
+    },
+    {
+      "name": "永野",
+      "area": "",
+      "url": "https://disini.jp/profile_77.html"
+    },
+    {
+      "name": "池上",
+      "area": "",
+      "url": "https://disini.jp/profile_39.html"
+    },
+    {
+      "name": "河野",
+      "area": "",
+      "url": "https://disini.jp/profile_72.html"
+    },
+    {
+      "name": "浅倉",
+      "area": "",
+      "url": "https://disini.jp/profile_7.html"
+    },
+    {
+      "name": "熊森",
+      "area": "",
+      "url": "https://disini.jp/profile_23.html"
+    },
+    {
+      "name": "石山",
+      "area": "",
+      "url": "https://disini.jp/profile_44.html"
+    },
+    {
+      "name": "神崎",
+      "area": "",
+      "url": "https://disini.jp/profile_89.html"
+    },
+    {
+      "name": "美月",
+      "area": "",
+      "url": "https://disini.jp/profile_45.html"
+    },
+    {
+      "name": "藤間",
+      "area": "",
+      "url": "https://disini.jp/profile_35.html"
+    },
+    {
+      "name": "野村",
+      "area": "",
+      "url": "https://disini.jp/profile_32.html"
+    },
+    {
+      "name": "青山",
+      "area": "",
+      "url": "https://disini.jp/profile_38.html"
+    },
+    {
+      "name": "香坂",
+      "area": "",
+      "url": "https://disini.jp/profile_41.html"
+    },
+    {
+      "name": "黒澤",
+      "area": "",
+      "url": "https://disini.jp/profile_42.html"
+    }
+  ],
+  "schedule": {
+    "2026-12-19": [
+      "坂本",
+      "東出",
+      "小野寺",
+      "大原",
+      "天海",
+      "熊森",
+      "大沢",
+      "佐々岡",
+      "安西"
+    ],
+    "2026-12-20": [
+      "大原",
+      "黒澤",
+      "石山",
+      "香坂",
+      "倉木",
+      "天海",
+      "愛瀬",
+      "野村",
+      "池上",
+      "手島"
+    ],
+    "2026-12-21": [
+      "神崎",
+      "野村",
+      "夏川",
+      "美月",
+      "青山",
+      "天海",
+      "大沢",
+      "藤間",
+      "東出",
+      "山瀬"
+    ],
+    "2026-12-22": [
+      "神崎",
+      "久水",
+      "中山",
+      "大原",
+      "青山",
+      "大沢",
+      "愛瀬",
+      "天海",
+      "東出",
+      "後藤"
+    ],
+    "2026-12-23": [
+      "久水",
+      "大原",
+      "美月",
+      "香坂",
+      "天海",
+      "藤間",
+      "石山",
+      "池上",
+      "熊森"
+    ],
+    "2026-12-24": [
+      "永野",
+      "水戸",
+      "石山",
+      "浅倉",
+      "中山",
+      "熊森",
+      "藤間",
+      "森下",
+      "野村",
+      "河野"
+    ],
+    "2026-12-25": []
+  }
+}
