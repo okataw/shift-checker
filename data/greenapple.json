@@ -1,35 +1,35 @@
 {
   "shop": "グリーンアップル",
   "region": "神奈川",
-  "updated_at": "2026-12-19T19:36:32+09:00",
+  "updated_at": "2026-12-20T08:58:54+09:00",
   "dates": [
-    "2026-12-19",
     "2026-12-20",
     "2026-12-21",
     "2026-12-22",
     "2026-12-23",
     "2026-12-24",
-    "2026-12-25"
+    "2026-12-25",
+    "2026-12-26"
   ],
   "therapists": [
     {
       "name": "あいら",
-      "area": "稲田堤",
+      "area": "登戸",
       "url": "https://greenapple-esthe.com/therapist/81370"
     },
     {
       "name": "あかり",
-      "area": "向ケ丘遊園",
+      "area": "登戸",
       "url": "https://greenapple-esthe.com/therapist/59960"
     },
     {
-      "name": "あさか",
-      "area": "向ケ丘遊園",
-      "url": "https://greenapple-esthe.com/therapist/71453"
+      "name": "あすか",
+      "area": "登戸",
+      "url": "https://greenapple-esthe.com/therapist/76169"
     },
     {
       "name": "あめ",
-      "area": "新百合ヶ丘",
+      "area": "稲田堤",
       "url": "https://greenapple-esthe.com/therapist/74814"
     },
     {
@@ -43,9 +43,9 @@
       "url": "https://greenapple-esthe.com/therapist/60960"
     },
     {
-      "name": "かおり",
+      "name": "おとは",
       "area": "登戸",
-      "url": "https://greenapple-esthe.com/therapist/58726"
+      "url": "https://greenapple-esthe.com/therapist/46713"
     },
     {
       "name": "かぐら",
@@ -58,6 +58,16 @@
       "url": "https://greenapple-esthe.com/therapist/37340"
     },
     {
+      "name": "きい",
+      "area": "登戸",
+      "url": "https://greenapple-esthe.com/therapist/71572"
+    },
+    {
+      "name": "きくな",
+      "area": "登戸",
+      "url": "https://greenapple-esthe.com/therapist/81372"
+    },
+    {
       "name": "きこ",
       "area": "登戸",
       "url": "https://greenapple-esthe.com/therapist/81375"
@@ -68,9 +78,24 @@
       "url": "https://greenapple-esthe.com/therapist/80526"
     },
     {
+      "name": "ここな",
+      "area": "稲田堤",
+      "url": "https://greenapple-esthe.com/therapist/75835"
+    },
+    {
       "name": "ことり",
-      "area": "登戸",
+      "area": "稲田堤",
       "url": "https://greenapple-esthe.com/therapist/84831"
+    },
+    {
+      "name": "こなつ",
+      "area": "登戸",
+      "url": "https://greenapple-esthe.com/therapist/67309"
+    },
+    {
+      "name": "さくらこ",
+      "area": "登戸",
+      "url": "https://greenapple-esthe.com/therapist/38581"
     },
     {
       "name": "さら",
@@ -83,8 +108,23 @@
       "url": "https://greenapple-esthe.com/therapist/34546"
     },
     {
-      "name": "すみれ",
+      "name": "しゅうか",
+      "area": "登戸",
+      "url": "https://greenapple-esthe.com/therapist/60957"
+    },
+    {
+      "name": "すい",
       "area": "稲田堤",
+      "url": "https://greenapple-esthe.com/therapist/34189"
+    },
+    {
+      "name": "すず",
+      "area": "向ケ丘遊園",
+      "url": "https://greenapple-esthe.com/therapist/26504"
+    },
+    {
+      "name": "すみれ",
+      "area": "向ケ丘遊園",
       "url": "https://greenapple-esthe.com/therapist/81373"
     },
     {
@@ -94,7 +134,7 @@
     },
     {
       "name": "せな",
-      "area": "稲田堤",
+      "area": "登戸",
       "url": "https://greenapple-esthe.com/therapist/43080"
     },
     {
@@ -103,9 +143,24 @@
       "url": "https://greenapple-esthe.com/therapist/20705"
     },
     {
+      "name": "そら",
+      "area": "新百合ヶ丘",
+      "url": "https://greenapple-esthe.com/therapist/34541"
+    },
+    {
       "name": "ちか",
       "area": "稲田堤",
       "url": "https://greenapple-esthe.com/therapist/63816"
+    },
+    {
+      "name": "つばさ",
+      "area": "稲田堤",
+      "url": "https://greenapple-esthe.com/therapist/63817"
+    },
+    {
+      "name": "なぎさ",
+      "area": "稲田堤",
+      "url": "https://greenapple-esthe.com/therapist/74965"
     },
     {
       "name": "なつき",
@@ -113,14 +168,84 @@
       "url": "https://greenapple-esthe.com/therapist/21489"
     },
     {
-      "name": "のどか",
+      "name": "ねね",
       "area": "登戸",
+      "url": "https://greenapple-esthe.com/therapist/84306"
+    },
+    {
+      "name": "のあ",
+      "area": "新百合ヶ丘",
+      "url": "https://greenapple-esthe.com/therapist/26511"
+    },
+    {
+      "name": "のどか",
+      "area": "稲田堤",
       "url": "https://greenapple-esthe.com/therapist/54780"
     },
     {
-      "name": "まこ",
+      "name": "のん",
+      "area": "登戸",
+      "url": "https://greenapple-esthe.com/therapist/63173"
+    },
+    {
+      "name": "ひなこ",
       "area": "稲田堤",
-      "url": "https://greenapple-esthe.com/therapist/33603"
+      "url": "https://greenapple-esthe.com/therapist/42470"
+    },
+    {
+      "name": "ひなの",
+      "area": "向ケ丘遊園",
+      "url": "https://greenapple-esthe.com/therapist/84309"
+    },
+    {
+      "name": "ひびき",
+      "area": "登戸",
+      "url": "https://greenapple-esthe.com/therapist/19363"
+    },
+    {
+      "name": "ひまわり",
+      "area": "登戸",
+      "url": "https://greenapple-esthe.com/therapist/28055"
+    },
+    {
+      "name": "ひより",
+      "area": "新百合ヶ丘",
+      "url": "https://greenapple-esthe.com/therapist/40337"
+    },
+    {
+      "name": "まお",
+      "area": "稲田堤",
+      "url": "https://greenapple-esthe.com/therapist/49440"
+    },
+    {
+      "name": "まどか",
+      "area": "登戸",
+      "url": "https://greenapple-esthe.com/therapist/56986"
+    },
+    {
+      "name": "まなか",
+      "area": "登戸",
+      "url": "https://greenapple-esthe.com/therapist/83779"
+    },
+    {
+      "name": "まや",
+      "area": "稲田堤",
+      "url": "https://greenapple-esthe.com/therapist/62217"
+    },
+    {
+      "name": "みく",
+      "area": "稲田堤",
+      "url": "https://greenapple-esthe.com/therapist/37691"
+    },
+    {
+      "name": "みはね",
+      "area": "向ケ丘遊園",
+      "url": "https://greenapple-esthe.com/therapist/63465"
+    },
+    {
+      "name": "みほ",
+      "area": "稲田堤",
+      "url": "https://greenapple-esthe.com/therapist/31614"
     },
     {
       "name": "みゆ",
@@ -128,8 +253,23 @@
       "url": "https://greenapple-esthe.com/therapist/82893"
     },
     {
-      "name": "ゆあ",
+      "name": "みる",
       "area": "新百合ヶ丘",
+      "url": "https://greenapple-esthe.com/therapist/74908"
+    },
+    {
+      "name": "むぎ",
+      "area": "登戸",
+      "url": "https://greenapple-esthe.com/therapist/20926"
+    },
+    {
+      "name": "ももか",
+      "area": "登戸",
+      "url": "https://greenapple-esthe.com/therapist/64475"
+    },
+    {
+      "name": "ゆあ",
+      "area": "稲田堤",
       "url": "https://greenapple-esthe.com/therapist/84573"
     },
     {
@@ -138,14 +278,49 @@
       "url": "https://greenapple-esthe.com/therapist/32857"
     },
     {
+      "name": "ゆうみ",
+      "area": "新百合ヶ丘",
+      "url": "https://greenapple-esthe.com/therapist/72687"
+    },
+    {
+      "name": "ゆかな",
+      "area": "登戸",
+      "url": "https://greenapple-esthe.com/therapist/41135"
+    },
+    {
       "name": "ゆず",
       "area": "新百合ヶ丘",
       "url": "https://greenapple-esthe.com/therapist/82891"
     },
     {
+      "name": "ゆの",
+      "area": "稲田堤",
+      "url": "https://greenapple-esthe.com/therapist/63815"
+    },
+    {
       "name": "ゆま",
       "area": "向ケ丘遊園",
       "url": "https://greenapple-esthe.com/therapist/70828"
+    },
+    {
+      "name": "ゆりか",
+      "area": "向ケ丘遊園",
+      "url": "https://greenapple-esthe.com/therapist/63742"
+    },
+    {
+      "name": "よつば",
+      "area": "登戸",
+      "url": "https://greenapple-esthe.com/therapist/82889"
+    },
+    {
+      "name": "りおん",
+      "area": "登戸",
+      "url": "https://greenapple-esthe.com/therapist/84307"
+    },
+    {
+      "name": "りさ",
+      "area": "登戸",
+      "url": "https://greenapple-esthe.com/therapist/83783"
     },
     {
       "name": "りほ",
@@ -158,44 +333,40 @@
       "url": "https://greenapple-esthe.com/therapist/69090"
     },
     {
+      "name": "るる",
+      "area": "新百合ヶ丘",
+      "url": "https://greenapple-esthe.com/therapist/49927"
+    },
+    {
       "name": "るん",
       "area": "登戸",
       "url": "https://greenapple-esthe.com/therapist/23182"
     },
     {
-      "name": "れいあ",
+      "name": "れあ",
       "area": "登戸",
-      "url": "https://greenapple-esthe.com/therapist/32912"
+      "url": "https://greenapple-esthe.com/therapist/20698"
+    },
+    {
+      "name": "れな",
+      "area": "登戸",
+      "url": "https://greenapple-esthe.com/therapist/43819"
+    },
+    {
+      "name": "れの",
+      "area": "登戸",
+      "url": "https://greenapple-esthe.com/therapist/83558"
     }
   ],
   "schedule": {
-    "2026-12-19": [
-      "あかり",
-      "せな",
-      "ゆあ",
-      "あいら",
-      "ことり",
-      "みゆ",
-      "のどか",
-      "るん",
-      "ここ",
-      "りほ",
-      "なつき",
-      "れいあ",
-      "まこ",
-      "かおり",
-      "えむ",
-      "あさか",
-      "あめ",
-      "すみれ"
-    ],
     "2026-12-20": [
+      "ゆうみ",
       "せら",
-      "ちか",
       "かぐら",
-      "さら",
       "ゆま",
       "きこ",
+      "しゅうか",
+      "ちか",
       "かりな",
       "あゆ",
       "ゆず",
@@ -204,12 +375,107 @@
       "ゆい",
       "しの",
       "せな",
-      "るしあ"
+      "るしあ",
+      "ねね",
+      "さら"
     ],
-    "2026-12-21": [],
-    "2026-12-22": [],
-    "2026-12-23": [],
-    "2026-12-24": [],
-    "2026-12-25": []
+    "2026-12-21": [
+      "ひなの",
+      "まどか",
+      "ここな",
+      "むぎ",
+      "のあ",
+      "あめ",
+      "ひまわり",
+      "こなつ",
+      "えむ",
+      "ひなこ",
+      "のどか",
+      "ひより",
+      "ゆりか",
+      "まなか",
+      "きくな"
+    ],
+    "2026-12-22": [
+      "そら",
+      "ゆの",
+      "きい",
+      "しゅうか",
+      "えむ",
+      "あすか",
+      "すみれ",
+      "ゆま",
+      "すい",
+      "のん",
+      "きこ",
+      "よつば",
+      "りおん",
+      "すや",
+      "るる",
+      "ゆかな"
+    ],
+    "2026-12-23": [
+      "むぎ",
+      "すず",
+      "みく",
+      "おとは",
+      "しゅうか",
+      "あすか",
+      "りさ",
+      "ゆあ",
+      "あかり",
+      "るる",
+      "ねね",
+      "さくらこ",
+      "まや",
+      "ゆま",
+      "みる",
+      "みゆ",
+      "れあ"
+    ],
+    "2026-12-24": [
+      "ひびき",
+      "のどか",
+      "みはね",
+      "きい",
+      "すず",
+      "あめ",
+      "あいら",
+      "れの",
+      "かぐら",
+      "ひなこ",
+      "るん",
+      "まや",
+      "みる"
+    ],
+    "2026-12-25": [
+      "まどか",
+      "みはね",
+      "かりな",
+      "すみれ",
+      "れの",
+      "えむ",
+      "ゆうみ",
+      "ゆい",
+      "つばさ",
+      "かぐら",
+      "れな",
+      "のどか",
+      "みゆ"
+    ],
+    "2026-12-26": [
+      "みほ",
+      "りほ",
+      "せら",
+      "なぎさ",
+      "ここ",
+      "なつき",
+      "ゆかな",
+      "あいら",
+      "りおん",
+      "まお",
+      "あゆ",
+      "ももか"
+    ]
   }
 }
