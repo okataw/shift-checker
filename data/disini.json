@@ -1,7 +1,7 @@
 {
   "shop": "Disini",
   "region": "多摩",
-  "updated_at": "2026-12-21T11:11:46+09:00",
+  "updated_at": "2026-12-21T16:18:49+09:00",
   "dates": [
     "2026-12-21",
     "2026-12-22",
@@ -63,6 +63,11 @@
       "url": "https://disini.jp/profile_90.html"
     },
     {
+      "name": "市川",
+      "area": "",
+      "url": "https://disini.jp/profile_82.html"
+    },
+    {
       "name": "後藤",
       "area": "",
       "url": "https://disini.jp/profile_67.html"
@@ -118,6 +123,11 @@
       "url": "https://disini.jp/profile_93.html"
     },
     {
+      "name": "矢野",
+      "area": "",
+      "url": "https://disini.jp/profile_31.html"
+    },
+    {
       "name": "石山",
       "area": "",
       "url": "https://disini.jp/profile_44.html"
@@ -156,6 +166,11 @@
       "name": "香坂",
       "area": "",
       "url": "https://disini.jp/profile_41.html"
+    },
+    {
+      "name": "黒澤",
+      "area": "",
+      "url": "https://disini.jp/profile_42.html"
     }
   ],
   "schedule": {
@@ -230,6 +245,17 @@
       "佐々岡",
       "池上"
     ],
-    "2026-12-27": []
+    "2026-12-27": [
+      "大原",
+      "河野",
+      "香坂",
+      "黒澤",
+      "中山",
+      "天海",
+      "市川",
+      "愛瀬",
+      "矢野",
+      "野村"
+    ]
   }
 }
