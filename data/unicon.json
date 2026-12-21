@@ -1,15 +1,15 @@
 {
   "shop": "UNICON",
   "region": "東京",
-  "updated_at": "2026-12-20T18:29:34+09:00",
+  "updated_at": "2026-12-21T09:28:59+09:00",
   "dates": [
-    "2026-12-20",
     "2026-12-21",
     "2026-12-22",
     "2026-12-23",
     "2026-12-24",
     "2026-12-25",
-    "2026-12-26"
+    "2026-12-26",
+    "2026-12-27"
   ],
   "therapists": [
     {
@@ -19,18 +19,13 @@
     },
     {
       "name": "乙茂内らみ",
-      "area": "巣鴨",
+      "area": "大塚",
       "url": "https://unicon-sugamo.com/therapist/82792"
     },
     {
       "name": "九条みこと",
       "area": "巣鴨",
       "url": "https://unicon-sugamo.com/therapist/56696"
-    },
-    {
-      "name": "佐伯みく",
-      "area": "大塚",
-      "url": "https://unicon-sugamo.com/therapist/79559"
     },
     {
       "name": "加藤あやこ",
@@ -46,11 +41,6 @@
       "name": "咲真じゅり",
       "area": "巣鴨",
       "url": "https://unicon-sugamo.com/therapist/56591"
-    },
-    {
-      "name": "多田ありす",
-      "area": "巣鴨",
-      "url": "https://unicon-sugamo.com/therapist/56681"
     },
     {
       "name": "夢咲みあ",
@@ -83,6 +73,11 @@
       "url": "https://unicon-sugamo.com/therapist/56685"
     },
     {
+      "name": "愛沢りょう",
+      "area": "大塚",
+      "url": "https://unicon-sugamo.com/therapist/61449"
+    },
+    {
       "name": "愛瀬みゆ",
       "area": "巣鴨",
       "url": "https://unicon-sugamo.com/therapist/56596"
@@ -94,18 +89,23 @@
     },
     {
       "name": "早乙女しの",
-      "area": "巣鴨",
+      "area": "大塚",
       "url": "https://unicon-sugamo.com/therapist/79127"
     },
     {
       "name": "星乃りの",
-      "area": "大塚",
+      "area": "巣鴨",
       "url": "https://unicon-sugamo.com/therapist/78014"
     },
     {
       "name": "春瀬みら",
       "area": "巣鴨",
       "url": "https://unicon-sugamo.com/therapist/80248"
+    },
+    {
+      "name": "有村ゆきな",
+      "area": "巣鴨",
+      "url": "https://unicon-sugamo.com/therapist/56628"
     },
     {
       "name": "朝比奈すい",
@@ -116,11 +116,6 @@
       "name": "東条ちあき",
       "area": "巣鴨",
       "url": "https://unicon-sugamo.com/therapist/83840"
-    },
-    {
-      "name": "柊れの",
-      "area": "大塚",
-      "url": "https://unicon-sugamo.com/therapist/82571"
     },
     {
       "name": "栗花落れい",
@@ -151,11 +146,6 @@
       "name": "橘ことね",
       "area": "大塚",
       "url": "https://unicon-sugamo.com/therapist/56599"
-    },
-    {
-      "name": "櫻木ねる",
-      "area": "巣鴨",
-      "url": "https://unicon-sugamo.com/therapist/69688"
     },
     {
       "name": "水瀬さくら",
@@ -219,7 +209,7 @@
     },
     {
       "name": "蒼月れおな",
-      "area": "巣鴨",
+      "area": "大塚",
       "url": "https://unicon-sugamo.com/therapist/80321"
     },
     {
@@ -243,38 +233,22 @@
       "url": "https://unicon-sugamo.com/therapist/63674"
     },
     {
+      "name": "馨みさき",
+      "area": "大塚",
+      "url": "https://unicon-sugamo.com/therapist/77916"
+    },
+    {
       "name": "高咲れんげ",
       "area": "巣鴨",
       "url": "https://unicon-sugamo.com/therapist/59811"
     }
   ],
   "schedule": {
-    "2026-12-20": [
-      "早乙女しの",
-      "水瀬さくら",
-      "皐月れいか",
-      "咲真じゅり",
-      "星乃りの",
-      "櫻木ねる",
-      "乙茂内らみ",
-      "柊れの",
-      "橘ことね",
-      "多田ありす",
-      "佐伯みく",
-      "蒼月れおな",
-      "東条ちあき",
-      "小川あい",
-      "椎名ひより",
-      "桜咲こはな",
-      "九条みこと",
-      "春瀬みら",
-      "上原ひまり"
-    ],
     "2026-12-21": [
       "志田ねね",
-      "工藤なお",
       "天瀬りり",
       "朝比奈すい",
+      "馨みさき",
       "遥かなた",
       "東条ちあき",
       "水谷せな",
@@ -286,6 +260,7 @@
       "椿のぞみ",
       "斉藤りあ",
       "春瀬みら",
+      "工藤なお",
       "藤間みき",
       "加藤あやこ",
       "上原ひまり"
@@ -343,6 +318,7 @@
       "愛瀬みゆ",
       "咲真じゅり",
       "穂波みなこ",
+      "愛沢りょう",
       "真白りい",
       "猫田ふゆ",
       "春瀬みら"
@@ -380,6 +356,25 @@
       "真白りい",
       "神楽りぼん",
       "工藤なお"
+    ],
+    "2026-12-27": [
+      "星乃りの",
+      "早乙女しの",
+      "蒼月れおな",
+      "桜井りん",
+      "皐月れいか",
+      "水瀬さくら",
+      "有村ゆきな",
+      "咲真じゅり",
+      "桜咲こはな",
+      "栗花落れい",
+      "渚ふうか",
+      "真白りい",
+      "穂波みなこ",
+      "九条みこと",
+      "春瀬みら",
+      "水野かな",
+      "上原ひまり"
     ]
   }
 }
