@@ -1,7 +1,7 @@
 {
   "shop": "グリーンアップル",
   "region": "神奈川",
-  "updated_at": "2026-12-21T09:30:36+09:00",
+  "updated_at": "2026-12-21T11:12:34+09:00",
   "dates": [
     "2026-12-21",
     "2026-12-22",
@@ -193,19 +193,9 @@
       "url": "https://greenapple-esthe.com/therapist/42470"
     },
     {
-      "name": "ひなの",
-      "area": "向ケ丘遊園",
-      "url": "https://greenapple-esthe.com/therapist/84309"
-    },
-    {
       "name": "ひびき",
       "area": "登戸",
       "url": "https://greenapple-esthe.com/therapist/19363"
-    },
-    {
-      "name": "ひまわり",
-      "area": "登戸",
-      "url": "https://greenapple-esthe.com/therapist/28055"
     },
     {
       "name": "ひより",
@@ -370,20 +360,18 @@
   ],
   "schedule": {
     "2026-12-21": [
-      "ひなの",
-      "のあ",
       "ここな",
+      "のあ",
+      "あめ",
+      "すず",
       "えむ",
       "こなつ",
-      "ひまわり",
-      "むぎ",
-      "あめ",
       "ひなこ",
-      "はる",
       "ひより",
       "まなか",
       "みどり",
       "いちご",
+      "はる",
       "のどか",
       "きこ",
       "きくな",
