@@ -1,7 +1,7 @@
 {
   "shop": "グリーンアップル",
   "region": "神奈川",
-  "updated_at": "2026-12-22T13:00:29+09:00",
+  "updated_at": "2026-12-22T16:36:53+09:00",
   "dates": [
     "2026-12-22",
     "2026-12-23",
@@ -14,7 +14,7 @@
   "therapists": [
     {
       "name": "あいら",
-      "area": "登戸",
+      "area": "稲田堤",
       "url": "https://greenapple-esthe.com/therapist/81370"
     },
     {
@@ -41,6 +41,11 @@
       "name": "いちご",
       "area": "新百合ヶ丘",
       "url": "https://greenapple-esthe.com/therapist/85411"
+    },
+    {
+      "name": "えな",
+      "area": "登戸",
+      "url": "https://greenapple-esthe.com/therapist/85529"
     },
     {
       "name": "えむ",
@@ -203,6 +208,11 @@
       "url": "https://greenapple-esthe.com/therapist/37691"
     },
     {
+      "name": "みさ",
+      "area": "登戸",
+      "url": "https://greenapple-esthe.com/therapist/85528"
+    },
+    {
       "name": "みどり",
       "area": "新百合ヶ丘",
       "url": "https://greenapple-esthe.com/therapist/85409"
@@ -303,6 +313,11 @@
       "url": "https://greenapple-esthe.com/therapist/49438"
     },
     {
+      "name": "りりあ",
+      "area": "登戸",
+      "url": "https://greenapple-esthe.com/therapist/85526"
+    },
+    {
       "name": "るる",
       "area": "新百合ヶ丘",
       "url": "https://greenapple-esthe.com/therapist/49927"
@@ -326,24 +341,26 @@
   "schedule": {
     "2026-12-22": [
       "ゆの",
-      "しゅうか",
-      "すみれ",
-      "そら",
-      "ゆきの",
-      "きい",
-      "あすか",
+      "あいら",
       "ゆま",
       "よつば",
       "きこ",
-      "るる",
-      "すや",
       "みやこ",
       "りおん",
+      "るる",
+      "すや",
       "のん",
+      "そら",
       "ゆかな",
-      "えむ"
+      "きい",
+      "しゅうか",
+      "えむ",
+      "あすか",
+      "すみれ",
+      "ゆきの"
     ],
     "2026-12-23": [
+      "みさ",
       "すず",
       "みく",
       "しゅうか",
@@ -382,6 +399,8 @@
       "みる"
     ],
     "2026-12-25": [
+      "りりあ",
+      "みさ",
       "みはね",
       "れの",
       "ゆきの",
@@ -425,6 +444,7 @@
       "まこ",
       "みかり",
       "ねね",
+      "えな",
       "のどか",
       "すず",
       "あいら",
