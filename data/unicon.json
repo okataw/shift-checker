@@ -1,15 +1,15 @@
 {
   "shop": "UNICON",
   "region": "東京",
-  "updated_at": "2026-12-21T19:45:15+09:00",
+  "updated_at": "2026-12-22T11:44:23+09:00",
   "dates": [
-    "2026-12-21",
     "2026-12-22",
     "2026-12-23",
     "2026-12-24",
     "2026-12-25",
     "2026-12-26",
-    "2026-12-27"
+    "2026-12-27",
+    "2026-12-28"
   ],
   "therapists": [
     {
@@ -49,7 +49,7 @@
     },
     {
       "name": "天瀬りり",
-      "area": "巣鴨",
+      "area": "大塚",
       "url": "https://unicon-sugamo.com/therapist/82783"
     },
     {
@@ -63,16 +63,6 @@
       "url": "https://unicon-sugamo.com/therapist/80467"
     },
     {
-      "name": "志田ねね",
-      "area": "巣鴨",
-      "url": "https://unicon-sugamo.com/therapist/73913"
-    },
-    {
-      "name": "愛乃もあ",
-      "area": "巣鴨",
-      "url": "https://unicon-sugamo.com/therapist/56685"
-    },
-    {
       "name": "愛沢りょう",
       "area": "大塚",
       "url": "https://unicon-sugamo.com/therapist/61449"
@@ -84,7 +74,7 @@
     },
     {
       "name": "斉藤りあ",
-      "area": "大塚",
+      "area": "巣鴨",
       "url": "https://unicon-sugamo.com/therapist/56679"
     },
     {
@@ -136,11 +126,6 @@
       "name": "椎名ひより",
       "area": "巣鴨",
       "url": "https://unicon-sugamo.com/therapist/56595"
-    },
-    {
-      "name": "椿のぞみ",
-      "area": "大塚",
-      "url": "https://unicon-sugamo.com/therapist/56669"
     },
     {
       "name": "橘ことね",
@@ -233,45 +218,17 @@
       "url": "https://unicon-sugamo.com/therapist/63674"
     },
     {
-      "name": "馨みさき",
-      "area": "大塚",
-      "url": "https://unicon-sugamo.com/therapist/77916"
-    },
-    {
       "name": "高咲れんげ",
       "area": "巣鴨",
       "url": "https://unicon-sugamo.com/therapist/59811"
     }
   ],
   "schedule": {
-    "2026-12-21": [
-      "神楽りぼん",
-      "渚ふうか",
-      "水谷せな",
-      "猫田ふゆ",
-      "夢咲みあ",
-      "椿のぞみ",
-      "愛乃もあ",
-      "春瀬みら",
-      "志田ねね",
-      "穂波みなこ",
-      "馨みさき",
-      "遥かなた",
-      "工藤なお",
-      "天瀬りり",
-      "朝比奈すい",
-      "藤間みき",
-      "東条ちあき",
-      "斉藤りあ",
-      "加藤あやこ",
-      "上原ひまり"
-    ],
     "2026-12-22": [
-      "工藤なお",
       "夢咲みあ",
-      "花宮るな",
       "雨宮うらら",
       "早乙女しの",
+      "穂波みなこ",
       "東条ちあき",
       "九条みこと",
       "水谷せな",
@@ -284,7 +241,9 @@
       "小川あい",
       "斉藤りあ",
       "水野かな",
+      "工藤なお",
       "朝比奈すい",
+      "花宮るな",
       "椎名ひより",
       "桜咲こはな"
     ],
@@ -376,6 +335,7 @@
       "春瀬みら",
       "水野かな",
       "上原ひまり"
-    ]
+    ],
+    "2026-12-28": []
   }
 }
