@@ -1,15 +1,15 @@
 {
   "shop": "ささやき",
   "region": "千葉",
-  "updated_at": "2026-12-22T19:27:22+09:00",
+  "updated_at": "2026-12-23T10:33:22+09:00",
   "dates": [
-    "2026-12-22",
     "2026-12-23",
     "2026-12-24",
     "2026-12-25",
     "2026-12-26",
     "2026-12-27",
-    "2026-12-28"
+    "2026-12-28",
+    "2026-12-29"
   ],
   "therapists": [
     {
@@ -33,11 +33,6 @@
       "url": "https://sasayaku-esthe.com/therapists/110/"
     },
     {
-      "name": "乙ノ井より",
-      "area": "北千住",
-      "url": "https://sasayaku-esthe.com/therapists/144/"
-    },
-    {
       "name": "九条かよ",
       "area": "北千住",
       "url": "https://sasayaku-esthe.com/therapists/21/"
@@ -48,19 +43,9 @@
       "url": "https://sasayaku-esthe.com/therapists/15/"
     },
     {
-      "name": "二葉ゆりか",
-      "area": "柏",
-      "url": "https://sasayaku-esthe.com/therapists/93/"
-    },
-    {
       "name": "今野さつき",
       "area": "北千住",
       "url": "https://sasayaku-esthe.com/therapists/25/"
-    },
-    {
-      "name": "佐野ひかり",
-      "area": "北千住",
-      "url": "https://sasayaku-esthe.com/therapists/92/"
     },
     {
       "name": "倉田みほ",
@@ -76,11 +61,6 @@
       "name": "南あや",
       "area": "北千住",
       "url": "https://sasayaku-esthe.com/therapists/169/"
-    },
-    {
-      "name": "吉田えな",
-      "area": "北千住",
-      "url": "https://sasayaku-esthe.com/therapists/7/"
     },
     {
       "name": "四季いちか",
@@ -123,11 +103,6 @@
       "url": "https://sasayaku-esthe.com/therapists/160/"
     },
     {
-      "name": "小倉ゆうな",
-      "area": "北千住",
-      "url": "https://sasayaku-esthe.com/therapists/115/"
-    },
-    {
       "name": "小宮もな",
       "area": "北千住",
       "url": "https://sasayaku-esthe.com/therapists/30/"
@@ -146,11 +121,6 @@
       "name": "広瀬とうか",
       "area": "北千住",
       "url": "https://sasayaku-esthe.com/therapists/67/"
-    },
-    {
-      "name": "彩音さら",
-      "area": "北千住",
-      "url": "https://sasayaku-esthe.com/therapists/81/"
     },
     {
       "name": "御子柴むぎ",
@@ -174,13 +144,8 @@
     },
     {
       "name": "愛葉はな",
-      "area": "北千住",
+      "area": "柏",
       "url": "https://sasayaku-esthe.com/therapists/16/"
-    },
-    {
-      "name": "持田るい",
-      "area": "北千住",
-      "url": "https://sasayaku-esthe.com/therapists/53/"
     },
     {
       "name": "新山れな",
@@ -204,7 +169,7 @@
     },
     {
       "name": "月青ひすい",
-      "area": "柏",
+      "area": "北千住",
       "url": "https://sasayaku-esthe.com/therapists/133/"
     },
     {
@@ -214,7 +179,7 @@
     },
     {
       "name": "朱沢えみ",
-      "area": "北千住",
+      "area": "柏",
       "url": "https://sasayaku-esthe.com/therapists/247/"
     },
     {
@@ -374,7 +339,7 @@
     },
     {
       "name": "須藤みさ",
-      "area": "北千住",
+      "area": "柏",
       "url": "https://sasayaku-esthe.com/therapists/103/"
     },
     {
@@ -394,56 +359,33 @@
     }
   ],
   "schedule": {
-    "2026-12-22": [
-      "湊みらい",
-      "持田るい",
-      "佐野ひかり",
-      "朱沢えみ",
-      "氷室きょうか",
-      "新山れな",
-      "須藤みさ",
-      "乙ノ井より",
-      "日向なつ",
-      "白羽りこ",
-      "三浦わかな",
-      "浜崎せいら",
-      "愛葉はな",
-      "茅野きく",
-      "彩音さら",
-      "二葉ゆりか",
-      "黒川すずか",
-      "月青ひすい",
-      "羽衣すず",
-      "夏目りく"
-    ],
     "2026-12-23": [
       "浜崎せいら",
-      "神楽そら",
-      "江黒あんな",
+      "如月あん",
+      "夜野はづき",
+      "琴音めい",
       "来栖ひより",
       "一ノ瀬のあ",
-      "夜野はづき",
-      "小宮もな",
-      "琴音めい",
+      "神楽そら",
       "広瀬とうか",
+      "江黒あんな",
       "大谷りん",
       "恋宵るな",
-      "吉田えな",
+      "小宮もな",
       "白石あゆ",
       "美谷さや",
-      "持田るい",
-      "御子柴むぎ",
       "湊みらい",
       "湊川やちる",
       "白金れいな",
-      "三浦わかな",
       "東雲なの",
-      "水無月ゆめ",
+      "三浦わかな",
       "六花むう",
+      "御子柴むぎ",
       "志乃りさ",
+      "水無月ゆめ",
       "羽衣すず",
-      "白雪つむぎ",
       "黒川すずか",
+      "白雪つむぎ",
       "雅そあ",
       "須藤みさ",
       "鏡のえる"
@@ -536,10 +478,10 @@
       "白鳥れいか",
       "如月あん",
       "広瀬とうか",
+      "望月りな",
       "平松りんか",
       "四季いちか",
       "倉田みほ",
-      "小倉ゆうな",
       "氷室きょうか",
       "龍宮もか",
       "琴音めい",
@@ -559,6 +501,7 @@
       "須藤みさ",
       "巳山るか"
     ],
-    "2026-12-28": []
+    "2026-12-28": [],
+    "2026-12-29": []
   }
 }

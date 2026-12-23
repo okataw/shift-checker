@@ -1,15 +1,15 @@
 {
   "shop": "Disini",
   "region": "多摩",
-  "updated_at": "2026-12-22T19:24:42+09:00",
+  "updated_at": "2026-12-23T10:30:48+09:00",
   "dates": [
-    "2026-12-22",
     "2026-12-23",
     "2026-12-24",
     "2026-12-25",
     "2026-12-26",
     "2026-12-27",
-    "2026-12-28"
+    "2026-12-28",
+    "2026-12-29"
   ],
   "therapists": [
     {
@@ -63,11 +63,6 @@
       "url": "https://disini.jp/profile_82.html"
     },
     {
-      "name": "後藤",
-      "area": "",
-      "url": "https://disini.jp/profile_67.html"
-    },
-    {
       "name": "愛瀬",
       "area": "",
       "url": "https://disini.jp/profile_40.html"
@@ -108,11 +103,6 @@
       "url": "https://disini.jp/profile_23.html"
     },
     {
-      "name": "百合岡",
-      "area": "",
-      "url": "https://disini.jp/profile_93.html"
-    },
-    {
       "name": "矢野",
       "area": "",
       "url": "https://disini.jp/profile_31.html"
@@ -148,11 +138,6 @@
       "url": "https://disini.jp/profile_32.html"
     },
     {
-      "name": "青山",
-      "area": "",
-      "url": "https://disini.jp/profile_38.html"
-    },
-    {
       "name": "香坂",
       "area": "",
       "url": "https://disini.jp/profile_41.html"
@@ -164,22 +149,10 @@
     }
   ],
   "schedule": {
-    "2026-12-22": [
-      "神崎",
-      "久水",
-      "中山",
-      "大原",
-      "青山",
-      "大沢",
-      "愛瀬",
-      "天海",
-      "東出",
-      "後藤"
-    ],
     "2026-12-23": [
       "久水",
       "大原",
-      "百合岡",
+      "佐々岡",
       "美月",
       "香坂",
       "天海",
@@ -204,7 +177,6 @@
       "西村",
       "石山",
       "野村",
-      "百合岡",
       "神崎",
       "天海",
       "大沢",
@@ -236,6 +208,7 @@
       "矢野",
       "野村"
     ],
-    "2026-12-28": []
+    "2026-12-28": [],
+    "2026-12-29": []
   }
 }
