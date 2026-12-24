@@ -1,7 +1,7 @@
 {
   "shop": "Disini",
   "region": "多摩",
-  "updated_at": "2026-12-24T12:23:56+09:00",
+  "updated_at": "2026-12-24T16:31:15+09:00",
   "dates": [
     "2026-12-24",
     "2026-12-25",
@@ -128,11 +128,6 @@
       "url": "https://disini.jp/profile_35.html"
     },
     {
-      "name": "西村",
-      "area": "",
-      "url": "https://disini.jp/profile_51.html"
-    },
-    {
       "name": "野村",
       "area": "",
       "url": "https://disini.jp/profile_32.html"
@@ -162,7 +157,7 @@
       "河野"
     ],
     "2026-12-25": [
-      "西村",
+      "大原",
       "石山",
       "野村",
       "神崎",
