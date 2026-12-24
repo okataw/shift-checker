@@ -1,7 +1,7 @@
 {
   "shop": "エステの気分",
   "region": "東京",
-  "updated_at": "2026-12-24T16:27:09+09:00",
+  "updated_at": "2026-12-24T19:30:24+09:00",
   "dates": [
     "2026-12-24",
     "2026-12-25",
@@ -63,11 +63,6 @@
       "url": "https://estheno-kibun.com/cast/cast-36421/"
     },
     {
-      "name": "かすみ",
-      "area": "不明",
-      "url": "https://estheno-kibun.com/cast/cast-2815/"
-    },
-    {
       "name": "かな",
       "area": "不明",
       "url": "https://estheno-kibun.com/cast/cast-2698/"
@@ -81,11 +76,6 @@
       "name": "きこ",
       "area": "不明",
       "url": "https://estheno-kibun.com/cast/cast-9322/"
-    },
-    {
-      "name": "きらり",
-      "area": "不明",
-      "url": "https://estheno-kibun.com/cast/cast-11593/"
     },
     {
       "name": "ここ",
@@ -273,11 +263,6 @@
       "url": "https://estheno-kibun.com/cast/cast-28798/"
     },
     {
-      "name": "みつき",
-      "area": "不明",
-      "url": "https://estheno-kibun.com/cast/cast-10116/"
-    },
-    {
       "name": "みな",
       "area": "不明",
       "url": "https://estheno-kibun.com/cast/cast-10164/"
@@ -316,11 +301,6 @@
       "name": "ゆうな",
       "area": "不明",
       "url": "https://estheno-kibun.com/cast/cast-2694/"
-    },
-    {
-      "name": "ゆき",
-      "area": "不明",
-      "url": "https://estheno-kibun.com/cast/cast-2296/"
     },
     {
       "name": "ゆな",
@@ -375,34 +355,21 @@
   ],
   "schedule": {
     "2026-12-24": [
-      "さや",
-      "かな",
-      "さつき",
-      "みさ",
-      "なぎ",
-      "ゆき",
-      "きらり",
-      "ひまり",
-      "うみ",
-      "みつき",
       "ゆめ",
-      "みくり",
-      "かすみ",
-      "みき",
       "のん",
       "まいか",
       "みらん",
-      "まきま",
       "かほ",
       "みほ",
       "きこ",
       "まり",
       "なつ",
       "しろ",
+      "まきま",
       "すず",
+      "せな",
       "まる",
       "もも",
-      "せな",
       "ひなた"
     ],
     "2026-12-25": [

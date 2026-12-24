@@ -1,7 +1,7 @@
 {
   "shop": "ささやき",
   "region": "千葉",
-  "updated_at": "2026-12-24T16:33:54+09:00",
+  "updated_at": "2026-12-24T19:37:16+09:00",
   "dates": [
     "2026-12-24",
     "2026-12-25",
@@ -183,11 +183,6 @@
       "url": "https://sasayaku-esthe.com/therapists/179/"
     },
     {
-      "name": "江黒あんな",
-      "area": "北千住",
-      "url": "https://sasayaku-esthe.com/therapists/27/"
-    },
-    {
       "name": "湊みらい",
       "area": "北千住",
       "url": "https://sasayaku-esthe.com/therapists/50/"
@@ -211,11 +206,6 @@
       "name": "甘密みさき",
       "area": "北千住",
       "url": "https://sasayaku-esthe.com/therapists/20/"
-    },
-    {
-      "name": "田中あいこ",
-      "area": "北千住",
-      "url": "https://sasayaku-esthe.com/therapists/26/"
     },
     {
       "name": "白石あゆ",
@@ -283,11 +273,6 @@
       "url": "https://sasayaku-esthe.com/therapists/117/"
     },
     {
-      "name": "鏡のえる",
-      "area": "柏",
-      "url": "https://sasayaku-esthe.com/therapists/142/"
-    },
-    {
       "name": "鏡花あやめ",
       "area": "北千住",
       "url": "https://sasayaku-esthe.com/therapists/19/"
@@ -320,32 +305,25 @@
   ],
   "schedule": {
     "2026-12-24": [
-      "二宮しんり",
-      "春ことは",
-      "如月あん",
       "神楽そら",
-      "花宮める",
-      "白羽りこ",
-      "江黒あんな",
-      "龍宮もか",
       "琴音めい",
       "秋山れんか",
-      "湊みらい",
+      "六花むう",
+      "白羽りこ",
       "志乃りさ",
       "南あや",
+      "花宮める",
       "東雲なの",
       "四葉おんぷ",
-      "六花むう",
-      "鏡のえる",
-      "宮野しほ",
+      "如月あん",
       "朱沢えみ",
+      "宮野しほ",
       "愛染あみ",
       "須藤みさ"
     ],
     "2026-12-25": [
       "如月あん",
       "鏡花あやめ",
-      "田中あいこ",
       "月青ひすい",
       "二宮しんり",
       "春ことは",
