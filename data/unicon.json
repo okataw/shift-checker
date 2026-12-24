@@ -1,7 +1,7 @@
 {
   "shop": "UNICON",
   "region": "東京",
-  "updated_at": "2026-12-24T19:31:17+09:00",
+  "updated_at": "2026-12-24T22:49:33+09:00",
   "dates": [
     "2026-12-24",
     "2026-12-25",
@@ -46,6 +46,11 @@
       "name": "夢咲みあ",
       "area": "巣鴨",
       "url": "https://unicon-sugamo.com/therapist/84282"
+    },
+    {
+      "name": "天月める",
+      "area": "巣鴨",
+      "url": "https://unicon-sugamo.com/therapist/74576"
     },
     {
       "name": "天瀬りり",
@@ -123,6 +128,11 @@
       "url": "https://unicon-sugamo.com/therapist/56677"
     },
     {
+      "name": "桜華ひな",
+      "area": "巣鴨",
+      "url": "https://unicon-sugamo.com/therapist/80024"
+    },
+    {
       "name": "椎名ひより",
       "area": "巣鴨",
       "url": "https://unicon-sugamo.com/therapist/56595"
@@ -136,6 +146,11 @@
       "name": "水瀬さくら",
       "area": "巣鴨",
       "url": "https://unicon-sugamo.com/therapist/56610"
+    },
+    {
+      "name": "水谷せな",
+      "area": "大塚",
+      "url": "https://unicon-sugamo.com/therapist/75841"
     },
     {
       "name": "水野かな",
@@ -158,6 +173,11 @@
       "url": "https://unicon-sugamo.com/therapist/69968"
     },
     {
+      "name": "白瀬れな",
+      "area": "巣鴨",
+      "url": "https://unicon-sugamo.com/therapist/56622"
+    },
+    {
       "name": "皐月れいか",
       "area": "巣鴨",
       "url": "https://unicon-sugamo.com/therapist/81423"
@@ -166,6 +186,16 @@
       "name": "真白りい",
       "area": "巣鴨",
       "url": "https://unicon-sugamo.com/therapist/56678"
+    },
+    {
+      "name": "矢吹せりな",
+      "area": "巣鴨",
+      "url": "https://unicon-sugamo.com/therapist/56683"
+    },
+    {
+      "name": "神代くるみ",
+      "area": "巣鴨",
+      "url": "https://unicon-sugamo.com/therapist/80376"
     },
     {
       "name": "神楽りぼん",
@@ -178,9 +208,24 @@
       "url": "https://unicon-sugamo.com/therapist/76342"
     },
     {
+      "name": "綾瀬まいな",
+      "area": "大塚",
+      "url": "https://unicon-sugamo.com/therapist/74577"
+    },
+    {
+      "name": "花宮るな",
+      "area": "巣鴨",
+      "url": "https://unicon-sugamo.com/therapist/85105"
+    },
+    {
       "name": "蒼月れおな",
       "area": "大塚",
       "url": "https://unicon-sugamo.com/therapist/80321"
+    },
+    {
+      "name": "藤咲かのん",
+      "area": "巣鴨",
+      "url": "https://unicon-sugamo.com/therapist/56593"
     },
     {
       "name": "藤間みき",
@@ -198,6 +243,11 @@
       "url": "https://unicon-sugamo.com/therapist/80168"
     },
     {
+      "name": "鈴音さや",
+      "area": "巣鴨",
+      "url": "https://unicon-sugamo.com/therapist/85236"
+    },
+    {
       "name": "雨宮うらら",
       "area": "巣鴨",
       "url": "https://unicon-sugamo.com/therapist/63674"
@@ -206,18 +256,23 @@
       "name": "馨みさき",
       "area": "大塚",
       "url": "https://unicon-sugamo.com/therapist/77916"
+    },
+    {
+      "name": "高咲れんげ",
+      "area": "巣鴨",
+      "url": "https://unicon-sugamo.com/therapist/59811"
     }
   ],
   "schedule": {
     "2026-12-24": [
-      "星乃りの",
-      "愛沢りょう",
+      "猫田ふゆ",
       "穂波みなこ",
       "春瀬みら",
-      "馨みさき",
-      "猫田ふゆ",
+      "愛沢りょう",
       "真白りい",
       "清乃えの",
+      "馨みさき",
+      "星乃りの",
       "天瀬りり",
       "朝比奈すい",
       "東条ちあき",
@@ -243,12 +298,12 @@
       "夢咲みあ"
     ],
     "2026-12-26": [
-      "橘ことね",
       "水野かな",
       "夢咲みあ",
       "小川あい",
       "桜井りん",
       "愛瀬みゆ",
+      "橘ことね",
       "天瀬りり",
       "加藤あやこ",
       "星乃りの",
@@ -256,10 +311,10 @@
       "穂波みなこ",
       "遥かなた",
       "渚ふうか",
-      "乙茂内らみ",
       "九条みこと",
       "工藤なお",
-      "真白りい"
+      "真白りい",
+      "乙茂内らみ"
     ],
     "2026-12-27": [
       "星乃りの",
@@ -280,8 +335,70 @@
       "桜咲こはな",
       "上原ひまり"
     ],
-    "2026-12-28": [],
-    "2026-12-29": [],
-    "2026-12-30": []
+    "2026-12-28": [
+      "綾瀬まいな",
+      "蒼月れおな",
+      "神代くるみ",
+      "工藤なお",
+      "藤間みき",
+      "桜井りん",
+      "咲真じゅり",
+      "水瀬さくら",
+      "矢吹せりな",
+      "天月める",
+      "神楽りぼん",
+      "桜咲こはな",
+      "渚ふうか",
+      "乙茂内らみ",
+      "九条みこと",
+      "猫田ふゆ",
+      "谷口らな",
+      "星乃りの",
+      "穂波みなこ",
+      "小川あい",
+      "桜華ひな",
+      "椎名ひより"
+    ],
+    "2026-12-29": [
+      "穂波みなこ",
+      "藤間みき",
+      "花宮るな",
+      "鈴音さや",
+      "高咲れんげ",
+      "皐月れいか",
+      "水瀬さくら",
+      "藤咲かのん",
+      "桜咲こはな",
+      "渚ふうか",
+      "小川あい",
+      "九条みこと",
+      "猫田ふゆ",
+      "白瀬れな",
+      "谷口らな",
+      "及川まお",
+      "愛沢りょう",
+      "春瀬みら"
+    ],
+    "2026-12-30": [
+      "橘ことね",
+      "穂波みなこ",
+      "清乃えの",
+      "遥かなた",
+      "神代くるみ",
+      "工藤なお",
+      "小川あい",
+      "鈴音さや",
+      "及川まお",
+      "咲真じゅり",
+      "桜咲こはな",
+      "水谷せな",
+      "水野かな",
+      "春瀬みら",
+      "九条みこと",
+      "渚ふうか",
+      "谷口らな",
+      "白瀬れな",
+      "桜華ひな"
+    ]
   }
 }
