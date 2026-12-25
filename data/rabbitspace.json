@@ -1,15 +1,15 @@
 {
   "shop": "ウサじょ学園",
   "region": "東京",
-  "updated_at": "2026-12-24T22:48:57+09:00",
+  "updated_at": "2026-12-25T10:26:09+09:00",
   "dates": [
-    "2026-12-24",
     "2026-12-25",
     "2026-12-26",
     "2026-12-27",
     "2026-12-28",
     "2026-12-29",
-    "2026-12-30"
+    "2026-12-30",
+    "2026-12-31"
   ],
   "therapists": [
     {
@@ -41,11 +41,6 @@
       "name": "こゆん",
       "area": "不明",
       "url": "https://usajyo-gakuen.com/cast/cast-52825/"
-    },
-    {
-      "name": "さき",
-      "area": "不明",
-      "url": "https://usajyo-gakuen.com/cast/cast-55113/"
     },
     {
       "name": "さくな",
@@ -88,11 +83,6 @@
       "url": "https://usajyo-gakuen.com/cast/cast-54787/"
     },
     {
-      "name": "ぽめ",
-      "area": "不明",
-      "url": "https://usajyo-gakuen.com/cast/cast-52490/"
-    },
-    {
       "name": "みいの",
       "area": "不明",
       "url": "https://usajyo-gakuen.com/cast/cast-53051/"
@@ -123,11 +113,6 @@
       "url": "https://usajyo-gakuen.com/cast/cast-49521/"
     },
     {
-      "name": "みれい",
-      "area": "不明",
-      "url": "https://usajyo-gakuen.com/cast/cast-55295/"
-    },
-    {
       "name": "もも",
       "area": "不明",
       "url": "https://usajyo-gakuen.com/cast/cast-51014/"
@@ -143,19 +128,9 @@
       "url": "https://usajyo-gakuen.com/cast/cast-52313/"
     },
     {
-      "name": "るい",
-      "area": "不明",
-      "url": "https://usajyo-gakuen.com/cast/cast-3208/"
-    },
-    {
       "name": "れあ",
       "area": "不明",
       "url": "https://usajyo-gakuen.com/cast/cast-39853/"
-    },
-    {
-      "name": "れな",
-      "area": "不明",
-      "url": "https://usajyo-gakuen.com/cast/cast-4210/"
     },
     {
       "name": "れの",
@@ -164,21 +139,6 @@
     }
   ],
   "schedule": {
-    "2026-12-24": [
-      "みれい",
-      "ふうな",
-      "かぐや",
-      "みおか",
-      "えみ",
-      "れな",
-      "れあ",
-      "のどか",
-      "みなみ",
-      "るい",
-      "もも",
-      "ぽめ",
-      "さき"
-    ],
     "2026-12-25": [
       "かぐや",
       "ゆか",
@@ -224,6 +184,7 @@
     ],
     "2026-12-28": [],
     "2026-12-29": [],
-    "2026-12-30": []
+    "2026-12-30": [],
+    "2026-12-31": []
   }
 }

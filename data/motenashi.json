@@ -1,15 +1,15 @@
 {
   "shop": "Motenashi",
   "region": "多摩",
-  "updated_at": "2026-12-24T22:50:15+09:00",
+  "updated_at": "2026-12-25T10:27:46+09:00",
   "dates": [
-    "2026-12-24",
     "2026-12-25",
     "2026-12-26",
     "2026-12-27",
     "2026-12-28",
     "2026-12-29",
-    "2026-12-30"
+    "2026-12-30",
+    "2026-12-31"
   ],
   "therapists": [
     {
@@ -43,11 +43,6 @@
       "url": "https://motenashi-esthe.com/therapists/78/"
     },
     {
-      "name": "天使えり",
-      "area": "",
-      "url": "https://motenashi-esthe.com/therapists/25/"
-    },
-    {
       "name": "天野すい",
       "area": "",
       "url": "https://motenashi-esthe.com/therapists/17/"
@@ -78,19 +73,9 @@
       "url": "https://motenashi-esthe.com/therapists/31/"
     },
     {
-      "name": "成宮さとみ",
-      "area": "",
-      "url": "https://motenashi-esthe.com/therapists/44/"
-    },
-    {
       "name": "日向なつ",
       "area": "",
       "url": "https://motenashi-esthe.com/therapists/30/"
-    },
-    {
-      "name": "星崎くるみ",
-      "area": "",
-      "url": "https://motenashi-esthe.com/therapists/55/"
     },
     {
       "name": "望月あんな",
@@ -136,11 +121,6 @@
       "name": "森川みさき",
       "area": "",
       "url": "https://motenashi-esthe.com/therapists/33/"
-    },
-    {
-      "name": "榊いちる",
-      "area": "",
-      "url": "https://motenashi-esthe.com/therapists/14/"
     },
     {
       "name": "水川めい",
@@ -258,11 +238,6 @@
       "url": "https://motenashi-esthe.com/therapists/13/"
     },
     {
-      "name": "葉山さえ",
-      "area": "",
-      "url": "https://motenashi-esthe.com/therapists/45/"
-    },
-    {
       "name": "雛菊あげは",
       "area": "",
       "url": "https://motenashi-esthe.com/therapists/24/"
@@ -284,38 +259,10 @@
     }
   ],
   "schedule": {
-    "2026-12-24": [
-      "生田まな",
-      "日向なつ",
-      "高畑その",
-      "桜庭ゆずは",
-      "沙月ゆいか",
-      "瀬渕まゆ",
-      "胡蝶しのぶ",
-      "朝比奈みゆ",
-      "水野すず",
-      "神谷なえ",
-      "愛川みやの",
-      "森川みさき",
-      "夜空つき",
-      "成宮さとみ",
-      "葉山さえ",
-      "稲波さな",
-      "星崎くるみ",
-      "御門かなえ",
-      "惣流しど",
-      "天使えり",
-      "天野すい",
-      "木島みか"
-    ],
     "2026-12-25": [
-      "涼宮あすか",
       "美月れいか",
-      "御門かなえ",
-      "榊いちる",
       "大島まりあ",
       "日向なつ",
-      "愛川みやの",
       "福原ねる",
       "夜空つき",
       "右京ゆり",
@@ -325,10 +272,12 @@
       "与田みこと",
       "森かなめ",
       "惣流しど",
-      "森川みさき",
+      "涼宮あすか",
+      "愛川みやの",
       "猫田ありす",
-      "小松なお",
-      "木島みか"
+      "森川みさき",
+      "木島みか",
+      "小松なお"
     ],
     "2026-12-26": [
       "花梨ここね",
@@ -389,6 +338,7 @@
     ],
     "2026-12-28": [],
     "2026-12-29": [],
-    "2026-12-30": []
+    "2026-12-30": [],
+    "2026-12-31": []
   }
 }
