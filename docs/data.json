@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T15:38:36+09:00",
+  "generated_at": "2026-12-25T16:45:12+09:00",
   "regions": {
     "神奈川": {
       "therapists": [
@@ -968,45 +968,45 @@
       "schedule": {
         "2026-12-25": {
           "アマテラス横浜::あも": true,
-          "アマテラス横浜::りぼん": true,
-          "アマテラス横浜::きなこ": true,
-          "アマテラス横浜::るな": true,
-          "アマテラス横浜::なお": true,
-          "アマテラス横浜::りま": true,
           "アマテラス横浜::かれん": true,
+          "アマテラス横浜::なお": true,
           "アマテラス横浜::もみじ": true,
+          "アマテラス横浜::りぼん": true,
+          "アマテラス横浜::りま": true,
           "アマテラス横浜::ほむら": true,
-          "アマテラス横浜::みさき": true,
           "アマテラス横浜::れいか": true,
           "アマテラス横浜::かりな": true,
           "アマテラス横浜::あき": true,
           "アマテラス横浜::るる": true,
           "アマテラス横浜::あず": true,
           "アマテラス横浜::ゆりか": true,
+          "アマテラス横浜::るな": true,
           "アマテラス横浜::はなび": true,
+          "アマテラス横浜::みさき": true,
+          "アマテラス横浜::きなこ": true,
           "アマテラス横浜::ひな": true,
           "アマテラス横浜::いおり": true,
           "グリーンアップル::ゆきの": true,
-          "グリーンアップル::みはね": true,
           "グリーンアップル::りりあ": true,
           "グリーンアップル::ひめ": true,
+          "グリーンアップル::みはね": true,
           "グリーンアップル::ゆうみ": true,
           "グリーンアップル::つばさ": true,
           "グリーンアップル::ゆい": true,
           "グリーンアップル::せな": true,
-          "グリーンアップル::みゆ": true,
           "グリーンアップル::かぐら": true,
+          "グリーンアップル::みゆ": true,
           "グリーンアップル::のどか": true,
           "グリーンアップル::まどか": true,
           "グリーンアップル::かりな": true,
           "グリーンアップル::えむ": true,
           "グリーンアップル::すみれ": true,
           "グリーンアップル::みさ": true,
-          "Tigger::ゆい": true,
           "Tigger::かりん": true,
           "Tigger::めぐ": true,
           "Tigger::ありさ": true,
           "Tigger::のあ": true,
+          "Tigger::ゆい": true,
           "Tigger::ゆのん": true,
           "Tigger::あい": true,
           "Tigger::きょう": true,
@@ -2099,6 +2099,13 @@
           "url": "https://estheno-kibun.com/cast/cast-36421/"
         },
         {
+          "key": "エステの気分::かすみ",
+          "name": "かすみ",
+          "area": "不明",
+          "shop": "エステの気分",
+          "url": "https://estheno-kibun.com/cast/cast-2815/"
+        },
+        {
           "key": "エステの気分::かな",
           "name": "かな",
           "area": "不明",
@@ -2113,6 +2120,13 @@
           "url": "https://estheno-kibun.com/cast/cast-33276/"
         },
         {
+          "key": "エステの気分::かれん",
+          "name": "かれん",
+          "area": "不明",
+          "shop": "エステの気分",
+          "url": "https://estheno-kibun.com/cast/cast-3972/"
+        },
+        {
           "key": "エステの気分::きこ",
           "name": "きこ",
           "area": "不明",
@@ -2120,11 +2134,25 @@
           "url": "https://estheno-kibun.com/cast/cast-9322/"
         },
         {
+          "key": "エステの気分::きらり",
+          "name": "きらり",
+          "area": "不明",
+          "shop": "エステの気分",
+          "url": "https://estheno-kibun.com/cast/cast-11593/"
+        },
+        {
           "key": "エステの気分::ここ",
           "name": "ここ",
           "area": "不明",
           "shop": "エステの気分",
           "url": "https://estheno-kibun.com/cast/cast-13309/"
+        },
+        {
+          "key": "エステの気分::こころ",
+          "name": "こころ",
+          "area": "不明",
+          "shop": "エステの気分",
+          "url": "https://estheno-kibun.com/cast/cast-16981/"
         },
         {
           "key": "エステの気分::ことね",
@@ -2169,6 +2197,13 @@
           "url": "https://estheno-kibun.com/cast/cast-11395/"
         },
         {
+          "key": "エステの気分::さとみ",
+          "name": "さとみ",
+          "area": "不明",
+          "shop": "エステの気分",
+          "url": "https://estheno-kibun.com/cast/cast-13381/"
+        },
+        {
           "key": "エステの気分::さや",
           "name": "さや",
           "area": "不明",
@@ -2190,11 +2225,39 @@
           "url": "https://estheno-kibun.com/cast/cast-2872/"
         },
         {
+          "key": "エステの気分::しろ",
+          "name": "しろ",
+          "area": "不明",
+          "shop": "エステの気分",
+          "url": "https://estheno-kibun.com/cast/cast-4665/"
+        },
+        {
+          "key": "エステの気分::すい",
+          "name": "すい",
+          "area": "不明",
+          "shop": "エステの気分",
+          "url": "https://estheno-kibun.com/cast/cast-10335/"
+        },
+        {
           "key": "エステの気分::すず",
           "name": "すず",
           "area": "不明",
           "shop": "エステの気分",
           "url": "https://estheno-kibun.com/cast/cast-10393/"
+        },
+        {
+          "key": "エステの気分::せな",
+          "name": "せな",
+          "area": "不明",
+          "shop": "エステの気分",
+          "url": "https://estheno-kibun.com/cast/cast-13211/"
+        },
+        {
+          "key": "エステの気分::つき",
+          "name": "つき",
+          "area": "不明",
+          "shop": "エステの気分",
+          "url": "https://estheno-kibun.com/cast/cast-4716/"
         },
         {
           "key": "エステの気分::なつ",
@@ -2244,6 +2307,13 @@
           "area": "不明",
           "shop": "エステの気分",
           "url": "https://estheno-kibun.com/cast/cast-3284/"
+        },
+        {
+          "key": "エステの気分::ひかる",
+          "name": "ひかる",
+          "area": "不明",
+          "shop": "エステの気分",
+          "url": "https://estheno-kibun.com/cast/cast-8254/"
         },
         {
           "key": "エステの気分::ひまり",
@@ -2316,11 +2386,25 @@
           "url": "https://estheno-kibun.com/cast/cast-10464/"
         },
         {
+          "key": "エステの気分::みい",
+          "name": "みい",
+          "area": "不明",
+          "shop": "エステの気分",
+          "url": "https://estheno-kibun.com/cast/cast-14255/"
+        },
+        {
           "key": "エステの気分::みき",
           "name": "みき",
           "area": "不明",
           "shop": "エステの気分",
           "url": "https://estheno-kibun.com/cast/cast-2543/"
+        },
+        {
+          "key": "エステの気分::みく",
+          "name": "みく",
+          "area": "不明",
+          "shop": "エステの気分",
+          "url": "https://estheno-kibun.com/cast/cast-2776/"
         },
         {
           "key": "エステの気分::みくり",
@@ -2335,6 +2419,13 @@
           "area": "不明",
           "shop": "エステの気分",
           "url": "https://estheno-kibun.com/cast/cast-28798/"
+        },
+        {
+          "key": "エステの気分::みつき",
+          "name": "みつき",
+          "area": "不明",
+          "shop": "エステの気分",
+          "url": "https://estheno-kibun.com/cast/cast-10116/"
         },
         {
           "key": "エステの気分::みな",
@@ -2372,6 +2463,13 @@
           "url": "https://estheno-kibun.com/cast/cast-7005/"
         },
         {
+          "key": "エステの気分::みれい",
+          "name": "みれい",
+          "area": "不明",
+          "shop": "エステの気分",
+          "url": "https://estheno-kibun.com/cast/cast-3329/"
+        },
+        {
           "key": "エステの気分::めい",
           "name": "めい",
           "area": "不明",
@@ -2386,6 +2484,13 @@
           "url": "https://estheno-kibun.com/cast/2903-2/"
         },
         {
+          "key": "エステの気分::ももな",
+          "name": "ももな",
+          "area": "不明",
+          "shop": "エステの気分",
+          "url": "https://estheno-kibun.com/cast/cast-2976/"
+        },
+        {
           "key": "エステの気分::ゆうな",
           "name": "ゆうな",
           "area": "不明",
@@ -2393,11 +2498,25 @@
           "url": "https://estheno-kibun.com/cast/cast-2694/"
         },
         {
+          "key": "エステの気分::ゆき",
+          "name": "ゆき",
+          "area": "不明",
+          "shop": "エステの気分",
+          "url": "https://estheno-kibun.com/cast/cast-2296/"
+        },
+        {
           "key": "エステの気分::ゆな",
           "name": "ゆな",
           "area": "不明",
           "shop": "エステの気分",
           "url": "https://estheno-kibun.com/cast/cast-2592/"
+        },
+        {
+          "key": "エステの気分::ゆの",
+          "name": "ゆの",
+          "area": "不明",
+          "shop": "エステの気分",
+          "url": "https://estheno-kibun.com/cast/cast-7147/"
         },
         {
           "key": "エステの気分::ゆめ",
@@ -2414,11 +2533,32 @@
           "url": "https://estheno-kibun.com/cast/cast-6872/"
         },
         {
+          "key": "エステの気分::ゆら",
+          "name": "ゆら",
+          "area": "不明",
+          "shop": "エステの気分",
+          "url": "https://estheno-kibun.com/cast/cast-10725/"
+        },
+        {
+          "key": "エステの気分::らな",
+          "name": "らな",
+          "area": "不明",
+          "shop": "エステの気分",
+          "url": "https://estheno-kibun.com/cast/cast-2443/"
+        },
+        {
           "key": "エステの気分::らん",
           "name": "らん",
           "area": "不明",
           "shop": "エステの気分",
           "url": "https://estheno-kibun.com/cast/cast-2933/"
+        },
+        {
+          "key": "エステの気分::りか",
+          "name": "りか",
+          "area": "不明",
+          "shop": "エステの気分",
+          "url": "https://estheno-kibun.com/cast/cast-2810/"
         },
         {
           "key": "エステの気分::りほ",
@@ -2435,6 +2575,20 @@
           "url": "https://estheno-kibun.com/cast/cast-36738/"
         },
         {
+          "key": "エステの気分::りんか",
+          "name": "りんか",
+          "area": "不明",
+          "shop": "エステの気分",
+          "url": "https://estheno-kibun.com/cast/cast-22128/"
+        },
+        {
+          "key": "エステの気分::るい",
+          "name": "るい",
+          "area": "不明",
+          "shop": "エステの気分",
+          "url": "https://estheno-kibun.com/cast/cast-3077/"
+        },
+        {
           "key": "エステの気分::るき",
           "name": "るき",
           "area": "不明",
@@ -2447,6 +2601,13 @@
           "area": "不明",
           "shop": "エステの気分",
           "url": "https://estheno-kibun.com/cast/cast-2272/"
+        },
+        {
+          "key": "エステの気分::れいな",
+          "name": "れいな",
+          "area": "不明",
+          "shop": "エステの気分",
+          "url": "https://estheno-kibun.com/cast/cast-3357/"
         },
         {
           "key": "エステの気分::れな",
@@ -4180,7 +4341,6 @@
           "エステの気分::さや": true,
           "エステの気分::ゆな": true,
           "エステの気分::みなみ": true,
-          "エステの気分::ましろ": true,
           "エステの気分::ゆめ": true,
           "エステの気分::みさ": true,
           "エステの気分::みき": true,
@@ -4196,6 +4356,7 @@
           "エステの気分::あのん": true,
           "エステの気分::もも": true,
           "エステの気分::りりあ": true,
+          "エステの気分::ましろ": true,
           "LINDA SPA::一条かえで": true,
           "LINDA SPA::及川さくら": true,
           "LINDA SPA::和久井なゆ": true,
@@ -4251,7 +4412,6 @@
           "NEW+PLUS::三上もも": true,
           "NEW+PLUS::木かなの": true,
           "ウサじょ学園::かぐや": true,
-          "ウサじょ学園::ゆか": true,
           "ウサじょ学園::みなみ": true,
           "ウサじょ学園::さら": true,
           "ウサじょ学園::せり": true,
@@ -4262,20 +4422,21 @@
           "ウサじょ学園::ねね": true,
           "ウサじょ学園::みずき": true,
           "ウサじょ学園::りお": true,
-          "UNICON::及川まお": true,
-          "UNICON::馨みさき": true,
+          "ウサじょ学園::ゆか": true,
           "UNICON::穂波みなこ": true,
+          "UNICON::及川まお": true,
           "UNICON::春瀬みら": true,
           "UNICON::咲真じゅり": true,
           "UNICON::斉藤りあ": true,
           "UNICON::谷口らな": true,
           "UNICON::猫田ふゆ": true,
-          "UNICON::遥かなた": true,
-          "UNICON::小川あい": true,
+          "UNICON::馨みさき": true,
           "UNICON::神楽りぼん": true,
+          "UNICON::遥かなた": true,
           "UNICON::朝比奈すい": true,
           "UNICON::藤間みき": true,
-          "UNICON::夢咲みあ": true
+          "UNICON::夢咲みあ": true,
+          "UNICON::小川あい": true
         },
         "2026-12-26": {
           "アロマモア::夏乃うた": true,
@@ -4467,7 +4628,6 @@
           "UNICON::乙茂内らみ": true
         },
         "2026-12-27": {
-          "アロマモア::四季ひめか": true,
           "アロマモア::花籠りま": true,
           "アロマモア::愛瀬のの": true,
           "アロマモア::麻美りん": true,
@@ -4508,6 +4668,7 @@
           "アロマモア::皆川じゅり": true,
           "アロマモア::花宮いちか": true,
           "アロマモア::早乙女まい": true,
+          "アロマモア::四季ひめか": true,
           "アロマモア::月島えり": true,
           "アロマモア::浜辺さな": true,
           "アロマモア::白羽せいら": true,
@@ -4654,7 +4815,6 @@
           "アロマモア::麻美りん": true,
           "アロマモア::夏乃うた": true,
           "アロマモア::千歳もか": true,
-          "アロマモア::綾瀬ねね": true,
           "アロマモア::森さとみ": true,
           "アロマモア::姫花まな": true,
           "アロマモア::木南ひより": true,
@@ -4666,9 +4826,9 @@
           "アロマモア::三上あかね": true,
           "アロマモア::乙葉くるみ": true,
           "アロマモア::社かぐら": true,
+          "アロマモア::新垣ひかり": true,
           "アロマモア::白雪めい": true,
           "アロマモア::二階堂らん": true,
-          "アロマモア::新垣ひかり": true,
           "アロマモア::星乃もか": true,
           "アロマモア::一ノ瀬みるく": true,
           "アロマモア::椎名あかり": true,
@@ -4700,6 +4860,7 @@
           "アロマモア::阿達れむ": true,
           "アロマモア::神宮れいか": true,
           "アロマモア::四葉かなの": true,
+          "アロマモア::綾瀬ねね": true,
           "アロマモア::日南いろは": true,
           "アロマモア::百瀬りりあ": true,
           "アロマモア::七瀬とあ": true,
@@ -4710,6 +4871,38 @@
           "アロマモア::川口ゆうこ": true,
           "アロマモア::一条えま": true,
           "アロマモア::香坂ゆずは": true,
+          "エステの気分::みき": true,
+          "エステの気分::ゆうな": true,
+          "エステの気分::まい": true,
+          "エステの気分::あすか": true,
+          "エステの気分::みなみ": true,
+          "エステの気分::あのん": true,
+          "エステの気分::すい": true,
+          "エステの気分::ことね": true,
+          "エステの気分::ひまり": true,
+          "エステの気分::れいな": true,
+          "エステの気分::まなつ": true,
+          "エステの気分::みらん": true,
+          "エステの気分::のあ": true,
+          "エステの気分::さくら": true,
+          "エステの気分::わかな": true,
+          "エステの気分::みりあ": true,
+          "エステの気分::まみ": true,
+          "エステの気分::ももな": true,
+          "エステの気分::ゆめ": true,
+          "エステの気分::らな": true,
+          "エステの気分::みれい": true,
+          "エステの気分::まり": true,
+          "エステの気分::りんか": true,
+          "エステの気分::なつ": true,
+          "エステの気分::きらり": true,
+          "エステの気分::さつき": true,
+          "エステの気分::れな": true,
+          "エステの気分::みさ": true,
+          "エステの気分::ここ": true,
+          "エステの気分::しろ": true,
+          "エステの気分::みい": true,
+          "エステの気分::りりあ": true,
           "LINDA SPA::伊藤るな": true,
           "LINDA SPA::神谷すずね": true,
           "LINDA SPA::川中あいる": true,
@@ -4832,12 +5025,12 @@
           "アロマモア::立花るい": true,
           "アロマモア::椛りり": true,
           "アロマモア::桐谷れいな": true,
-          "アロマモア::愛蘭みあ": true,
           "アロマモア::桜下さら": true,
           "アロマモア::天宮ここな": true,
           "アロマモア::天馬ふう": true,
           "アロマモア::佐倉ゆずき": true,
           "アロマモア::皆川じゅり": true,
+          "アロマモア::愛蘭みあ": true,
           "アロマモア::南沢ほの": true,
           "アロマモア::花宮いちか": true,
           "アロマモア::星乃もか": true,
@@ -4858,6 +5051,37 @@
           "アロマモア::環みお": true,
           "アロマモア::本城まゆ": true,
           "アロマモア::有村りお": true,
+          "エステの気分::ありす": true,
+          "エステの気分::かえで": true,
+          "エステの気分::ひかる": true,
+          "エステの気分::あすか": true,
+          "エステの気分::ねね": true,
+          "エステの気分::みなみ": true,
+          "エステの気分::まる": true,
+          "エステの気分::ことね": true,
+          "エステの気分::もも": true,
+          "エステの気分::かすみ": true,
+          "エステの気分::まなつ": true,
+          "エステの気分::まや": true,
+          "エステの気分::らん": true,
+          "エステの気分::つき": true,
+          "エステの気分::りほ": true,
+          "エステの気分::みくり": true,
+          "エステの気分::ふう": true,
+          "エステの気分::わかな": true,
+          "エステの気分::まみ": true,
+          "エステの気分::みつき": true,
+          "エステの気分::るい": true,
+          "エステの気分::かほ": true,
+          "エステの気分::ゆら": true,
+          "エステの気分::ゆき": true,
+          "エステの気分::らな": true,
+          "エステの気分::きこ": true,
+          "エステの気分::すず": true,
+          "エステの気分::かれん": true,
+          "エステの気分::ななせ": true,
+          "エステの気分::るる": true,
+          "エステの気分::ここ": true,
           "LINDA SPA::一条かえで": true,
           "LINDA SPA::有森りら": true,
           "LINDA SPA::五十嵐ゆり": true,
@@ -4989,6 +5213,38 @@
           "アロマモア::環みお": true,
           "アロマモア::本城まゆ": true,
           "アロマモア::一条えま": true,
+          "エステの気分::ありす": true,
+          "エステの気分::かえで": true,
+          "エステの気分::さや": true,
+          "エステの気分::ゆな": true,
+          "エステの気分::ゆうな": true,
+          "エステの気分::まい": true,
+          "エステの気分::あすか": true,
+          "エステの気分::みなみ": true,
+          "エステの気分::まる": true,
+          "エステの気分::ことね": true,
+          "エステの気分::ひまり": true,
+          "エステの気分::みらん": true,
+          "エステの気分::まや": true,
+          "エステの気分::うみ": true,
+          "エステの気分::あいな": true,
+          "エステの気分::りほ": true,
+          "エステの気分::ふう": true,
+          "エステの気分::さくら": true,
+          "エステの気分::みりあ": true,
+          "エステの気分::まみ": true,
+          "エステの気分::りか": true,
+          "エステの気分::みれい": true,
+          "エステの気分::きこ": true,
+          "エステの気分::なつ": true,
+          "エステの気分::きらり": true,
+          "エステの気分::さつき": true,
+          "エステの気分::ななせ": true,
+          "エステの気分::みく": true,
+          "エステの気分::ここ": true,
+          "エステの気分::こころ": true,
+          "エステの気分::せな": true,
+          "エステの気分::さとみ": true,
           "LINDA SPA::伊藤るな": true,
           "LINDA SPA::神谷すずね": true,
           "LINDA SPA::一条かえで": true,
@@ -5068,6 +5324,13 @@
           "UNICON::桜華ひな": true
         },
         "2026-12-31": {
+          "エステの気分::ありす": true,
+          "エステの気分::みなみ": true,
+          "エステの気分::あのん": true,
+          "エステの気分::ゆの": true,
+          "エステの気分::さくら": true,
+          "エステの気分::ゆめ": true,
+          "エステの気分::こころ": true,
           "LINDA SPA::天野るな": true,
           "LINDA SPA::保科くりす": true,
           "LINDA SPA::本郷りいさ": true,
@@ -5862,23 +6125,22 @@
           "Disini::野村": true,
           "Disini::神崎": true,
           "Disini::天海": true,
-          "Disini::大沢": true,
           "Disini::愛瀬": true,
           "Disini::小野寺": true,
           "Disini::河野": true,
           "Motenashi::大島まりあ": true,
-          "Motenashi::夜空つき": true,
           "Motenashi::日向なつ": true,
-          "Motenashi::美月れいか": true,
           "Motenashi::沙月ゆいか": true,
           "Motenashi::右京ゆり": true,
           "Motenashi::白鳥せな": true,
           "Motenashi::如月あん": true,
           "Motenashi::与田みこと": true,
+          "Motenashi::夜空つき": true,
           "Motenashi::森かなめ": true,
           "Motenashi::惣流しど": true,
-          "Motenashi::涼宮あすか": true,
           "Motenashi::愛川みやの": true,
+          "Motenashi::美月れいか": true,
+          "Motenashi::涼宮あすか": true,
           "Motenashi::猫田ありす": true,
           "Motenashi::森川みさき": true,
           "Motenashi::木島みか": true,
@@ -6546,7 +6808,7 @@
         {
           "key": "Queendom::東雲けい",
           "name": "東雲けい",
-          "area": "大宮",
+          "area": "川越",
           "shop": "Queendom",
           "url": ""
         },
@@ -6670,7 +6932,6 @@
           "Offsuit::営業時間のご案内": true,
           "Offsuit::流川　るな": true,
           "Offsuit::桜羽　もも": true,
-          "Offsuit::水嶋　あおい": true,
           "Offsuit::前田　せな": true,
           "Offsuit::野田　りん": true,
           "Offsuit::相原　しの": true,
@@ -6680,6 +6941,7 @@
           "Offsuit::高比良　いずみ": true,
           "Offsuit::桃瀬　えれな": true,
           "Offsuit::瀬名 いおり": true,
+          "Offsuit::水嶋　あおい": true,
           "Offsuit::駒月　みらん": true,
           "Offsuit::篠崎　りあ": true,
           "Offsuit::綾瀬　りな": true,
@@ -6689,8 +6951,8 @@
           "Offsuit::結城　みおん": true,
           "Offsuit::真鍋　りりか": true,
           "Offsuit::花葉　ひな": true,
-          "Queendom::浜辺るみ": true,
           "Queendom::芹沢じゅり": true,
+          "Queendom::浜辺るみ": true,
           "Queendom::城之内まふゆ": true,
           "Queendom::天宮れん": true,
           "Queendom::七瀬まむ": true,
@@ -7201,21 +7463,20 @@
       ],
       "schedule": {
         "2026-12-25": {
-          "ささやき::御子柴むぎ": true,
           "ささやき::月青ひすい": true,
           "ささやき::二宮しんり": true,
           "ささやき::如月あん": true,
           "ささやき::秋山れんか": true,
           "ささやき::龍宮もか": true,
+          "ささやき::御子柴むぎ": true,
           "ささやき::三浦わかな": true,
           "ささやき::白金れいな": true,
-          "ささやき::南あや": true,
           "ささやき::一色ももか": true,
+          "ささやき::南あや": true,
           "ささやき::九条かよ": true,
           "ささやき::姫坂のあ": true,
           "ささやき::美谷さや": true,
           "ささやき::水無月ゆめ": true,
-          "ささやき::瀬川こと": true,
           "ささやき::夏目りく": true,
           "ささやき::愛染あみ": true,
           "ささやき::須藤みさ": true

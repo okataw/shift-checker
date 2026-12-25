@@ -1,7 +1,7 @@
 {
   "shop": "エステの気分",
   "region": "東京",
-  "updated_at": "2026-12-25T15:34:03+09:00",
+  "updated_at": "2026-12-25T16:40:32+09:00",
   "dates": [
     "2026-12-25",
     "2026-12-26",
@@ -63,6 +63,11 @@
       "url": "https://estheno-kibun.com/cast/cast-36421/"
     },
     {
+      "name": "かすみ",
+      "area": "不明",
+      "url": "https://estheno-kibun.com/cast/cast-2815/"
+    },
+    {
       "name": "かな",
       "area": "不明",
       "url": "https://estheno-kibun.com/cast/cast-2698/"
@@ -73,14 +78,29 @@
       "url": "https://estheno-kibun.com/cast/cast-33276/"
     },
     {
+      "name": "かれん",
+      "area": "不明",
+      "url": "https://estheno-kibun.com/cast/cast-3972/"
+    },
+    {
       "name": "きこ",
       "area": "不明",
       "url": "https://estheno-kibun.com/cast/cast-9322/"
     },
     {
+      "name": "きらり",
+      "area": "不明",
+      "url": "https://estheno-kibun.com/cast/cast-11593/"
+    },
+    {
       "name": "ここ",
       "area": "不明",
       "url": "https://estheno-kibun.com/cast/cast-13309/"
+    },
+    {
+      "name": "こころ",
+      "area": "不明",
+      "url": "https://estheno-kibun.com/cast/cast-16981/"
     },
     {
       "name": "ことね",
@@ -113,6 +133,11 @@
       "url": "https://estheno-kibun.com/cast/cast-11395/"
     },
     {
+      "name": "さとみ",
+      "area": "不明",
+      "url": "https://estheno-kibun.com/cast/cast-13381/"
+    },
+    {
       "name": "さや",
       "area": "不明",
       "url": "https://estheno-kibun.com/cast/cast-2526/"
@@ -128,9 +153,29 @@
       "url": "https://estheno-kibun.com/cast/cast-2872/"
     },
     {
+      "name": "しろ",
+      "area": "不明",
+      "url": "https://estheno-kibun.com/cast/cast-4665/"
+    },
+    {
+      "name": "すい",
+      "area": "不明",
+      "url": "https://estheno-kibun.com/cast/cast-10335/"
+    },
+    {
       "name": "すず",
       "area": "不明",
       "url": "https://estheno-kibun.com/cast/cast-10393/"
+    },
+    {
+      "name": "せな",
+      "area": "不明",
+      "url": "https://estheno-kibun.com/cast/cast-13211/"
+    },
+    {
+      "name": "つき",
+      "area": "不明",
+      "url": "https://estheno-kibun.com/cast/cast-4716/"
     },
     {
       "name": "なつ",
@@ -166,6 +211,11 @@
       "name": "のん",
       "area": "不明",
       "url": "https://estheno-kibun.com/cast/cast-3284/"
+    },
+    {
+      "name": "ひかる",
+      "area": "不明",
+      "url": "https://estheno-kibun.com/cast/cast-8254/"
     },
     {
       "name": "ひまり",
@@ -218,9 +268,19 @@
       "url": "https://estheno-kibun.com/cast/cast-10464/"
     },
     {
+      "name": "みい",
+      "area": "不明",
+      "url": "https://estheno-kibun.com/cast/cast-14255/"
+    },
+    {
       "name": "みき",
       "area": "不明",
       "url": "https://estheno-kibun.com/cast/cast-2543/"
+    },
+    {
+      "name": "みく",
+      "area": "不明",
+      "url": "https://estheno-kibun.com/cast/cast-2776/"
     },
     {
       "name": "みくり",
@@ -231,6 +291,11 @@
       "name": "みさ",
       "area": "不明",
       "url": "https://estheno-kibun.com/cast/cast-28798/"
+    },
+    {
+      "name": "みつき",
+      "area": "不明",
+      "url": "https://estheno-kibun.com/cast/cast-10116/"
     },
     {
       "name": "みな",
@@ -258,6 +323,11 @@
       "url": "https://estheno-kibun.com/cast/cast-7005/"
     },
     {
+      "name": "みれい",
+      "area": "不明",
+      "url": "https://estheno-kibun.com/cast/cast-3329/"
+    },
+    {
       "name": "めい",
       "area": "不明",
       "url": "https://estheno-kibun.com/cast/cast-7078/"
@@ -268,14 +338,29 @@
       "url": "https://estheno-kibun.com/cast/2903-2/"
     },
     {
+      "name": "ももな",
+      "area": "不明",
+      "url": "https://estheno-kibun.com/cast/cast-2976/"
+    },
+    {
       "name": "ゆうな",
       "area": "不明",
       "url": "https://estheno-kibun.com/cast/cast-2694/"
     },
     {
+      "name": "ゆき",
+      "area": "不明",
+      "url": "https://estheno-kibun.com/cast/cast-2296/"
+    },
+    {
       "name": "ゆな",
       "area": "不明",
       "url": "https://estheno-kibun.com/cast/cast-2592/"
+    },
+    {
+      "name": "ゆの",
+      "area": "不明",
+      "url": "https://estheno-kibun.com/cast/cast-7147/"
     },
     {
       "name": "ゆめ",
@@ -288,9 +373,24 @@
       "url": "https://estheno-kibun.com/cast/cast-6872/"
     },
     {
+      "name": "ゆら",
+      "area": "不明",
+      "url": "https://estheno-kibun.com/cast/cast-10725/"
+    },
+    {
+      "name": "らな",
+      "area": "不明",
+      "url": "https://estheno-kibun.com/cast/cast-2443/"
+    },
+    {
       "name": "らん",
       "area": "不明",
       "url": "https://estheno-kibun.com/cast/cast-2933/"
+    },
+    {
+      "name": "りか",
+      "area": "不明",
+      "url": "https://estheno-kibun.com/cast/cast-2810/"
     },
     {
       "name": "りほ",
@@ -303,6 +403,16 @@
       "url": "https://estheno-kibun.com/cast/cast-36738/"
     },
     {
+      "name": "りんか",
+      "area": "不明",
+      "url": "https://estheno-kibun.com/cast/cast-22128/"
+    },
+    {
+      "name": "るい",
+      "area": "不明",
+      "url": "https://estheno-kibun.com/cast/cast-3077/"
+    },
+    {
       "name": "るき",
       "area": "不明",
       "url": "https://estheno-kibun.com/cast/cast-3141/"
@@ -311,6 +421,11 @@
       "name": "るる",
       "area": "不明",
       "url": "https://estheno-kibun.com/cast/cast-2272/"
+    },
+    {
+      "name": "れいな",
+      "area": "不明",
+      "url": "https://estheno-kibun.com/cast/cast-3357/"
     },
     {
       "name": "れな",
@@ -330,7 +445,6 @@
       "さや",
       "ゆな",
       "みなみ",
-      "ましろ",
       "ゆめ",
       "みさ",
       "みき",
@@ -345,7 +459,8 @@
       "すず",
       "あのん",
       "もも",
-      "りりあ"
+      "りりあ",
+      "ましろ"
     ],
     "2026-12-26": [
       "ありす",
@@ -417,9 +532,115 @@
       "なみ",
       "ゆゆ"
     ],
-    "2026-12-28": [],
-    "2026-12-29": [],
-    "2026-12-30": [],
-    "2026-12-31": []
+    "2026-12-28": [
+      "みき",
+      "ゆうな",
+      "まい",
+      "あすか",
+      "みなみ",
+      "あのん",
+      "すい",
+      "ことね",
+      "ひまり",
+      "れいな",
+      "まなつ",
+      "みらん",
+      "のあ",
+      "さくら",
+      "わかな",
+      "みりあ",
+      "まみ",
+      "ももな",
+      "ゆめ",
+      "らな",
+      "みれい",
+      "まり",
+      "りんか",
+      "なつ",
+      "きらり",
+      "さつき",
+      "れな",
+      "みさ",
+      "ここ",
+      "しろ",
+      "みい",
+      "りりあ"
+    ],
+    "2026-12-29": [
+      "ありす",
+      "かえで",
+      "ひかる",
+      "あすか",
+      "ねね",
+      "みなみ",
+      "まる",
+      "ことね",
+      "もも",
+      "かすみ",
+      "まなつ",
+      "まや",
+      "らん",
+      "つき",
+      "りほ",
+      "みくり",
+      "ふう",
+      "わかな",
+      "まみ",
+      "みつき",
+      "るい",
+      "かほ",
+      "ゆら",
+      "ゆき",
+      "らな",
+      "きこ",
+      "すず",
+      "かれん",
+      "ななせ",
+      "るる",
+      "ここ"
+    ],
+    "2026-12-30": [
+      "ありす",
+      "かえで",
+      "さや",
+      "ゆな",
+      "ゆうな",
+      "まい",
+      "あすか",
+      "みなみ",
+      "まる",
+      "ことね",
+      "ひまり",
+      "みらん",
+      "まや",
+      "うみ",
+      "あいな",
+      "りほ",
+      "ふう",
+      "さくら",
+      "みりあ",
+      "まみ",
+      "りか",
+      "みれい",
+      "きこ",
+      "なつ",
+      "きらり",
+      "さつき",
+      "ななせ",
+      "みく",
+      "ここ",
+      "こころ",
+      "せな",
+      "さとみ"
+    ],
+    "2026-12-31": [
+      "ありす",
+      "みなみ",
+      "あのん",
+      "ゆの",
+      "さくら",
+      "ゆめ",
+      "こころ"
+    ]
   }
 }
