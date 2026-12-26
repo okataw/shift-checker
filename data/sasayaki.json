@@ -1,7 +1,7 @@
 {
   "shop": "ささやき",
   "region": "千葉",
-  "updated_at": "2026-12-26T12:12:09+09:00",
+  "updated_at": "2026-12-26T16:11:26+09:00",
   "dates": [
     "2026-12-26",
     "2026-12-27",
@@ -78,16 +78,6 @@
       "url": "https://sasayaku-esthe.com/therapists/72/"
     },
     {
-      "name": "吉田えな",
-      "area": "北千住",
-      "url": "https://sasayaku-esthe.com/therapists/7/"
-    },
-    {
-      "name": "四葉おんぷ",
-      "area": "柏",
-      "url": "https://sasayaku-esthe.com/therapists/63/"
-    },
-    {
       "name": "夏目りく",
       "area": "柏",
       "url": "https://sasayaku-esthe.com/therapists/321/"
@@ -121,11 +111,6 @@
       "name": "小春うさぎ",
       "area": "北千住",
       "url": "https://sasayaku-esthe.com/therapists/13/"
-    },
-    {
-      "name": "小野田ゆら",
-      "area": "北千住",
-      "url": "https://sasayaku-esthe.com/therapists/3/"
     },
     {
       "name": "岡咲まき",
@@ -263,11 +248,6 @@
       "url": "https://sasayaku-esthe.com/therapists/65/"
     },
     {
-      "name": "瀬川こと",
-      "area": "柏",
-      "url": "https://sasayaku-esthe.com/therapists/98/"
-    },
-    {
       "name": "琴音めい",
       "area": "北千住",
       "url": "https://sasayaku-esthe.com/therapists/34/"
@@ -333,11 +313,6 @@
       "url": "https://sasayaku-esthe.com/therapists/83/"
     },
     {
-      "name": "花村ここね",
-      "area": "柏",
-      "url": "https://sasayaku-esthe.com/therapists/69/"
-    },
-    {
       "name": "茅野きく",
       "area": "北千住",
       "url": "https://sasayaku-esthe.com/therapists/23/"
@@ -368,11 +343,6 @@
       "url": "https://sasayaku-esthe.com/therapists/88/"
     },
     {
-      "name": "霞ゆうき",
-      "area": "北千住",
-      "url": "https://sasayaku-esthe.com/therapists/56/"
-    },
-    {
       "name": "須藤みさ",
       "area": "柏",
       "url": "https://sasayaku-esthe.com/therapists/103/"
@@ -395,13 +365,11 @@
   ],
   "schedule": {
     "2026-12-26": [
-      "福原みこと",
-      "小宮もな",
-      "春ことは",
-      "夜野はづき",
-      "今野さつき",
       "茅野きく",
+      "如月あん",
+      "今野さつき",
       "望月りな",
+      "春ことは",
       "白石あゆ",
       "神楽そら",
       "雪乃れん",
@@ -413,11 +381,7 @@
       "東雲なの",
       "月青ひすい",
       "三浦わかな",
-      "花村ここね",
       "茉白ひびき",
-      "瀬川こと",
-      "雅そあ",
-      "四葉おんぷ",
       "羽衣すず"
     ],
     "2026-12-27": [
@@ -450,7 +414,6 @@
     ],
     "2026-12-28": [
       "九十九るる",
-      "霞ゆうき",
       "小春うさぎ",
       "茅野きく",
       "田中あいこ",
@@ -484,15 +447,12 @@
       "六花むう",
       "岡咲まき",
       "花宮める",
-      "霞ゆうき",
-      "小野田ゆら",
       "小春うさぎ",
       "鏡花あやめ",
       "茅野きく",
       "神楽そら",
       "小宮もな",
       "恋宵るな",
-      "吉田えな",
       "夢咲ふう",
       "白石あゆ",
       "湊みらい",
@@ -516,12 +476,12 @@
     ],
     "2026-12-30": [
       "浜崎せいら",
+      "神楽そら",
       "如月あん",
       "六花むう",
       "福原みこと",
       "今野さつき",
       "江黒あんな",
-      "霞ゆうき",
       "佐山ひおり",
       "日向なつ",
       "御子柴むぎ",
@@ -548,7 +508,6 @@
     "2026-12-31": [
       "春ことは",
       "如月あん",
-      "霞ゆうき",
       "六花むう",
       "白羽りこ",
       "新山れな",

@@ -1,7 +1,7 @@
 {
   "shop": "ウサじょ学園",
   "region": "東京",
-  "updated_at": "2026-12-26T10:17:54+09:00",
+  "updated_at": "2026-12-26T16:06:29+09:00",
   "dates": [
     "2026-12-26",
     "2026-12-27",
@@ -21,6 +21,11 @@
       "name": "あき",
       "area": "不明",
       "url": "https://usajyo-gakuen.com/cast/cast-48429/"
+    },
+    {
+      "name": "あのん",
+      "area": "不明",
+      "url": "https://usajyo-gakuen.com/cast/cast-52137/"
     },
     {
       "name": "あむ",
@@ -48,6 +53,16 @@
       "url": "https://usajyo-gakuen.com/cast/cast-2522/"
     },
     {
+      "name": "さら",
+      "area": "不明",
+      "url": "https://usajyo-gakuen.com/cast/cast-2597/"
+    },
+    {
+      "name": "せり",
+      "area": "不明",
+      "url": "https://usajyo-gakuen.com/cast/cast-49564/"
+    },
+    {
       "name": "ねね",
       "area": "不明",
       "url": "https://usajyo-gakuen.com/cast/cast-47757/"
@@ -71,6 +86,16 @@
       "name": "ふうな",
       "area": "不明",
       "url": "https://usajyo-gakuen.com/cast/cast-54787/"
+    },
+    {
+      "name": "べあ",
+      "area": "不明",
+      "url": "https://usajyo-gakuen.com/cast/cast-4202/"
+    },
+    {
+      "name": "ましろ",
+      "area": "不明",
+      "url": "https://usajyo-gakuen.com/cast/cast-2927/"
     },
     {
       "name": "みいの",
@@ -103,9 +128,44 @@
       "url": "https://usajyo-gakuen.com/cast/cast-49521/"
     },
     {
+      "name": "むぎ",
+      "area": "不明",
+      "url": "https://usajyo-gakuen.com/cast/cast-50259/"
+    },
+    {
+      "name": "もも",
+      "area": "不明",
+      "url": "https://usajyo-gakuen.com/cast/cast-51014/"
+    },
+    {
+      "name": "もゆ",
+      "area": "不明",
+      "url": "https://usajyo-gakuen.com/cast/cast-4155/"
+    },
+    {
+      "name": "ゆか",
+      "area": "不明",
+      "url": "https://usajyo-gakuen.com/cast/cast-50974/"
+    },
+    {
+      "name": "ゆらら",
+      "area": "不明",
+      "url": "https://usajyo-gakuen.com/cast/cast-50015/"
+    },
+    {
       "name": "りお",
       "area": "不明",
       "url": "https://usajyo-gakuen.com/cast/cast-52313/"
+    },
+    {
+      "name": "るい",
+      "area": "不明",
+      "url": "https://usajyo-gakuen.com/cast/cast-3208/"
+    },
+    {
+      "name": "れな",
+      "area": "不明",
+      "url": "https://usajyo-gakuen.com/cast/cast-4210/"
     },
     {
       "name": "れの",
@@ -143,10 +203,64 @@
       "のどか",
       "みずき"
     ],
-    "2026-12-28": [],
-    "2026-12-29": [],
-    "2026-12-30": [],
-    "2026-12-31": [],
-    "2027-01-01": []
+    "2026-12-28": [
+      "かぐや",
+      "れの",
+      "あのん",
+      "ゆか",
+      "るい",
+      "みなみ",
+      "ましろ",
+      "こゆん",
+      "もも",
+      "のどか",
+      "あかね",
+      "あむ",
+      "みおか",
+      "もゆ"
+    ],
+    "2026-12-29": [
+      "みいの",
+      "みう",
+      "ゆらら",
+      "あき",
+      "みおか",
+      "あかね",
+      "みな",
+      "あむ",
+      "のどか",
+      "べあ",
+      "さくな",
+      "ひなの"
+    ],
+    "2026-12-30": [
+      "みいの",
+      "さら",
+      "ひなの",
+      "あき",
+      "せり",
+      "ねね",
+      "みずき",
+      "ましろ",
+      "あむ",
+      "みなみ",
+      "みな",
+      "もゆ",
+      "れな",
+      "もも"
+    ],
+    "2026-12-31": [
+      "もも",
+      "むぎ",
+      "せり",
+      "れな"
+    ],
+    "2027-01-01": [
+      "かぐや",
+      "もも",
+      "みおか",
+      "のどか",
+      "えみ"
+    ]
   }
 }

@@ -1,7 +1,7 @@
 {
   "shop": "Disini",
   "region": "多摩",
-  "updated_at": "2026-12-26T12:09:25+09:00",
+  "updated_at": "2026-12-26T16:08:53+09:00",
   "dates": [
     "2026-12-26",
     "2026-12-27",
@@ -16,6 +16,11 @@
       "name": "中山",
       "area": "",
       "url": "https://disini.jp/profile_46.html"
+    },
+    {
+      "name": "久水",
+      "area": "",
+      "url": "https://disini.jp/profile_43.html"
     },
     {
       "name": "佐々岡",
@@ -48,9 +53,24 @@
       "url": "https://disini.jp/profile_34.html"
     },
     {
+      "name": "小野寺",
+      "area": "",
+      "url": "https://disini.jp/profile_12.html"
+    },
+    {
+      "name": "山瀬",
+      "area": "",
+      "url": "https://disini.jp/profile_90.html"
+    },
+    {
       "name": "市川",
       "area": "",
       "url": "https://disini.jp/profile_82.html"
+    },
+    {
+      "name": "影山",
+      "area": "",
+      "url": "https://disini.jp/profile_17.html"
     },
     {
       "name": "愛瀬",
@@ -63,6 +83,16 @@
       "url": "https://disini.jp/profile_66.html"
     },
     {
+      "name": "東条",
+      "area": "",
+      "url": "https://disini.jp/profile_94.html"
+    },
+    {
+      "name": "永野",
+      "area": "",
+      "url": "https://disini.jp/profile_77.html"
+    },
+    {
       "name": "池上",
       "area": "",
       "url": "https://disini.jp/profile_39.html"
@@ -73,9 +103,24 @@
       "url": "https://disini.jp/profile_72.html"
     },
     {
+      "name": "浅倉",
+      "area": "",
+      "url": "https://disini.jp/profile_7.html"
+    },
+    {
+      "name": "熊森",
+      "area": "",
+      "url": "https://disini.jp/profile_23.html"
+    },
+    {
       "name": "矢野",
       "area": "",
       "url": "https://disini.jp/profile_31.html"
+    },
+    {
+      "name": "石山",
+      "area": "",
+      "url": "https://disini.jp/profile_44.html"
     },
     {
       "name": "美月",
@@ -83,9 +128,19 @@
       "url": "https://disini.jp/profile_45.html"
     },
     {
+      "name": "藤間",
+      "area": "",
+      "url": "https://disini.jp/profile_35.html"
+    },
+    {
       "name": "野村",
       "area": "",
       "url": "https://disini.jp/profile_32.html"
+    },
+    {
+      "name": "青山",
+      "area": "",
+      "url": "https://disini.jp/profile_38.html"
     },
     {
       "name": "香坂",
@@ -106,9 +161,9 @@
       "美月",
       "東出",
       "安西",
-      "愛瀬",
       "佐々岡",
       "大沢",
+      "愛瀬",
       "池上"
     ],
     "2026-12-27": [
@@ -123,9 +178,42 @@
       "矢野",
       "野村"
     ],
-    "2026-12-28": [],
-    "2026-12-29": [],
-    "2026-12-30": [],
+    "2026-12-28": [
+      "久水",
+      "永野",
+      "美月",
+      "浅倉",
+      "青山",
+      "天海",
+      "藤間",
+      "熊森",
+      "小野寺",
+      "山瀬"
+    ],
+    "2026-12-29": [
+      "久水",
+      "中山",
+      "美月",
+      "安西",
+      "黒澤",
+      "天海",
+      "愛瀬",
+      "石山",
+      "池上",
+      "市川"
+    ],
+    "2026-12-30": [
+      "大原",
+      "石山",
+      "影山",
+      "野村",
+      "浅倉",
+      "天海",
+      "東条",
+      "熊森",
+      "愛瀬",
+      "藤間"
+    ],
     "2026-12-31": [],
     "2027-01-01": []
   }
