@@ -1,15 +1,15 @@
 {
   "shop": "ウサじょ学園",
   "region": "東京",
-  "updated_at": "2026-12-25T16:40:47+09:00",
+  "updated_at": "2026-12-26T10:17:54+09:00",
   "dates": [
-    "2026-12-25",
     "2026-12-26",
     "2026-12-27",
     "2026-12-28",
     "2026-12-29",
     "2026-12-30",
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-01"
   ],
   "therapists": [
     {
@@ -46,16 +46,6 @@
       "name": "さくな",
       "area": "不明",
       "url": "https://usajyo-gakuen.com/cast/cast-2522/"
-    },
-    {
-      "name": "さら",
-      "area": "不明",
-      "url": "https://usajyo-gakuen.com/cast/cast-2597/"
-    },
-    {
-      "name": "せり",
-      "area": "不明",
-      "url": "https://usajyo-gakuen.com/cast/cast-49564/"
     },
     {
       "name": "ねね",
@@ -113,24 +103,9 @@
       "url": "https://usajyo-gakuen.com/cast/cast-49521/"
     },
     {
-      "name": "もも",
-      "area": "不明",
-      "url": "https://usajyo-gakuen.com/cast/cast-51014/"
-    },
-    {
-      "name": "ゆか",
-      "area": "不明",
-      "url": "https://usajyo-gakuen.com/cast/cast-50974/"
-    },
-    {
       "name": "りお",
       "area": "不明",
       "url": "https://usajyo-gakuen.com/cast/cast-52313/"
-    },
-    {
-      "name": "れあ",
-      "area": "不明",
-      "url": "https://usajyo-gakuen.com/cast/cast-39853/"
     },
     {
       "name": "れの",
@@ -139,20 +114,6 @@
     }
   ],
   "schedule": {
-    "2026-12-25": [
-      "かぐや",
-      "みなみ",
-      "さら",
-      "せり",
-      "れあ",
-      "のどか",
-      "もも",
-      "みおか",
-      "ねね",
-      "みずき",
-      "りお",
-      "ゆか"
-    ],
     "2026-12-26": [
       "みいの",
       "かぐや",
@@ -185,6 +146,7 @@
     "2026-12-28": [],
     "2026-12-29": [],
     "2026-12-30": [],
-    "2026-12-31": []
+    "2026-12-31": [],
+    "2027-01-01": []
   }
 }

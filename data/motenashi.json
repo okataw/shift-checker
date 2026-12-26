@@ -1,26 +1,31 @@
 {
   "shop": "Motenashi",
   "region": "多摩",
-  "updated_at": "2026-12-25T19:46:35+09:00",
+  "updated_at": "2026-12-26T10:20:14+09:00",
   "dates": [
-    "2026-12-25",
     "2026-12-26",
     "2026-12-27",
     "2026-12-28",
     "2026-12-29",
     "2026-12-30",
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-01"
   ],
   "therapists": [
-    {
-      "name": "与田みこと",
-      "area": "",
-      "url": "https://motenashi-esthe.com/therapists/73/"
-    },
     {
       "name": "右京ゆり",
       "area": "",
       "url": "https://motenashi-esthe.com/therapists/63/"
+    },
+    {
+      "name": "四季いちか",
+      "area": "",
+      "url": "https://motenashi-esthe.com/therapists/4/"
+    },
+    {
+      "name": "坂本しおり",
+      "area": "",
+      "url": "https://motenashi-esthe.com/therapists/56/"
     },
     {
       "name": "夜空つき",
@@ -33,11 +38,6 @@
       "url": "https://motenashi-esthe.com/therapists/118/"
     },
     {
-      "name": "大島まりあ",
-      "area": "",
-      "url": "https://motenashi-esthe.com/therapists/78/"
-    },
-    {
       "name": "天野すい",
       "area": "",
       "url": "https://motenashi-esthe.com/therapists/17/"
@@ -48,9 +48,9 @@
       "url": "https://motenashi-esthe.com/therapists/37/"
     },
     {
-      "name": "小松なお",
+      "name": "小野あいの",
       "area": "",
-      "url": "https://motenashi-esthe.com/therapists/22/"
+      "url": "https://motenashi-esthe.com/therapists/18/"
     },
     {
       "name": "御門かなえ",
@@ -68,9 +68,19 @@
       "url": "https://motenashi-esthe.com/therapists/31/"
     },
     {
+      "name": "成宮さとみ",
+      "area": "",
+      "url": "https://motenashi-esthe.com/therapists/44/"
+    },
+    {
       "name": "日向なつ",
       "area": "",
       "url": "https://motenashi-esthe.com/therapists/30/"
+    },
+    {
+      "name": "星崎くるみ",
+      "area": "",
+      "url": "https://motenashi-esthe.com/therapists/55/"
     },
     {
       "name": "望月あんな",
@@ -86,6 +96,11 @@
       "name": "木島みか",
       "area": "",
       "url": "https://motenashi-esthe.com/therapists/54/"
+    },
+    {
+      "name": "木葉るい",
+      "area": "",
+      "url": "https://motenashi-esthe.com/therapists/8/"
     },
     {
       "name": "桃瀬あづき",
@@ -116,6 +131,11 @@
       "name": "森川みさき",
       "area": "",
       "url": "https://motenashi-esthe.com/therapists/33/"
+    },
+    {
+      "name": "榊いちる",
+      "area": "",
+      "url": "https://motenashi-esthe.com/therapists/14/"
     },
     {
       "name": "水川めい",
@@ -203,6 +223,11 @@
       "url": "https://motenashi-esthe.com/therapists/50/"
     },
     {
+      "name": "竹内りえ",
+      "area": "",
+      "url": "https://motenashi-esthe.com/therapists/70/"
+    },
+    {
       "name": "美咲ゆうか",
       "area": "",
       "url": "https://motenashi-esthe.com/therapists/93/"
@@ -228,6 +253,11 @@
       "url": "https://motenashi-esthe.com/therapists/13/"
     },
     {
+      "name": "鏡花あやめ",
+      "area": "",
+      "url": "https://motenashi-esthe.com/therapists/12/"
+    },
+    {
       "name": "青崎あやね",
       "area": "",
       "url": "https://motenashi-esthe.com/therapists/1/"
@@ -244,49 +274,30 @@
     }
   ],
   "schedule": {
-    "2026-12-25": [
-      "右京ゆり",
-      "白鳥せな",
-      "如月あん",
-      "沙月ゆいか",
-      "夜空つき",
-      "森かなめ",
-      "与田みこと",
-      "惣流しど",
-      "日向なつ",
-      "美月れいか",
-      "大島まりあ",
-      "涼宮あすか",
-      "愛川みやの",
-      "猫田ありす",
-      "森川みさき",
-      "木島みか",
-      "小松なお"
-    ],
     "2026-12-26": [
-      "花梨ここね",
-      "神楽さくら",
       "猫田ありす",
+      "木島みか",
+      "愛川みやの",
+      "神楽さくら",
       "桃瀬あづき",
       "涼宮あすか",
-      "神谷なえ",
-      "愛川みやの",
-      "朝比奈みゆ",
-      "水野すず",
       "永井めぐみ",
       "夢乃ゆめ",
       "高畑その",
       "瀬川れあ",
+      "朝比奈みゆ",
       "沙月ゆいか",
       "白鳥せな",
       "惣流しど",
       "森かなめ",
       "胡蝶しのぶ",
-      "水川めい",
+      "水野すず",
+      "神谷なえ",
+      "花梨ここね",
       "美月れいか",
       "夜空つき",
       "瀬渕まゆ",
-      "波多野うい",
+      "水川めい",
       "桜花はるか",
       "美咲ゆうか",
       "花宮かれん",
@@ -300,6 +311,7 @@
       "桃瀬あづき",
       "生田まな",
       "神谷なえ",
+      "小野あいの",
       "高畑その",
       "花梨ここね",
       "永井めぐみ",
@@ -318,9 +330,83 @@
       "白石ひめの",
       "桜井りん"
     ],
-    "2026-12-28": [],
-    "2026-12-29": [],
-    "2026-12-30": [],
-    "2026-12-31": []
+    "2026-12-28": [
+      "成宮さとみ",
+      "四季いちか",
+      "鏡花あやめ",
+      "猫田ありす",
+      "夢乃ゆめ",
+      "花梨ここね",
+      "麻生ちか",
+      "愛川みやの",
+      "日向なつ",
+      "小野あいの",
+      "桜庭ゆずは",
+      "沙月ゆいか",
+      "如月あん",
+      "青崎あやね",
+      "白鳥せな",
+      "星崎くるみ",
+      "夜空つき",
+      "森川みさき",
+      "高畑その",
+      "坂本しおり",
+      "水瀬りり",
+      "天野すい"
+    ],
+    "2026-12-29": [
+      "涼宮あすか",
+      "花梨ここね",
+      "榊いちる",
+      "神楽さくら",
+      "桃瀬あづき",
+      "愛川みやの",
+      "桜庭ゆずは",
+      "日向なつ",
+      "神谷なえ",
+      "天野すい",
+      "小野あいの",
+      "朝比奈みゆ",
+      "沙月ゆいか",
+      "星崎くるみ",
+      "水瀬りり",
+      "如月あん",
+      "麻生ちか",
+      "高畑その",
+      "白鳥せな",
+      "瀬川れあ",
+      "木島みか",
+      "美咲ゆうか",
+      "稲波さな",
+      "白石ひめの"
+    ],
+    "2026-12-30": [
+      "竹内りえ",
+      "神楽さくら",
+      "桃瀬あづき",
+      "永井めぐみ",
+      "木葉るい",
+      "愛川みやの",
+      "夜空つき",
+      "水野すず",
+      "神谷なえ",
+      "森川みさき",
+      "小野あいの",
+      "右京ゆり",
+      "白石ひめの",
+      "坂本しおり",
+      "如月あん",
+      "沙月ゆいか",
+      "瀬渕まゆ",
+      "惣流しど",
+      "猫田ありす",
+      "水瀬りり",
+      "瀬川れあ",
+      "白鳥せな",
+      "桜井りん",
+      "天野すい"
+    ],
+    "2026-12-31": [],
+    "2027-01-01": []
   }
 }
