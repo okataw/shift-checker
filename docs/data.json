@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T16:11:26+09:00",
+  "generated_at": "2026-12-26T16:23:22+09:00",
   "regions": {
     "神奈川": {
       "therapists": [
@@ -982,11 +982,11 @@
       "schedule": {
         "2026-12-26": {
           "アマテラス横浜::のん": true,
-          "アマテラス横浜::はな": true,
           "アマテラス横浜::みさき": true,
           "アマテラス横浜::りのん": true,
           "アマテラス横浜::ねむ": true,
           "アマテラス横浜::りお": true,
+          "アマテラス横浜::はな": true,
           "アマテラス横浜::うみ": true,
           "アマテラス横浜::あず": true,
           "アマテラス横浜::みこと": true,
@@ -994,7 +994,6 @@
           "アマテラス横浜::ゆみ": true,
           "アマテラス横浜::ちなつ": true,
           "アマテラス横浜::かりな": true,
-          "アマテラス横浜::なお": true,
           "アマテラス横浜::みのり": true,
           "アマテラス横浜::れいか": true,
           "アマテラス横浜::ほむら": true,
@@ -1019,7 +1018,6 @@
           "アマテラス横浜::あやな": true,
           "グリーンアップル::みほ": true,
           "グリーンアップル::いちご": true,
-          "グリーンアップル::ここ": true,
           "グリーンアップル::ゆきの": true,
           "グリーンアップル::ぱん": true,
           "グリーンアップル::あいら": true,
@@ -1035,12 +1033,13 @@
           "グリーンアップル::なつき": true,
           "グリーンアップル::みる": true,
           "グリーンアップル::なぎさ": true,
-          "Tigger::のどか": true,
-          "Tigger::のあ": true,
+          "グリーンアップル::ここ": true,
           "Tigger::めぐ": true,
-          "Tigger::ほたる": true,
+          "Tigger::のあ": true,
+          "Tigger::のどか": true,
           "Tigger::天使りん": true,
           "Tigger::きょう": true,
+          "Tigger::ほたる": true,
           "Tigger::ありさ": true,
           "Tigger::ましろ": true,
           "Tigger::しずく": true,
@@ -4412,8 +4411,8 @@
           "ウサじょ学園::みおか": true,
           "ウサじょ学園::さくな": true,
           "ウサじょ学園::ねね": true,
-          "UNICON::水野かな": true,
           "UNICON::桜井りん": true,
+          "UNICON::水野かな": true,
           "UNICON::星乃りの": true,
           "UNICON::渚ふうか": true,
           "UNICON::九条みこと": true,
@@ -6131,8 +6130,8 @@
           "Disini::大沢": true,
           "Disini::愛瀬": true,
           "Disini::池上": true,
-          "Motenashi::木島みか": true,
           "Motenashi::桃瀬あづき": true,
+          "Motenashi::木島みか": true,
           "Motenashi::猫田ありす": true,
           "Motenashi::永井めぐみ": true,
           "Motenashi::夢乃ゆめ": true,
@@ -7854,7 +7853,6 @@
       ],
       "schedule": {
         "2026-12-26": {
-          "ささやき::茅野きく": true,
           "ささやき::如月あん": true,
           "ささやき::今野さつき": true,
           "ささやき::望月りな": true,
