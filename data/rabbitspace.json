@@ -1,7 +1,7 @@
 {
   "shop": "ウサじょ学園",
   "region": "東京",
-  "updated_at": "2026-12-27T14:06:35+09:00",
+  "updated_at": "2026-12-27T16:15:50+09:00",
   "dates": [
     "2026-12-27",
     "2026-12-28",
@@ -158,6 +158,16 @@
       "url": "https://usajyo-gakuen.com/cast/cast-3208/"
     },
     {
+      "name": "るん",
+      "area": "不明",
+      "url": "https://usajyo-gakuen.com/cast/cast-46863/"
+    },
+    {
+      "name": "れあ",
+      "area": "不明",
+      "url": "https://usajyo-gakuen.com/cast/cast-39853/"
+    },
+    {
       "name": "れな",
       "area": "不明",
       "url": "https://usajyo-gakuen.com/cast/cast-4210/"
@@ -242,6 +252,14 @@
       "のどか",
       "えみ"
     ],
-    "2027-01-02": []
+    "2027-01-02": [
+      "もも",
+      "あき",
+      "のどか",
+      "みおか",
+      "るん",
+      "ねね",
+      "れあ"
+    ]
   }
 }
