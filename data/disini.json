@@ -1,15 +1,15 @@
 {
   "shop": "Disini",
   "region": "多摩",
-  "updated_at": "2026-12-26T19:12:16+09:00",
+  "updated_at": "2026-12-27T09:57:27+09:00",
   "dates": [
-    "2026-12-26",
     "2026-12-27",
     "2026-12-28",
     "2026-12-29",
     "2026-12-30",
     "2026-12-31",
-    "2027-01-01"
+    "2027-01-01",
+    "2027-01-02"
   ],
   "therapists": [
     {
@@ -23,24 +23,9 @@
       "url": "https://disini.jp/profile_43.html"
     },
     {
-      "name": "佐々岡",
-      "area": "",
-      "url": "https://disini.jp/profile_18.html"
-    },
-    {
-      "name": "夏川",
-      "area": "",
-      "url": "https://disini.jp/profile_81.html"
-    },
-    {
       "name": "大原",
       "area": "",
       "url": "https://disini.jp/profile_37.html"
-    },
-    {
-      "name": "大沢",
-      "area": "",
-      "url": "https://disini.jp/profile_53.html"
     },
     {
       "name": "天海",
@@ -78,14 +63,24 @@
       "url": "https://disini.jp/profile_40.html"
     },
     {
-      "name": "東出",
+      "name": "手島",
       "area": "",
-      "url": "https://disini.jp/profile_66.html"
+      "url": "https://disini.jp/profile_71.html"
     },
     {
       "name": "東条",
       "area": "",
       "url": "https://disini.jp/profile_94.html"
+    },
+    {
+      "name": "森下",
+      "area": "",
+      "url": "https://disini.jp/profile_11.html"
+    },
+    {
+      "name": "水戸",
+      "area": "",
+      "url": "https://disini.jp/profile_61.html"
     },
     {
       "name": "永野",
@@ -154,18 +149,6 @@
     }
   ],
   "schedule": {
-    "2026-12-26": [
-      "夏川",
-      "大原",
-      "中山",
-      "美月",
-      "東出",
-      "安西",
-      "佐々岡",
-      "大沢",
-      "愛瀬",
-      "池上"
-    ],
     "2026-12-27": [
       "大原",
       "河野",
@@ -215,6 +198,13 @@
       "藤間"
     ],
     "2026-12-31": [],
-    "2027-01-01": []
+    "2027-01-01": [],
+    "2027-01-02": [
+      "石山",
+      "水戸",
+      "手島",
+      "小野寺",
+      "森下"
+    ]
   }
 }
