@@ -1,7 +1,7 @@
 {
   "shop": "エステの気分",
   "region": "東京",
-  "updated_at": "2026-12-28T17:07:29+09:00",
+  "updated_at": "2026-12-28T20:41:00+09:00",
   "dates": [
     "2026-12-28",
     "2026-12-29",
@@ -103,11 +103,6 @@
       "url": "https://estheno-kibun.com/cast/cast-11646/"
     },
     {
-      "name": "こはる",
-      "area": "不明",
-      "url": "https://estheno-kibun.com/cast/cast-8646/"
-    },
-    {
       "name": "さくら",
       "area": "不明",
       "url": "https://estheno-kibun.com/cast/cast-10042/"
@@ -131,11 +126,6 @@
       "name": "しろ",
       "area": "不明",
       "url": "https://estheno-kibun.com/cast/cast-4665/"
-    },
-    {
-      "name": "すい",
-      "area": "不明",
-      "url": "https://estheno-kibun.com/cast/cast-10335/"
     },
     {
       "name": "すず",
@@ -166,11 +156,6 @@
       "name": "なほ",
       "area": "不明",
       "url": "https://estheno-kibun.com/cast/cast-2947/"
-    },
-    {
-      "name": "のあ",
-      "area": "不明",
-      "url": "https://estheno-kibun.com/cast/cast-4085/"
     },
     {
       "name": "のん",
@@ -218,11 +203,6 @@
       "url": "https://estheno-kibun.com/cast/cast-22112/"
     },
     {
-      "name": "まり",
-      "area": "不明",
-      "url": "https://estheno-kibun.com/cast/cast-4598/"
-    },
-    {
       "name": "まりん",
       "area": "不明",
       "url": "https://estheno-kibun.com/cast/cast-6880/"
@@ -233,16 +213,6 @@
       "url": "https://estheno-kibun.com/cast/cast-10464/"
     },
     {
-      "name": "みい",
-      "area": "不明",
-      "url": "https://estheno-kibun.com/cast/cast-14255/"
-    },
-    {
-      "name": "みき",
-      "area": "不明",
-      "url": "https://estheno-kibun.com/cast/cast-2543/"
-    },
-    {
       "name": "みく",
       "area": "不明",
       "url": "https://estheno-kibun.com/cast/cast-2776/"
@@ -251,11 +221,6 @@
       "name": "みくり",
       "area": "不明",
       "url": "https://estheno-kibun.com/cast/cast-8198/"
-    },
-    {
-      "name": "みさ",
-      "area": "不明",
-      "url": "https://estheno-kibun.com/cast/cast-28798/"
     },
     {
       "name": "みつき",
@@ -390,37 +355,22 @@
   ],
   "schedule": {
     "2026-12-28": [
-      "ももな",
-      "わかな",
-      "さくら",
-      "ゆら",
-      "こはる",
-      "るい",
-      "すい",
-      "みさ",
-      "さつき",
-      "まり",
-      "みい",
-      "みき",
-      "ことね",
-      "のあ",
-      "きらり",
       "ゆうな",
       "みなみ",
+      "れいな",
       "ひまり",
       "まなつ",
-      "れな",
-      "れいな",
-      "まみ",
-      "ゆめ",
       "らな",
-      "みれい",
+      "まみ",
       "なつ",
-      "しろ",
-      "りりあ",
+      "みれい",
       "みつき",
       "りんか",
-      "かほ"
+      "ゆめ",
+      "きらり",
+      "れな",
+      "しろ",
+      "りりあ"
     ],
     "2026-12-29": [
       "ありす",
@@ -445,7 +395,6 @@
       "ゆめ",
       "かほ",
       "ゆら",
-      "ゆき",
       "きこ",
       "すず",
       "なつ",
