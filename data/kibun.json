@@ -1,7 +1,7 @@
 {
   "shop": "エステの気分",
   "region": "東京",
-  "updated_at": "2026-12-29T17:20:53+09:00",
+  "updated_at": "2026-12-29T20:10:37+09:00",
   "dates": [
     "2026-12-29",
     "2026-12-30",
@@ -123,11 +123,6 @@
       "url": "https://estheno-kibun.com/cast/cast-2526/"
     },
     {
-      "name": "しろ",
-      "area": "不明",
-      "url": "https://estheno-kibun.com/cast/cast-4665/"
-    },
-    {
       "name": "すず",
       "area": "不明",
       "url": "https://estheno-kibun.com/cast/cast-10393/"
@@ -136,11 +131,6 @@
       "name": "せな",
       "area": "不明",
       "url": "https://estheno-kibun.com/cast/cast-13211/"
-    },
-    {
-      "name": "つき",
-      "area": "不明",
-      "url": "https://estheno-kibun.com/cast/cast-4716/"
     },
     {
       "name": "なつ",
@@ -218,11 +208,6 @@
       "url": "https://estheno-kibun.com/cast/cast-2776/"
     },
     {
-      "name": "みくり",
-      "area": "不明",
-      "url": "https://estheno-kibun.com/cast/cast-8198/"
-    },
-    {
       "name": "みつき",
       "area": "不明",
       "url": "https://estheno-kibun.com/cast/cast-10116/"
@@ -288,19 +273,9 @@
       "url": "https://estheno-kibun.com/cast/cast-2281/"
     },
     {
-      "name": "ゆら",
-      "area": "不明",
-      "url": "https://estheno-kibun.com/cast/cast-10725/"
-    },
-    {
       "name": "らな",
       "area": "不明",
       "url": "https://estheno-kibun.com/cast/cast-2443/"
-    },
-    {
-      "name": "らん",
-      "area": "不明",
-      "url": "https://estheno-kibun.com/cast/cast-2933/"
     },
     {
       "name": "りか",
@@ -341,31 +316,10 @@
       "name": "るる",
       "area": "不明",
       "url": "https://estheno-kibun.com/cast/cast-2272/"
-    },
-    {
-      "name": "わかな",
-      "area": "不明",
-      "url": "https://estheno-kibun.com/cast/cast-2799/"
     }
   ],
   "schedule": {
     "2026-12-29": [
-      "あすか",
-      "かすみ",
-      "わかな",
-      "かほ",
-      "つき",
-      "ななせ",
-      "ゆめ",
-      "ゆら",
-      "ありす",
-      "ここ",
-      "りほ",
-      "ゆな",
-      "るる",
-      "かえで",
-      "みくり",
-      "ことね",
       "まなつ",
       "あのん",
       "もも",
@@ -375,11 +329,9 @@
       "すず",
       "なつ",
       "かれん",
-      "しろ",
       "みらん",
       "りな",
       "ひかる",
-      "らん",
       "みつき"
     ],
     "2026-12-30": [
