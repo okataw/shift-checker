@@ -1,15 +1,15 @@
 {
   "shop": "UNICON",
   "region": "東京",
-  "updated_at": "2026-12-28T20:42:57+09:00",
+  "updated_at": "2026-12-29T12:47:29+09:00",
   "dates": [
-    "2026-12-28",
     "2026-12-29",
     "2026-12-30",
     "2026-12-31",
     "2027-01-01",
     "2027-01-02",
-    "2027-01-03"
+    "2027-01-03",
+    "2027-01-04"
   ],
   "therapists": [
     {
@@ -18,13 +18,8 @@
       "url": "https://unicon-sugamo.com/therapist/56605"
     },
     {
-      "name": "乙茂内らみ",
-      "area": "大塚",
-      "url": "https://unicon-sugamo.com/therapist/82792"
-    },
-    {
       "name": "九条みこと",
-      "area": "大塚",
+      "area": "巣鴨",
       "url": "https://unicon-sugamo.com/therapist/56696"
     },
     {
@@ -38,18 +33,13 @@
       "url": "https://unicon-sugamo.com/therapist/56591"
     },
     {
-      "name": "天月める",
-      "area": "巣鴨",
-      "url": "https://unicon-sugamo.com/therapist/74576"
-    },
-    {
       "name": "天瀬りり",
       "area": "巣鴨",
       "url": "https://unicon-sugamo.com/therapist/82783"
     },
     {
       "name": "小川あい",
-      "area": "巣鴨",
+      "area": "大塚",
       "url": "https://unicon-sugamo.com/therapist/84436"
     },
     {
@@ -93,11 +83,6 @@
       "url": "https://unicon-sugamo.com/therapist/80024"
     },
     {
-      "name": "椎名ひより",
-      "area": "巣鴨",
-      "url": "https://unicon-sugamo.com/therapist/56595"
-    },
-    {
       "name": "椿のぞみ",
       "area": "巣鴨",
       "url": "https://unicon-sugamo.com/therapist/56669"
@@ -109,7 +94,7 @@
     },
     {
       "name": "水瀬さくら",
-      "area": "巣鴨",
+      "area": "大塚",
       "url": "https://unicon-sugamo.com/therapist/56610"
     },
     {
@@ -139,7 +124,7 @@
     },
     {
       "name": "白瀬れな",
-      "area": "巣鴨",
+      "area": "大塚",
       "url": "https://unicon-sugamo.com/therapist/56622"
     },
     {
@@ -148,19 +133,9 @@
       "url": "https://unicon-sugamo.com/therapist/81423"
     },
     {
-      "name": "矢吹せりな",
-      "area": "巣鴨",
-      "url": "https://unicon-sugamo.com/therapist/56683"
-    },
-    {
       "name": "神代くるみ",
       "area": "巣鴨",
       "url": "https://unicon-sugamo.com/therapist/80376"
-    },
-    {
-      "name": "神楽りぼん",
-      "area": "巣鴨",
-      "url": "https://unicon-sugamo.com/therapist/69541"
     },
     {
       "name": "穂波みなこ",
@@ -174,7 +149,7 @@
     },
     {
       "name": "綾瀬まいな",
-      "area": "大塚",
+      "area": "巣鴨",
       "url": "https://unicon-sugamo.com/therapist/74577"
     },
     {
@@ -188,11 +163,6 @@
       "url": "https://unicon-sugamo.com/therapist/81160"
     },
     {
-      "name": "蒼月れおな",
-      "area": "大塚",
-      "url": "https://unicon-sugamo.com/therapist/80321"
-    },
-    {
       "name": "藤咲かのん",
       "area": "巣鴨",
       "url": "https://unicon-sugamo.com/therapist/56593"
@@ -204,7 +174,7 @@
     },
     {
       "name": "藤間みき",
-      "area": "巣鴨",
+      "area": "大塚",
       "url": "https://unicon-sugamo.com/therapist/83666"
     },
     {
@@ -249,41 +219,13 @@
     }
   ],
   "schedule": {
-    "2026-12-28": [
-      "神楽りぼん",
-      "渚ふうか",
-      "九条みこと",
-      "谷口らな",
-      "星乃りの",
-      "乙茂内らみ",
-      "猫田ふゆ",
-      "愛沢りょう",
-      "穂波みなこ",
-      "神代くるみ",
-      "天月める",
-      "綾瀬まいな",
-      "桜華ひな",
-      "蒼月れおな",
-      "工藤なお",
-      "藤間みき",
-      "小川あい",
-      "椎名ひより",
-      "桜井りん",
-      "桜咲こはな",
-      "矢吹せりな",
-      "咲真じゅり",
-      "水瀬さくら"
-    ],
     "2026-12-29": [
-      "遥かなた",
-      "鈴音さや",
-      "皐月れいか",
-      "水瀬さくら",
-      "花宮るな",
-      "高咲れんげ",
       "藤間みき",
+      "水瀬さくら",
+      "高咲れんげ",
+      "皐月れいか",
+      "遥かなた",
       "渚ふうか",
-      "小川あい",
       "九条みこと",
       "藤咲かのん",
       "猫田ふゆ",
@@ -292,18 +234,21 @@
       "及川まお",
       "愛沢りょう",
       "春瀬みら",
+      "小川あい",
+      "花宮るな",
       "穂波みなこ",
+      "鈴音さや",
       "桜咲こはな"
     ],
     "2026-12-30": [
       "橘ことね",
       "穂波みなこ",
       "清乃えの",
-      "遥かなた",
       "神代くるみ",
       "工藤なお",
       "鈴音さや",
       "及川まお",
+      "遥かなた",
       "咲真じゅり",
       "水谷せな",
       "水野かな",
@@ -367,6 +312,7 @@
       "谷口らな",
       "鈴音さや",
       "上原ひまり"
-    ]
+    ],
+    "2027-01-04": []
   }
 }
