@@ -1,7 +1,7 @@
 {
   "shop": "ささやき",
   "region": "千葉",
-  "updated_at": "2026-12-29T14:55:34+09:00",
+  "updated_at": "2026-12-29T17:26:33+09:00",
   "dates": [
     "2026-12-29",
     "2026-12-30",
@@ -53,11 +53,6 @@
       "url": "https://sasayaku-esthe.com/therapists/72/"
     },
     {
-      "name": "夏目りく",
-      "area": "柏",
-      "url": "https://sasayaku-esthe.com/therapists/321/"
-    },
-    {
       "name": "如月あん",
       "area": "北千住",
       "url": "https://sasayaku-esthe.com/therapists/32/"
@@ -66,11 +61,6 @@
       "name": "小倉ゆうな",
       "area": "北千住",
       "url": "https://sasayaku-esthe.com/therapists/115/"
-    },
-    {
-      "name": "岡咲まき",
-      "area": "北千住",
-      "url": "https://sasayaku-esthe.com/therapists/74/"
     },
     {
       "name": "御子柴むぎ",
@@ -111,11 +101,6 @@
       "name": "春ことは",
       "area": "北千住",
       "url": "https://sasayaku-esthe.com/therapists/29/"
-    },
-    {
-      "name": "月城みかぜ",
-      "area": "北千住",
-      "url": "https://sasayaku-esthe.com/therapists/116/"
     },
     {
       "name": "月青ひすい",
@@ -243,19 +228,9 @@
       "url": "https://sasayaku-esthe.com/therapists/83/"
     },
     {
-      "name": "茅野きく",
-      "area": "北千住",
-      "url": "https://sasayaku-esthe.com/therapists/23/"
-    },
-    {
       "name": "鏡のえる",
       "area": "柏",
       "url": "https://sasayaku-esthe.com/therapists/142/"
-    },
-    {
-      "name": "鏡花あやめ",
-      "area": "北千住",
-      "url": "https://sasayaku-esthe.com/therapists/19/"
     },
     {
       "name": "雅そあ",
@@ -285,28 +260,23 @@
   ],
   "schedule": {
     "2026-12-29": [
-      "月城みかぜ",
-      "茅野きく",
-      "岡咲まき",
-      "花宮める",
-      "神楽そら",
-      "鏡花あやめ",
       "朱沢えみ",
+      "花宮める",
       "白石あゆ",
+      "神楽そら",
       "湊みらい",
       "三浦わかな",
-      "龍宮もか",
-      "来栖ひより",
       "白金れいな",
       "志乃りさ",
       "東雲なの",
+      "来栖ひより",
+      "龍宮もか",
       "美谷さや",
       "高島ちな",
       "波多野うい",
+      "秋山れんか",
       "三上あいね",
       "黒崎ゆあん",
-      "夏目りく",
-      "秋山れんか",
       "朝顔りゆ",
       "羽衣すず"
     ],
@@ -366,7 +336,6 @@
       "白羽りこ",
       "三浦わかな",
       "桃乃かぐや",
-      "樋口もも",
       "九条かよ",
       "田中あいこ",
       "御子柴むぎ",
