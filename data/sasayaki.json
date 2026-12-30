@@ -1,7 +1,7 @@
 {
   "shop": "ささやき",
   "region": "千葉",
-  "updated_at": "2026-12-30T16:47:40+09:00",
+  "updated_at": "2026-12-30T17:00:42+09:00",
   "dates": [
     "2026-12-30",
     "2026-12-31",
@@ -128,11 +128,6 @@
       "url": "https://sasayaku-esthe.com/therapists/27/"
     },
     {
-      "name": "津田みすず",
-      "area": "北千住",
-      "url": "https://sasayaku-esthe.com/therapists/161/"
-    },
-    {
       "name": "湊みらい",
       "area": "北千住",
       "url": "https://sasayaku-esthe.com/therapists/50/"
@@ -191,8 +186,6 @@
   "schedule": {
     "2026-12-30": [
       "六花むう",
-      "津田みすず",
-      "如月あん",
       "小倉ゆうな",
       "琴音めい",
       "龍宮もか",
