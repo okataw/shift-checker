@@ -1,26 +1,21 @@
 {
   "shop": "Disini",
   "region": "多摩",
-  "updated_at": "2026-12-29T20:13:19+09:00",
+  "updated_at": "2026-12-30T10:57:33+09:00",
   "dates": [
-    "2026-12-29",
     "2026-12-30",
     "2026-12-31",
     "2027-01-01",
     "2027-01-02",
     "2027-01-03",
-    "2027-01-04"
+    "2027-01-04",
+    "2027-01-05"
   ],
   "therapists": [
     {
       "name": "中山",
       "area": "",
       "url": "https://disini.jp/profile_46.html"
-    },
-    {
-      "name": "久水",
-      "area": "",
-      "url": "https://disini.jp/profile_43.html"
     },
     {
       "name": "佐々岡",
@@ -43,19 +38,9 @@
       "url": "https://disini.jp/profile_47.html"
     },
     {
-      "name": "安西",
-      "area": "",
-      "url": "https://disini.jp/profile_34.html"
-    },
-    {
       "name": "小野寺",
       "area": "",
       "url": "https://disini.jp/profile_12.html"
-    },
-    {
-      "name": "市川",
-      "area": "",
-      "url": "https://disini.jp/profile_82.html"
     },
     {
       "name": "平沼",
@@ -88,11 +73,6 @@
       "url": "https://disini.jp/profile_11.html"
     },
     {
-      "name": "池上",
-      "area": "",
-      "url": "https://disini.jp/profile_39.html"
-    },
-    {
       "name": "浅倉",
       "area": "",
       "url": "https://disini.jp/profile_7.html"
@@ -113,11 +93,6 @@
       "url": "https://disini.jp/profile_44.html"
     },
     {
-      "name": "美月",
-      "area": "",
-      "url": "https://disini.jp/profile_45.html"
-    },
-    {
       "name": "藤間",
       "area": "",
       "url": "https://disini.jp/profile_35.html"
@@ -136,26 +111,9 @@
       "name": "香坂",
       "area": "",
       "url": "https://disini.jp/profile_41.html"
-    },
-    {
-      "name": "黒澤",
-      "area": "",
-      "url": "https://disini.jp/profile_42.html"
     }
   ],
   "schedule": {
-    "2026-12-29": [
-      "久水",
-      "中山",
-      "美月",
-      "安西",
-      "黒澤",
-      "天海",
-      "愛瀬",
-      "石山",
-      "池上",
-      "市川"
-    ],
     "2026-12-30": [
       "大原",
       "青山",
@@ -189,6 +147,7 @@
       "矢野",
       "森下"
     ],
-    "2027-01-04": []
+    "2027-01-04": [],
+    "2027-01-05": []
   }
 }
