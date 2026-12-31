@@ -1,7 +1,7 @@
 {
   "shop": "ささやき",
   "region": "千葉",
-  "updated_at": "2026-12-31T15:20:24+09:00",
+  "updated_at": "2026-12-31T17:03:20+09:00",
   "dates": [
     "2026-12-31",
     "2027-01-01",
@@ -133,16 +133,6 @@
       "url": "https://sasayaku-esthe.com/therapists/35/"
     },
     {
-      "name": "穂積せいな",
-      "area": "北千住",
-      "url": "https://sasayaku-esthe.com/therapists/157/"
-    },
-    {
-      "name": "鏡のえる",
-      "area": "柏",
-      "url": "https://sasayaku-esthe.com/therapists/142/"
-    },
-    {
       "name": "須藤みさ",
       "area": "柏",
       "url": "https://sasayaku-esthe.com/therapists/103/"
@@ -154,10 +144,7 @@
     }
   ],
   "schedule": {
-    "2026-12-31": [
-      "穂積せいな",
-      "鏡のえる"
-    ],
+    "2026-12-31": [],
     "2027-01-01": [],
     "2027-01-02": [
       "神楽そら",
