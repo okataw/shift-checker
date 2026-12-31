@@ -1,15 +1,15 @@
 {
   "shop": "Motenashi",
   "region": "多摩",
-  "updated_at": "2026-12-30T19:54:28+09:00",
+  "updated_at": "2026-12-31T10:48:29+09:00",
   "dates": [
-    "2026-12-30",
     "2026-12-31",
     "2027-01-01",
     "2027-01-02",
     "2027-01-03",
     "2027-01-04",
-    "2027-01-05"
+    "2027-01-05",
+    "2027-01-06"
   ],
   "therapists": [
     {
@@ -28,11 +28,6 @@
       "url": "https://motenashi-esthe.com/therapists/63/"
     },
     {
-      "name": "坂本しおり",
-      "area": "",
-      "url": "https://motenashi-esthe.com/therapists/56/"
-    },
-    {
       "name": "夜空つき",
       "area": "",
       "url": "https://motenashi-esthe.com/therapists/34/"
@@ -48,11 +43,6 @@
       "url": "https://motenashi-esthe.com/therapists/78/"
     },
     {
-      "name": "天使えり",
-      "area": "",
-      "url": "https://motenashi-esthe.com/therapists/25/"
-    },
-    {
       "name": "天野すい",
       "area": "",
       "url": "https://motenashi-esthe.com/therapists/17/"
@@ -61,11 +51,6 @@
       "name": "如月あん",
       "area": "",
       "url": "https://motenashi-esthe.com/therapists/37/"
-    },
-    {
-      "name": "小野あいの",
-      "area": "",
-      "url": "https://motenashi-esthe.com/therapists/18/"
     },
     {
       "name": "御門かなえ",
@@ -83,11 +68,6 @@
       "url": "https://motenashi-esthe.com/therapists/31/"
     },
     {
-      "name": "木葉るい",
-      "area": "",
-      "url": "https://motenashi-esthe.com/therapists/8/"
-    },
-    {
       "name": "桜井りん",
       "area": "",
       "url": "https://motenashi-esthe.com/therapists/88/"
@@ -98,29 +78,9 @@
       "url": "https://motenashi-esthe.com/therapists/81/"
     },
     {
-      "name": "森川みさき",
-      "area": "",
-      "url": "https://motenashi-esthe.com/therapists/33/"
-    },
-    {
       "name": "榊いちる",
       "area": "",
       "url": "https://motenashi-esthe.com/therapists/14/"
-    },
-    {
-      "name": "水瀬りり",
-      "area": "",
-      "url": "https://motenashi-esthe.com/therapists/72/"
-    },
-    {
-      "name": "水野すず",
-      "area": "",
-      "url": "https://motenashi-esthe.com/therapists/9/"
-    },
-    {
-      "name": "永井めぐみ",
-      "area": "",
-      "url": "https://motenashi-esthe.com/therapists/59/"
     },
     {
       "name": "沙月ゆいか",
@@ -133,29 +93,9 @@
       "url": "https://motenashi-esthe.com/therapists/65/"
     },
     {
-      "name": "瀬渕まゆ",
-      "area": "",
-      "url": "https://motenashi-esthe.com/therapists/3/"
-    },
-    {
       "name": "牧野りつ",
       "area": "",
       "url": "https://motenashi-esthe.com/therapists/91/"
-    },
-    {
-      "name": "猫田ありす",
-      "area": "",
-      "url": "https://motenashi-esthe.com/therapists/26/"
-    },
-    {
-      "name": "白石ひめの",
-      "area": "",
-      "url": "https://motenashi-esthe.com/therapists/69/"
-    },
-    {
-      "name": "白鳥せな",
-      "area": "",
-      "url": "https://motenashi-esthe.com/therapists/21/"
     },
     {
       "name": "神楽さくら",
@@ -163,19 +103,9 @@
       "url": "https://motenashi-esthe.com/therapists/16/"
     },
     {
-      "name": "神谷なえ",
-      "area": "",
-      "url": "https://motenashi-esthe.com/therapists/10/"
-    },
-    {
       "name": "稲波さな",
       "area": "",
       "url": "https://motenashi-esthe.com/therapists/50/"
-    },
-    {
-      "name": "竹内りえ",
-      "area": "",
-      "url": "https://motenashi-esthe.com/therapists/70/"
     },
     {
       "name": "花梨ここね",
@@ -184,40 +114,14 @@
     }
   ],
   "schedule": {
-    "2026-12-30": [
-      "右京ゆり",
-      "小野あいの",
-      "白石ひめの",
-      "沙月ゆいか",
-      "如月あん",
-      "瀬渕まゆ",
-      "坂本しおり",
-      "惣流しど",
-      "水野すず",
-      "神谷なえ",
-      "神楽さくら",
-      "森川みさき",
-      "夜空つき",
-      "木葉るい",
-      "天使えり",
-      "愛川みやの",
-      "永井めぐみ",
-      "竹内りえ",
-      "水瀬りり",
-      "猫田ありす",
-      "桜井りん",
-      "白鳥せな",
-      "天野すい",
-      "瀬川れあ"
-    ],
     "2026-12-31": [
-      "瀬渕まゆ",
-      "榊いちる",
       "沙月ゆいか",
-      "御門かなえ",
-      "夜空つき",
-      "花梨ここね",
+      "榊いちる",
+      "惣流しど",
       "夢乃ゆめ",
+      "御門かなえ",
+      "花梨ここね",
+      "夜空つき",
       "牧野りつ"
     ],
     "2027-01-01": [],
@@ -247,6 +151,7 @@
       "桜花はるか"
     ],
     "2027-01-04": [],
-    "2027-01-05": []
+    "2027-01-05": [],
+    "2027-01-06": []
   }
 }
