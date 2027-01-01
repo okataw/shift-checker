@@ -1,15 +1,15 @@
 {
   "shop": "グリーンアップル",
   "region": "神奈川",
-  "updated_at": "2026-12-31T20:11:09+09:00",
+  "updated_at": "2027-01-01T11:00:00+09:00",
   "dates": [
-    "2026-12-31",
     "2027-01-01",
     "2027-01-02",
     "2027-01-03",
     "2027-01-04",
     "2027-01-05",
-    "2027-01-06"
+    "2027-01-06",
+    "2027-01-07"
   ],
   "therapists": [
     {
@@ -33,11 +33,6 @@
       "url": "https://greenapple-esthe.com/therapist/77748"
     },
     {
-      "name": "きい",
-      "area": "向ケ丘遊園",
-      "url": "https://greenapple-esthe.com/therapist/71572"
-    },
-    {
       "name": "きくな",
       "area": "登戸",
       "url": "https://greenapple-esthe.com/therapist/81372"
@@ -46,11 +41,6 @@
       "name": "きこ",
       "area": "登戸",
       "url": "https://greenapple-esthe.com/therapist/81375"
-    },
-    {
-      "name": "きずな",
-      "area": "稲田堤",
-      "url": "https://greenapple-esthe.com/therapist/56190"
     },
     {
       "name": "きれい",
@@ -71,11 +61,6 @@
       "name": "さくらこ",
       "area": "登戸",
       "url": "https://greenapple-esthe.com/therapist/38581"
-    },
-    {
-      "name": "しゅうか",
-      "area": "登戸",
-      "url": "https://greenapple-esthe.com/therapist/60957"
     },
     {
       "name": "じゅな",
@@ -128,16 +113,6 @@
       "url": "https://greenapple-esthe.com/therapist/72359"
     },
     {
-      "name": "ひなの",
-      "area": "登戸",
-      "url": "https://greenapple-esthe.com/therapist/84309"
-    },
-    {
-      "name": "ひめ",
-      "area": "登戸",
-      "url": "https://greenapple-esthe.com/therapist/75886"
-    },
-    {
       "name": "まお",
       "area": "稲田堤",
       "url": "https://greenapple-esthe.com/therapist/49440"
@@ -154,7 +129,7 @@
     },
     {
       "name": "みゆ",
-      "area": "新百合ヶ丘",
+      "area": "稲田堤",
       "url": "https://greenapple-esthe.com/therapist/82893"
     },
     {
@@ -174,13 +149,8 @@
     },
     {
       "name": "ゆま",
-      "area": "登戸",
+      "area": "稲田堤",
       "url": "https://greenapple-esthe.com/therapist/70828"
-    },
-    {
-      "name": "ゆりあ",
-      "area": "登戸",
-      "url": "https://greenapple-esthe.com/therapist/27560"
     },
     {
       "name": "ゆりか",
@@ -201,32 +171,16 @@
       "name": "れいあ",
       "area": "稲田堤",
       "url": "https://greenapple-esthe.com/therapist/32912"
-    },
-    {
-      "name": "れの",
-      "area": "稲田堤",
-      "url": "https://greenapple-esthe.com/therapist/83558"
     }
   ],
   "schedule": {
-    "2026-12-31": [
-      "ひなの",
-      "きずな",
-      "きい",
-      "ひめ",
-      "ゆりあ",
-      "しゅうか",
-      "ゆま",
-      "みゆ",
-      "れの"
-    ],
     "2027-01-01": [
       "かぐら",
       "ぱん",
       "きれい",
       "ゆの",
-      "みやこ",
-      "つきひ"
+      "つきひ",
+      "みやこ"
     ],
     "2027-01-02": [
       "じゅな",
@@ -266,6 +220,7 @@
     ],
     "2027-01-04": [],
     "2027-01-05": [],
-    "2027-01-06": []
+    "2027-01-06": [],
+    "2027-01-07": []
   }
 }
