@@ -1,7 +1,7 @@
 {
   "shop": "エステの気分",
   "region": "東京",
-  "updated_at": "2027-01-02T14:45:46+09:00",
+  "updated_at": "2027-01-02T16:45:54+09:00",
   "dates": [
     "2027-01-02",
     "2027-01-03",
@@ -173,6 +173,11 @@
       "url": "https://estheno-kibun.com/cast/cast-10217/"
     },
     {
+      "name": "ぴの",
+      "area": "不明",
+      "url": "https://estheno-kibun.com/cast/cast-2467/"
+    },
+    {
       "name": "ふう",
       "area": "不明",
       "url": "https://estheno-kibun.com/cast/cast-13443/"
@@ -298,6 +303,11 @@
       "url": "https://estheno-kibun.com/cast/cast-2281/"
     },
     {
+      "name": "ゆら",
+      "area": "不明",
+      "url": "https://estheno-kibun.com/cast/cast-10725/"
+    },
+    {
       "name": "らな",
       "area": "不明",
       "url": "https://estheno-kibun.com/cast/cast-2443/"
@@ -366,12 +376,12 @@
       "まなつ",
       "ふう",
       "まりん",
-      "さとみ",
       "かすみ",
       "ももな",
       "りか",
       "きらり",
       "かほ",
+      "さとみ",
       "さくら",
       "りほ",
       "ゆき",
@@ -386,6 +396,7 @@
       "えり"
     ],
     "2027-01-03": [
+      "ぴの",
       "ありす",
       "のん",
       "ゆな",
@@ -401,6 +412,7 @@
       "ももな",
       "るい",
       "かほ",
+      "ゆら",
       "らな",
       "みれい",
       "きこ",
